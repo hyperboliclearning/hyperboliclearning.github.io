@@ -1,0 +1,76 @@
+.event-directory {
+  --event-ink: var(--heading);
+  --event-teal: var(--sea);
+  line-height: 1.55;
+  color: var(--event-ink);
+}
+.event-directory :is(p, h1, h2, h3, ul, li) {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  hyphens: none;
+}
+.event-directory [id] { scroll-margin-top: 94px; }
+.event-directory a { color: var(--event-teal); text-underline-offset: .22em; }
+.event-directory a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.event-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; padding: 2rem 0 1.35rem; }
+.event-heading h1 { color: var(--event-ink); font: bold 3rem/1.15 Georgia, serif; letter-spacing: -.04em; }
+.event-heading nav { display: flex; flex-wrap: wrap; gap: .6em 1.65em; font-size: .95rem; }
+.event-feature {
+  padding: 2rem 4%;
+  background: linear-gradient(90deg, #0a293f 0%, #0b2d44eb 31%, #092b4333 62%, transparent 80%), #10344c url('wsdm-harbour.svg') right center / cover no-repeat;
+  color: white;
+}
+.event-feature .event-date { color: #ffc48f; font-size: .78rem; text-transform: uppercase; font-weight: 650; letter-spacing: .105em; }
+.event-feature h2 { font: 600 clamp(1.85rem, 3.6vw, 2.6rem)/1.15 Georgia, serif; margin: .36em 0; letter-spacing: -.03em; }
+.event-feature h2 a { color: white; font-weight: inherit; }
+.event-feature .event-name { max-width: min(49%, 27em); font-size: 1.05rem; color: #f4f8fa; line-height: 1.55; text-wrap: pretty; }
+.event-feature .event-when { color: #e2f0f3; margin-top: .85rem; font-size: .94rem; }
+.event-feature .event-details { display: inline-block; color: white; font-size: .95rem; margin-top: 1rem; border-bottom: 1px solid #9ecbc9; }
+.event-details:hover { text-decoration: none; border-color: white; }
+.event-details span { margin-left: .3em; }
+.event-archive, .event-resources { margin-top: 2.3rem; }
+.event-archive ul { list-style: none; }
+.event-archive li {
+  display: grid;
+  grid-template-columns: minmax(150px, 18%) 1fr minmax(115px, 18%);
+  align-items: center;
+  gap: .65rem 1.35rem;
+  padding-block: 1.25rem;
+}
+.event-archive li + li { border-top: 1px solid #e1e9eb; }
+.event-place { display: grid; gap: .15rem; }
+.event-place strong { font-size: .98rem; font-weight: 650; color: var(--event-ink); }
+.event-place span { font-size: .86rem; color: #52697b; }
+.event-archive h3 { font: 550 1.05rem/1.5 Inter, sans-serif; letter-spacing: -.012em; }
+.event-archive h3 a { color: #203e53; font-weight: inherit; }
+.event-archive h3 a:hover { color: var(--event-teal); }
+.event-materials { display: flex; gap: .5em 1.2em; justify-content: flex-end; flex-wrap: wrap; }
+.event-materials a { white-space: nowrap; font-size: .86rem; }
+.event-resources p { color: var(--text); max-width: 822px; line-height: 1.8; margin-bottom: .85em; }
+@media (max-width: 950px) {
+  .event-feature { background-position: 72% center; }
+  .event-archive li { grid-template-columns: 9.6rem 1fr; align-items: start; row-gap: .25rem; }
+  .event-place { grid-row: span 2; }
+  .event-materials { justify-content: flex-start; }
+}
+@media (max-width: 760px) {
+  .event-heading { padding: 1.35rem 0 1.2rem; flex-wrap: wrap; }
+  .event-heading h1 { font-size: 2.45rem; }
+  .event-heading nav { font-size: .9rem; gap: .5em 1.25em; }
+  .event-feature {
+    padding: 1.5rem 1.3rem clamp(120px, 34vw, 195px);
+    background: linear-gradient(180deg, #0a293f 0%, #0b3048 52%, transparent 78%), #0a293f url("wsdm-harbour.svg") 90% bottom / auto 52% no-repeat;
+  }
+  .event-feature .event-name { max-width: 30em; font-size: .97rem; }
+  .event-feature .event-when { margin-top: .65rem; }
+  .event-feature .event-details { margin-top: .65rem; }
+  .event-archive, .event-resources { margin-top: 1.7rem; }
+}
+@media (max-width: 600px) {
+  .event-archive li { display: block; padding-block: 1rem; }
+  .event-place { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .8rem; }
+  .event-place strong { font-size: .88rem; }
+  .event-archive h3 { font-size: 1rem; margin: .4rem 0; }
+  .event-materials a { padding-block: .25rem; }
+}

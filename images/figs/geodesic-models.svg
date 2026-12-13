@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="285" viewBox="0 0 700 285" role="img" aria-labelledby="title desc">
+  <title id="title">One geodesic in the Poincaré and Klein disks</title>
+  <desc id="desc">The same two points appear in different coordinates. In both diagrams, the orange point divides the teal geodesic segment into two equal hyperbolic lengths.</desc>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46" text-anchor="middle">
+    <g id="poincare">
+      <text x="168" y="22" fill="#142f46" font-size="15" font-weight="600">Poincaré disk</text>
+      <circle cx="168" cy="146" r="108" fill="#f7fbfc" stroke="#275875" stroke-width="2.1"/>
+      <path d="M80.71 209.6 A148.22 148.22 0 0 1 255.29 209.6" stroke="#13786f" stroke-width="1.7" fill="none" stroke-dasharray="4 4"/>
+      <path d="M114 191.36 A148.22 148.22 0 0 1 222 191.36" stroke="#13786f" stroke-width="3.5" fill="none"/>
+      <circle cx="114" cy="191.36" r="6.3" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
+      <circle cx="222" cy="191.36" r="6.3" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
+      <circle cx="168" cy="181.17" r="7" fill="#bf512b" stroke="#ffffff" stroke-width="1.6"/>
+      <text x="105" y="175.36" fill="#13786f" font-size="16" font-family="Georgia, Times New Roman, serif" font-style="italic">A</text>
+      <text x="231" y="175.36" fill="#13786f" font-size="16" font-family="Georgia, Times New Roman, serif" font-style="italic">B</text>
+      <text x="168" y="164.17" fill="#bf512b" font-size="16" font-family="Georgia, Times New Roman, serif" font-style="italic">M</text>
+      <text x="168" y="281" fill="#142f46" font-size="14">Circular arc</text>
+    </g>
+    <g id="klein">
+      <text x="532" y="22" fill="#142f46" font-size="15" font-weight="600">Klein disk</text>
+      <circle cx="532" cy="146" r="108" fill="#f7fbfc" stroke="#275875" stroke-width="2.1"/>
+      <path d="M444.71 209.6 L619.29 209.6" stroke="#13786f" stroke-width="1.7" fill="none" stroke-dasharray="4 4"/>
+      <path d="M456.28 209.6 L607.72 209.6" stroke="#13786f" stroke-width="3.5" fill="none"/>
+      <circle cx="456.28" cy="209.6" r="6.3" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
+      <circle cx="607.72" cy="209.6" r="6.3" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
+      <circle cx="532" cy="209.6" r="7" fill="#bf512b" stroke="#ffffff" stroke-width="1.6"/>
+      <text x="464.28" y="193.6" fill="#13786f" font-size="16" font-family="Georgia, Times New Roman, serif" font-style="italic">A</text>
+      <text x="599.72" y="193.6" fill="#13786f" font-size="16" font-family="Georgia, Times New Roman, serif" font-style="italic">B</text>
+      <text x="532" y="192.6" fill="#bf512b" font-size="16" font-family="Georgia, Times New Roman, serif" font-style="italic">M</text>
+      <text x="532" y="281" fill="#142f46" font-size="14">Straight chord</text>
+    </g>
+    <g id="change-coordinates">
+      <text x="350" y="129" fill="#275875" font-size="14" font-weight="600">Same path</text>
+      <path d="M305 148 H395 M386 140 L395 148 L386 156" stroke="#275875" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+</svg>

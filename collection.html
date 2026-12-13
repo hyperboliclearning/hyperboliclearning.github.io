@@ -27,6 +27,11 @@
   <!-- HypLoRA-style global theme -->
   <link rel="stylesheet" href="/style.css">
   
+  <link rel="stylesheet" href="/assets/site-navigation.css">
+  
+  
+    <link rel="stylesheet" href="/assets/reading.css">
+  
   <!-- Optional Feed Metadata -->
   <!--<link type="application/atom+xml" rel="alternate" href="https://hyperboliclearning.github.io/feed.xml" title="Home" />-->
 
@@ -53,27 +58,47 @@
     }
   </style>
 </head>
-<body><header class="site-header" role="banner">
-
-  <div class="wrapper"><a class="site-title" rel="author" href="/">Home</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
-        <label for="nav-trigger">
-          <span class="menu-icon">
-            <svg viewBox="0 0 18 15" width="18px" height="15px">
-              <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
-              <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
-              <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
-            </svg>
-          </span>
-        </label>
-
-        <div class="trigger">
-          <a class="page-link" href="/events/">Event</a>
-          <a class="page-link" href="/survey/">Survey</a>
-          <!--<a class="page-link" href="/events/aaai2026tutorial.html">AAAI 2026 Tutorial: Hyperbolic Geometry for Foundation Models</a><a class="page-link" href="/collection.html">Collections of Awesome Hyperbolic Representation and Deep Learning</a><a class="page-link" href="/cfp/">Call for Papers</a><a class="page-link" href="/keynote/">Keynote Speaker</a><a class="page-link" href="/events/">Events</a><a class="page-link" href="/work/hyplora/">HypLoRA: Hyperbolic Fine Tuning for Large Language Models</a><a class="page-link" href="/">Hyperbolic and Non-Euclidean Geometric Learning in the Era of LLM</a><a class="page-link" href="/events/kdd2025tutorial.html">KDD 2025 Tutorial: Hyperbolic Deep Learning for Foundation Models</a><a class="page-link" href="/events/kdd2026tutorial">KDD 2026 Tutorial: Hyperbolic Learning for Structured Data, Knowledge, and Memory</a><a class="page-link" href="/events/kdd2026workshop">KDD 2026 Workshop: Geometric Space, Architecture and Learning Objectives for Large Pre-Trained Models</a><a class="page-link" href="/events/neurips2025cfp">Call for Papers - NeurIPS 2025 Workshop</a><a class="page-link" href="/events/neurips2025negelworkshop">Non-Euclidean Foundation Models and Geometric Learning Workshop @ NeurIPS 2025</a><a class="page-link" href="/events/www2025workshop.html">NEGEL Workshop @ TheWebConf 2025</a>-->
-        </div>
-      </nav></div>
+<body class="reading-page"><header class="hl-header">
+  <div class="hl-nav">
+    <a class="hl-brand" href="/">
+      <svg width="32" height="32" aria-hidden="true" viewBox="-18 -18 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle r="16"/>
+        <path d="M0 -16 A16 16 0 0 0 16 0 A16 16 0 0 0 0 16 A16 16 0 0 0 -16 0 A16 16 0 0 0 0 -16 Z"/>
+        <path d="M0 -16 A16 16 0 0 0 16 0 A16 16 0 0 0 0 16 A16 16 0 0 0 -16 0 A16 16 0 0 0 0 -16 Z" transform="rotate(45)"/>
+      </svg>
+      Hyperbolic Learning
+    </a>
+    <button type="button" aria-label="Toggle navigation" aria-controls="hl-menu" aria-expanded="false" hidden>
+      <svg width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav id="hl-menu" aria-label="Site navigation">
+      <a href="/">Home</a>
+      <a href="/survey/">Survey</a>
+      <a href="/collection" aria-current="page">Paper Collection</a>
+      <a href="/events/">Events</a>
+      <a class="hl-github" href="https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
 </header>
+<script>
+(() => {
+  const menu = document.getElementById('hl-menu');
+  const toggle = menu.previousElementSibling;
+  toggle.hidden = false;
+  const setOpen = open => toggle.setAttribute('aria-expanded', String(open));
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', () => setOpen(false));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (!toggle.parentElement.contains(event.target)) setOpen(false);
+  });
+})();
+</script>
 <main class="page-content" aria-label="Content">
       <div class="wrapper">
         <!-- Header styles are now unified in /style.css -->
@@ -87,6 +112,47 @@
 
   <div class="post-content">
     <p><a href="https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a> <a href="https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning"><img src="https://img.shields.io/github/stars/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning?color=yellow" alt="Stars" /></a> <a href="https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning"><img src="https://img.shields.io/github/forks/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning?color=blue&amp;label=Fork" alt="Forks" /></a></p>
+
+<link rel="stylesheet" href="/assets/collection-search.css" />
+
+<section id="collection-search" aria-labelledby="search-heading" hidden="">
+  <div class="search-header">
+    <h2 id="search-heading">Search papers</h2>
+    <span class="search-count" role="status" aria-live="polite" aria-atomic="true"></span>
+    <div class="search-actions" hidden="">
+      <button type="button" class="search-clear">Clear filters</button>
+      <button type="button" class="search-copy">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.8M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.8-1.8" />
+        </svg>
+        <span aria-live="polite">Copy link</span>
+      </button>
+    </div>
+  </div>
+  <input class="share-url" type="text" aria-label="Copy this search link" readonly="" hidden="" />
+  <form role="search" aria-label="Paper collection">
+    <div class="search-query">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path>
+      </svg>
+      <input type="search" name="query" aria-label="Search papers" placeholder="Title, author, venue or year" autocomplete="off" spellcheck="false" />
+      <select name="field" aria-label="Search in">
+        <option value="all">All fields</option>
+        <option value="title">Title</option>
+        <option value="authors">Author</option>
+      </select>
+    </div>
+    <select name="venue" aria-label="Conference or publication venue">
+      <option value="">All venues</option>
+    </select>
+    <select name="year" aria-label="Publication year">
+      <option value="">All years</option>
+    </select>
+  </form>
+  <p class="search-empty" hidden="">No matches. Try a different keyword or clear the filters.</p>
+  <ul class="search-results" aria-label="Search results" hidden=""></ul>
+</section>
+<script src="/assets/collection-search.js" defer=""></script>
 
 <h2 id="introduction">Introduction</h2>
 
@@ -289,7 +355,9 @@
   position: fixed;
   top: 80px;
   left: 20px;
-  width: 320px;
+  /* Fit the sidebar in the space left of the 920px content column. */
+  box-sizing: border-box;
+  width: min(352px, calc(50vw - 494px));
   max-height: 85vh;
   overflow-y: auto;
   background: var(--surface, #fff);
@@ -309,6 +377,8 @@
   margin-bottom: 6px;
 }
 .sticky-outline li {
+  text-align: left;
+  overflow-wrap: anywhere;
   margin-bottom: 2px;
 }
 .sticky-outline > ul > li > a {

@@ -1,0 +1,57 @@
+.hl-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgb(255 255 255 / 97%);
+  border-bottom: 1px solid #dee5e8;
+  font: 15px/1.45 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-align: left;
+}
+.hl-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1140px;
+  min-height: 70px;
+  width: calc(100% - 64px);
+  margin: auto;
+  gap: 1em;
+}
+.hl-header a, .hl-header a:visited {
+  text-decoration: none;
+  font-weight: 500;
+  color: #34475c;
+  white-space: nowrap;
+}
+.hl-header a.hl-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #162f48;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: -.045em;
+}
+.hl-brand svg { color: #116b70; }
+#hl-menu { display: flex; gap: clamp(18px, 2.1vw, 32px); align-items: center; }
+#hl-menu a { padding-block: 9px; position: relative; font-size: 14px; }
+#hl-menu a[aria-current], #hl-menu a:hover { color: #096968; }
+#hl-menu [aria-current]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: currentColor;
+}
+#hl-menu .hl-github { border-left: 1px solid #dde4e8; padding: 0 0 0 22px; }
+.hl-header button { display: none; border: 0; background: none; color: #162f48; padding: 10px; cursor: pointer; }
+.hl-header :focus-visible { outline: 2px solid #096968; outline-offset: 3px; }
+@media (max-width: 900px) {
+  .hl-nav { flex-wrap: wrap; width: calc(100% - 36px); min-height: 58px; gap: 0; }
+  .hl-header a.hl-brand { font-size: 17px; }
+  .hl-brand svg { width: 27px; }
+  .hl-header button:not([hidden]) { display: flex; margin-right: -8px; }
+  .hl-nav button:not([hidden])[aria-expanded="false"] + #hl-menu { display: none; }
+  #hl-menu { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; padding: 8px 0 12px; }
+  #hl-menu a, #hl-menu .hl-github { padding: 10px 0; border: 0; justify-self: start; }
+}

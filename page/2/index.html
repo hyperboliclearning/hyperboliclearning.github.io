@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- Viewport Meta Tag for Responsive Design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO and Metadata --><!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Hyperbolic and Non-Euclidean Geometric Learning in the Era of LLM · Page 2 | Home</title>
+<meta name="generator" content="Jekyll v4.3.4" />
+<meta property="og:title" content="Hyperbolic and Non-Euclidean Geometric Learning in the Era of LLM · Page 2" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="By leveraging hyperbolic space’s unique properties, we aim to develop more efficient, scalable, and expressive models that can better understand and process complex data, leading to advancements in various applications." />
+<meta property="og:description" content="By leveraging hyperbolic space’s unique properties, we aim to develop more efficient, scalable, and expressive models that can better understand and process complex data, leading to advancements in various applications." />
+<link rel="canonical" href="https://hyperboliclearning.github.io/page/2/" />
+<meta property="og:url" content="https://hyperboliclearning.github.io/page/2/" />
+<meta property="og:site_name" content="Home" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Hyperbolic and Non-Euclidean Geometric Learning in the Era of LLM · Page 2" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"By leveraging hyperbolic space’s unique properties, we aim to develop more efficient, scalable, and expressive models that can better understand and process complex data, leading to advancements in various applications.","headline":"Hyperbolic and Non-Euclidean Geometric Learning in the Era of LLM · Page 2","url":"https://hyperboliclearning.github.io/page/2/"}</script>
+<!-- End Jekyll SEO tag -->
+<!-- Main CSS File -->
+  <link rel="stylesheet" href="/assets/main.css">
+  <!-- HypLoRA-style global theme -->
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" href="/assets/site-navigation.css">
+  <link rel="stylesheet" href="/assets/home.css">
+  
+    <link rel="stylesheet" href="/assets/reading.css">
+  
+  <!-- Optional Feed Metadata -->
+  <!--<link type="application/atom+xml" rel="alternate" href="https://hyperboliclearning.github.io/feed.xml" title="Home" />-->
+
+  <!-- Google Analytics (Production Only) --><!-- Favicon -->
+  <link rel="icon" href="/icon.png" type="image/png">
+
+  <!-- Mobile-First Style (Optional Inline CSS as Fallback) -->
+  <style>
+    /* Inline fallback styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body class="learning-home"><header class="hl-header">
+  <div class="hl-nav">
+    <a class="hl-brand" href="/">
+      <svg width="32" height="32" aria-hidden="true" viewBox="-18 -18 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle r="16"/>
+        <path d="M0 -16 A16 16 0 0 0 16 0 A16 16 0 0 0 0 16 A16 16 0 0 0 -16 0 A16 16 0 0 0 0 -16 Z"/>
+        <path d="M0 -16 A16 16 0 0 0 16 0 A16 16 0 0 0 0 16 A16 16 0 0 0 -16 0 A16 16 0 0 0 0 -16 Z" transform="rotate(45)"/>
+      </svg>
+      Hyperbolic Learning
+    </a>
+    <button type="button" aria-label="Toggle navigation" aria-controls="hl-menu" aria-expanded="false" hidden>
+      <svg width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav id="hl-menu" aria-label="Site navigation">
+      <a href="/" aria-current="location">Home</a>
+      <a href="/survey/">Survey</a>
+      <a href="/collection">Paper Collection</a>
+      <a href="/events/">Events</a>
+      <a class="hl-github" href="https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<script>
+(() => {
+  const menu = document.getElementById('hl-menu');
+  const toggle = menu.previousElementSibling;
+  toggle.hidden = false;
+  const setOpen = open => toggle.setAttribute('aria-expanded', String(open));
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', () => setOpen(false));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (!toggle.parentElement.contains(event.target)) setOpen(false);
+  });
+})();
+</script>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <style>
+.home-article h2, .home-article h3 { scroll-margin-top: 90px; }
+/* ---- Section titles (h2): chapter-divider style ---- */
+.home-article h2 {
+  margin: 2em 0 0.6em 0;
+  padding: 0.7em 0 0 0;
+  font-size: 1.55em;
+  font-weight: 700;
+  color: var(--primary, #3a5a7c);
+  letter-spacing: -0.015em;
+  display: block;
+  border-top: 2px solid var(--primary, #3a5a7c);
+  position: relative;
+}
+.home-article h2::before {
+  display: none !important;
+  content: none !important;
+}
+/* ---- Subsection titles (h3): clean numbered marker ---- */
+.home-article h3 {
+  margin: 1.4em 0 0.5em 0;
+  padding: 0;
+  font-size: 1.12em;
+  font-weight: 600;
+  color: var(--primary, #3a5a7c);
+  letter-spacing: -0.005em;
+  border: none;
+  display: block;
+  position: relative;
+}
+.home-article h3::before,
+.home-article h3::after {
+  display: none !important;
+  content: none !important;
+}
+/* No leading bar — clean, blue subsection title */
+.home-article h3 {
+  padding-left: 0;
+  border-left: none;
+  border-radius: 0;
+}
+.notation-note {
+  background: var(--bg, #f7f5f2);
+  border-left: 3px solid var(--primary, #3a5a7c);
+  border-radius: 0 8px 8px 0;
+  padding: 0.85rem 1rem;
+  margin: 1.1rem 0;
+  font-size: 0.92rem;
+}
+.notation-note p:last-child { margin-bottom: 0; }
+.math-block mjx-container[display="true"] { width: max-content; min-width: 100%; margin: 0 !important; }
+.math-block mjx-container[display="true"] + mjx-container[display="true"] { margin-top: 0.65em !important; }
+.home-article ul, .home-article ol { margin-bottom: 0.9em; }
+.home-article li { margin-bottom: 0.25em; }
+
+/* Body links use the same slate blue as subsection titles */
+.home-article p a,
+.home-article li a {
+  color: var(--primary, #3a5a7c);
+  text-decoration: none;
+}
+.home-article p a:hover,
+.home-article li a:hover {
+  color: var(--accent, #c0603c);
+  text-decoration: underline;
+}
+
+/* ---- Critical-question callout (uses site primary palette) ---- */
+.callout-question {
+  background: linear-gradient(135deg, #f1f5f9 0%, #f7f5f2 100%);
+  border-left: 4px solid var(--primary, #3a5a7c);
+  color: var(--heading, #1e2a36);
+  font-weight: 600;
+  font-size: 1.02em;
+  line-height: 1.6;
+  padding: 0.95rem 1.2rem;
+  margin: 1.1em 0;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(58, 90, 124, 0.08);
+}
+.callout-question::before {
+  content: "❝ ";
+  color: var(--primary, #3a5a7c);
+  font-size: 1.3em;
+  font-weight: 700;
+  margin-right: 0.15em;
+}
+
+/* Center display math and keep long expressions scrollable on narrow screens. */
+.math-block {
+  margin: 1.15em auto;
+  padding-block: .25em;
+  text-align: center;
+  overflow-x: auto;
+  color: var(--heading, #1e2a36);
+}
+
+/* ---- Citation block: matches palette ---- */
+.cite-block {
+  background: var(--bg, #f7f5f2);
+  border: 1px solid var(--border, #e5e2dd);
+  border-left: 3px solid var(--primary, #3a5a7c);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  position: relative;
+  margin-top: 0.8em;
+}
+.cite-block pre {
+  margin: 0; color: var(--text, #3d424a); font-size: 0.78rem; line-height: 1.6;
+  white-space: pre-wrap; word-break: break-all;
+  font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+  background: transparent; padding: 0; border-radius: 0;
+}
+.cite-block .copy-btn {
+  position: absolute; top: 0.6rem; right: 0.7rem;
+  font-size: 0.72rem; color: var(--primary, #3a5a7c);
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #e5e2dd);
+  padding: 0.3em 0.8em; border-radius: 6px;
+  cursor: pointer; transition: all 0.2s;
+  font-family: 'Inter', sans-serif; font-weight: 600;
+}
+.cite-block .copy-btn:hover {
+  background: var(--primary, #3a5a7c);
+  color: #fff;
+}
+
+/* ---- Figures ---- */
+.fig-container {
+  text-align: center;
+  margin: 1.75em 0;
+}
+.fig-container > a { cursor: zoom-in; }
+.fig-container.fig-compact { max-width: 640px; margin-left: auto; margin-right: auto; }
+.fig-container img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.fig-container .fig-cap {
+  font-size: 0.86em;
+  color: var(--text-soft, #6b7280);
+  margin-top: 1em;
+  text-align: left;
+  text-wrap: pretty;
+  line-height: 1.55;
+}
+
+/* ---- Interactive geometry plots ---- */
+#geometry-interactive { scroll-margin-top: 90px; }
+.geometry-charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem clamp(1.5rem, 3vw, 2.5rem);
+  text-align: left;
+}
+.geometry-chart { min-width: 0; }
+.geometry-chart .chart-title { margin: 0 0 4px; color: var(--heading, #1e2a36); font-size: 0.88rem; font-weight: 600; }
+.geometry-chart svg { display: block; width: 100%; height: auto; overflow: visible; font-family: inherit; touch-action: pan-y; }
+.chart-grid { stroke: #e5e8ec; stroke-width: 1; }
+.chart-axis { stroke: #aeb9c5; stroke-width: 1; }
+.chart-label { fill: #586575; font-size: 12px; }
+.chart-curve { fill: none; stroke-width: 2.5; stroke-linecap: round; }
+.chart-guide { stroke: #94a3b8; stroke-width: 1; stroke-dasharray: 4 4; }
+.chart-marker { stroke: white; stroke-width: 1.5; }
+.chart-hitbox { fill: transparent; cursor: crosshair; }
+.chart-controls { display: flex; align-items: center; gap: 9px; margin-top: 8px; }
+.chart-controls label { flex: 1; color: var(--text-soft, #6b7280); font-size: 0.78rem; white-space: nowrap; }
+.chart-controls input { width: 100%; display: block; margin: 7px 0 0; accent-color: var(--primary, #3a5a7c); cursor: pointer; }
+.chart-play {
+  flex-shrink: 0;
+  min-width: 58px;
+  min-height: 36px;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: var(--primary, #3a5a7c);
+  font: inherit;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.chart-play:hover { text-decoration: underline; text-underline-offset: .22em; }
+.chart-play:focus-visible, .chart-controls input:focus-visible { outline: 2px solid var(--primary, #3a5a7c); outline-offset: 3px; }
+.chart-values { min-height: 3.4em; margin: 8px 0 0; color: var(--text, #3d424a); font-size: 0.78rem; line-height: 1.65; font-variant-numeric: tabular-nums; }
+.chart-values .hyp-value { color: #c0392b; }
+.chart-values .eu-value { color: #222222; }
+.chart-help { margin: 6px 0 0; color: var(--text-soft, #6b7280); font-size: 0.73rem; }
+@media (max-width: 600px) {
+  .geometry-charts { grid-template-columns: 1fr; gap: 1.75rem; }
+}
+
+/* ---- Model comparison: keep long descriptions readable on small screens ---- */
+.model-table-wrap { overflow-x: auto; margin: 1em 0; border: 1px solid var(--border, #e5e2dd); border-radius: 8px; }
+.model-table { width: 100%; min-width: 620px; margin: 0; border-collapse: collapse; font-size: 0.88rem; line-height: 1.55; }
+.model-table th, .model-table td { padding: 0.75rem 0.85rem; text-align: left; vertical-align: top; border: 0; border-bottom: 1px solid var(--border, #e5e2dd); }
+.model-table thead th { color: var(--heading, #1e2a36); background: var(--bg, #f7f5f2); font-weight: 600; }
+.model-table tbody th { width: 18%; font-weight: 600; }
+.model-table td:nth-child(3), .model-table td:nth-child(4) { white-space: nowrap; }
+.model-table tbody tr:last-child th, .model-table tbody tr:last-child td { border-bottom: 0; }
+.model-table a { color: var(--primary, #3a5a7c); }
+.model-table a:hover { color: var(--accent, #c0603c); text-decoration: underline; }
+@media (max-width: 780px) {
+  /* Keep the column names available to screen readers when each row becomes a grid. */
+  .model-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .model-table-wrap, .home-article .model-table, .model-table tbody {
+    display: block;
+    min-width: 0;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+  }
+  .model-table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: baseline;
+    gap: .4rem .55rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--hairline);
+    background: transparent;
+  }
+  .model-table tbody th, .home-article .model-table tbody td {
+    display: block;
+    width: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .model-table tbody th { font-size: 1rem; overflow-wrap: anywhere; }
+  .model-table tbody th + td {
+    grid-area: 2 / 1 / 3 / -1;
+    font-size: .95rem;
+    color: #334759;
+  }
+  .model-table tbody td:nth-child(n+3) { font-size: .875rem; color: #536877; }
+  .model-table tbody td a { color: var(--sea); }
+}
+
+/* ---- Section divider for Challenges/Opportunities ---- */
+.section-lead {
+  color: var(--primary, #3a5a7c);
+  font-weight: 600;
+  font-size: 1.02em;
+  margin: 0.6em 0 0.4em 0;
+  padding-left: 0.7rem;
+  border-left: 3px solid var(--primary, #3a5a7c);
+}
+
+/* ---- References ---- */
+.refs-list { padding-left: 1.4em; font-size: 0.9em; line-height: 1.55; color: var(--text, #3d424a); }
+.refs-list li { text-align: left; margin-bottom: .6em; scroll-margin-top: 100px; }
+.refs-list a { color: var(--primary, #3a5a7c); }
+.refs-list a:hover { color: var(--accent, #c0603c); text-decoration: underline; }
+.refs-list .ref-venue { font-style: normal; }
+.refs-list a.ref-return {
+  display: inline-block;
+  white-space: nowrap;
+  color: var(--sea);
+  font-size: .9em;
+  line-height: 1.8;
+  padding-inline: .3em;
+}
+.ref-return > span:first-child { font-size: 1.15em; }
+.refs-list li:not(:target) .return-label { display: none; }
+[id="54-key-advantages"] { scroll-margin-top: 90px; }
+.refs-list li:target { background: #edf7f5; }
+.paper-cite { white-space: nowrap; color: var(--primary); font-size: .87em; }
+.paper-cite a { scroll-margin-top: clamp(100px, 30vh, 260px); }
+.paper-cite a:target { background: #ffedb5; outline: 2px solid #ffedb5; }
+.fig-container.diagram { margin-inline: auto; scroll-margin-top: 90px; }
+.diagram-full, .diagram-pair img + img { display: none; }
+/* On phones, show the panels of each two-part SVG at reading size. */
+@media (max-width: 540px) {
+  .diagram-pair { display: block; }
+  .diagram-pair img {
+    aspect-ratio: var(--split) / var(--height);
+    object-fit: cover;
+    object-position: left center;
+    max-width: min(355px, calc(var(--split) * 1px));
+    margin-inline: auto;
+  }
+  .diagram-pair img + img {
+    display: block;
+    aspect-ratio: calc(var(--width) - var(--split)) / var(--height);
+    max-width: min(355px, calc((var(--width) - var(--split)) * 1px));
+    object-position: right center;
+    margin-top: 1rem;
+  }
+}
+@media (max-width: 600px) {
+  .diagram .fig-cap { margin-top: .7rem; }
+  .diagram-full { display: inline; white-space: nowrap; }
+}
+</style>
+<link rel="stylesheet" href="/assets/home-pagination.css">
+
+<script src="/assets/homepage-outline.js" defer></script>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+  chtml: { scale: 0.95, mtextInheritFont: true },
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" defer></script>
+
+
+
+
+
+
+
+<article class="post">
+  <header class="home-hero">
+  <div class="hero-copy">
+    <h1>Hyperbolic and <span>Non-Euclidean</span> <span>Geometric Learning</span> <i>in the Era of LLM</i></h1>
+    <p>Explore how geometry shapes the way language models represent hierarchies and retrieve knowledge.</p>
+    <div class="hero-links">
+      <a class="primary" href="/survey/"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h5a2 2 0 0 1 2 2v12a3 3 0 0 0-3-2H2V3h1Zm14 0h-5a2 2 0 0 0-2 2v12a3 3 0 0 1 3-2h5V3h-1Z"/></svg>Read Survey</a>
+      <a class="secondary" href="/collection#collection-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>Search Papers</a>
+      <a href="/#geometry-interactive">Interactive Demo <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <div class="hero-harbour">
+    <svg class="hero-orbits" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke="#c0ece7" stroke-opacity=".32" stroke-width="1.2">
+        <path d="M130-35Q438 349 840 16M177 182Q493-112 840 80M318-50Q411 227 842 164"/>
+      </g>
+      <g fill="#bdece6">
+        <circle cx="303" cy="104" r="3"/>
+        <circle cx="689" cy="19" r="3.3"/>
+        <circle cx="743" cy="172" r="2.5"/>
+      </g>
+    </svg>
+    <input class="boat-pause" type="checkbox" id="boat-pause" aria-label="Pause boat animation" title="Pause or resume the boat">
+<label class="harbour-boat" for="boat-pause" title="Pause or resume the boat">
+  <svg viewBox="0 0 290 252" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="junk-silk" x2="1" y2=".35">
+        <stop stop-color="#7e1410"/>
+        <stop offset=".43" stop-color="#c12a13"/>
+        <stop offset="1" stop-color="#781111"/>
+      </linearGradient>
+      <linearGradient id="junk-hull" x2="0" y2="1">
+        <stop stop-color="#692119"/>
+        <stop offset="1" stop-color="#170e1c"/>
+      </linearGradient>
+      <g id="junk-sail">
+        <path fill="url(#junk-silk)" stroke="#64191a" stroke-width="1.8" d="M1 117Q8 86 12 48L47 3Q58 16 72 23Q93 64 96 122Z"/>
+        <path fill="#ffc378" opacity=".14" d="M47 4L5 115L29 67ZM71 23L54 118L80 85Z"/>
+        <path fill="none" stroke="#5a1212" stroke-width="4" d="M9 59L73 24M5 76L85 50M2 93L91 77M0 105L95 102M0 117L98 122"/>
+        <path fill="none" stroke="#ffaf42" stroke-width="1.7" d="M8 57L74 22M5 74L85 48M1 91L91 75M0 103L95 100M1 116L98 120"/>
+        <path stroke="#461723" stroke-width="3.5" d="M20 20V130"/>
+      </g>
+    </defs>
+    <g class="boat-reflection" fill="none" stroke-linecap="round">
+      <path stroke="#032333" stroke-width="9" opacity=".75" d="M55 169H236M86 179H205M106 188H188"/>
+      <path stroke="#dc5622" stroke-width="4" d="M65 170H106M159 171H202M219 171H235M84 178H111M209 178H222M64 185H91M188 186H222M73 193H113M168 194H187M108 202H164M131 212H193M125 223H159"/>
+      <path stroke="#ffbf4c" stroke-width="4" d="M119 172H135M143 172H160M172 173H187M121 180H151M158 181H187M131 188H148M158 189H179M116 196H153M169 204H181"/>
+      <path stroke="#ffe0a8" stroke-width="2" d="M34 166H90M197 166H258M237 171H270M43 173H53"/>
+    </g>
+    <g class="boat-rig">
+      <g stroke="#371421" fill="none">
+        <path d="M48 132L73 65L101 144M93 143L148 4L215 147M197 142L224 78L249 139M121 24L163 137"/>
+        <path stroke-width="4" d="M69 103V141M121 85V137M217 98V142"/>
+      </g>
+      <use href="#junk-sail" transform="translate(47 60) scale(.53 .57)"/>
+      <use href="#junk-sail" transform="translate(101 1)"/>
+      <use href="#junk-sail" transform="translate(201 76) scale(.44 .45)"/>
+      <path fill="#381323" stroke="#190f1a" stroke-width="2" d="M100 132H206V152H100Z"/>
+      <path fill="#220f1b" stroke="#c1682c" stroke-width="2" d="M92 132L100 126L201 128L215 135Z"/>
+      <path stroke="#f48826" stroke-width="2" fill="#ffe38d" d="M110 136h7v8h-7zM124 136h10v9h-10zM139 136h10v9h-10zM154 136h10v9h-10zM169 136h10v9h-10zM184 136h9v8h-9zM198 136h6v6h-6z"/>
+      <path fill="url(#junk-hull)" stroke="#240d1b" stroke-width="2" d="M39 126Q131 159 239 138L224 164Q159 168 75 163Z"/>
+      <path fill="none" stroke="#c05831" stroke-width="2" d="M39 126Q131 159 239 138"/>
+      <path fill="none" stroke="#972c21" stroke-width="2" d="M60 143Q147 164 233 147"/>
+    </g>
+  </svg>
+</label>
+
+    <a class="hero-geometry" href="/#projection-interactive" aria-label="Explore the Lorentz to Poincaré projection in Figure 7">
+      <svg id="poincare-tiling" viewBox="-102 -102 204 204" aria-hidden="true"><circle r="100" fill="#ffde9b" stroke-width=".5"/></svg>
+    </a>
+  </div>
+  <small class="home-updated">Update: <time datetime="2026-12-13">2026-12-13</time></small>
+</header>
+<script src="/assets/poincare-disk.js" defer></script>
+
+<section class="home-highlights" id="events-and-news" aria-labelledby="recent-papers-and-events">
+  <div class="highlight-heading">
+    <h2 id="recent-papers-and-events">Recent Papers and Events</h2>
+    <a href="/events/">All events <span aria-hidden="true">→</span></a>
+  </div>
+  <ul id="recent-papers" class="paper-highlights" aria-label="Selected papers">
+  
+  <li>
+    <span>NeurIPS 2026</span>
+    <a href="https://neurips.cc/virtual/2026/poster/148771">Hyperbolic Language Models: From Zipf to Compute-Optimal Scaling</a>
+  </li>
+  
+  <li>
+    <span>EMNLP Findings 2026</span>
+    <a href="https://aclanthology.org/2026.findings-emnlp.2087/">Riemannian Large Language Modeling</a>
+  </li>
+  
+  <li>
+    <span>Survey 2026</span>
+    <a href="/survey/">A Survey of Non-Euclidean Geometric Learning from Hyperbolic to Mixed-Curvature Spaces</a>
+  </li>
+  
+  <li>
+    <span>ICML 2026</span>
+    <a href="https://arxiv.org/pdf/2602.07739">HypRAG: Hyperbolic Dense Retrieval for Retrieval Augmented Generation</a>
+  </li>
+  
+</ul>
+
+  <aside class="group-events" aria-label="Tutorials and workshops">
+    <div class="event-kicker"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2"/><path d="M2.5 8.5h15M6 2v4m8-4v4"/></svg>15 Feb 2027 <span>·</span> Hong Kong</div>
+    <h3><a id="wsdm-link" href="/events/wsdm2027tutorial">WSDM 2027 Tutorial <span aria-hidden="true">→</span></a></h3>
+    <p>Hyperbolic Foundation Models for Web Search, Recommendation, and Structured Retrieval</p>
+    <div class="past-events">
+      <a href="/events/kdd2026tutorial">KDD 2026 Tutorial</a>
+      <a href="/events/kdd2026workshop">KDD 2026 Workshop</a>
+    </div>
+  </aside>
+</section>
+
+  <div class="post-content">
+    <nav class="sticky-outline" aria-label="Guide contents">
+      <details open>
+        <summary>Contents · Page 2 of 2</summary>
+        <p class="outline-title" id="outline-one">Page 1</p>
+        <ul aria-labelledby="outline-one">
+          <li><a href="#recent-papers-and-events">Recent Papers and Events</a></li>
+          <li><a href="/#introduction">Introduction</a></li>
+          <li><a href="/#1-hyperbolic-geometry">Hyperbolic Geometry</a></li>
+          <li class="demo-link"><a href="/#geometry-interactive">Distance and area</a></li>
+          <li><a href="/#2-hyperbolic-models">Hyperbolic Models</a></li>
+          <li class="demo-link"><a href="/#projection-interactive">Model projection</a></li>
+          <li><a href="/#3-hyperbolic-neural-networks">Hyperbolic Neural Networks</a></li>
+        </ul>
+        <p class="outline-title" id="outline-two">Page 2</p>
+        <ul aria-labelledby="outline-two">
+          <li><a href="#4-hyperbolic-transformers">Hyperbolic Transformers</a></li>
+          <li><a href="#5-hyperbolic-foundation-models">Hyperbolic Foundation Models</a></li>
+          <li><a href="#6-challenges-and-opportunities">Challenges and Opportunities</a></li>
+          <li><a href="#7-conclusion">Conclusion</a></li>
+          <li><a href="#contributors">Contributors</a></li>
+          <li><a href="#references">References</a></li>
+        </ul>
+      </details>
+    </nav>
+    <div class="home-article">
+      
+      <header class="guide-continuation">
+        <a href="/#introduction" rel="prev"><span aria-hidden="true">←</span> Back to page 1</a>
+        <span>Page 2 of 2</span>
+      </header>
+      
+      <h2 id="4-hyperbolic-transformers">4. Hyperbolic Transformers</h2>
+
+<p>A Transformer uses attention to decide which tokens should influence each other <span class="paper-cite">[<a id="cite-transformer" href="#ref-transformer" title="Attention Is All You Need (2017)" aria-label="Reference 20. Attention Is All You Need">20</a>]</span>. Moving this computation to a curved space raises two distinct questions. How does a query score a key? How do the resulting weights combine the values into a valid output point?</p>
+
+<h3 id="41-hyperbolic-attention-mechanisms">4.1 Hyperbolic Attention Mechanisms</h3>
+
+<p><strong>Score the keys.</strong> Standard scaled dot-product attention uses the score $\mathbf{q}_i^\top\mathbf{k}_j/\sqrt{d_k}$, where $d_k$ is the key dimension. A distance-based alternative assigns higher scores to closer keys <span class="paper-cite">[<a id="cite-attention" href="#ref-attention" title="Hyperbolic Attention Networks (2019)" aria-label="Reference 21. Hyperbolic Attention Networks">21</a>]</span>. With inverse temperature $\beta&gt;0$ and $N$ keys, one choice is</p>
+
+<div class="math-block">
+$$\alpha_{ij}=\frac{\exp[-\beta\,d(\mathbf{q}_i,\mathbf{k}_j)]}{\sum_{\ell=1}^{N}\exp[-\beta\,d(\mathbf{q}_i,\mathbf{k}_\ell)]}.$$
+</div>
+
+<p><strong>Combine the values.</strong> The weights are nonnegative and sum to one. In Euclidean space, a weighted sum gives the mean. On the Lorentz hyperboloid that sum generally violates the constraint. One intrinsic alternative is the weighted Fréchet mean, the point minimizing the weighted sum of squared geodesic distances <span class="paper-cite">[<a id="cite-frechet" href="#ref-frechet" title="Differentiating through the Fréchet Mean (2020)" aria-label="Reference 22. Differentiating through the Fréchet Mean">22</a>]</span>.</p>
+
+<div class="math-block">
+$$\mathbf{o}_i=\underset{\mathbf{z}\in\mathbb H_\kappa^n}{\operatorname{argmin}}\;\sum_{j=1}^{N}\alpha_{ij}\,d(\mathbf{z},\mathbf{v}_j)^2.$$
+</div>
+
+<p>With two keys at distances $1$ and $2$ and $\beta=1$, the nearer key receives weight $1/(1+e^{-1})\approx0.731$. For two values the Fréchet mean lies on their connecting geodesic. Starting from $\mathbf{v}_1$, travel 26.9% of the geodesic length toward $\mathbf{v}_2$ to reach the output.</p>
+
+<figure class="fig-container diagram" id="attention-example" style="max-width: 680px">
+  <a href="/images/figs/hyperbolic-attention.svg" aria-label="Enlarge Figure 10. The query lies at distances one and two from the keys. The weighted mean lies closer to the value associated with the first key.">
+    <img src="/images/figs/hyperbolic-attention.svg" width="680" height="292" alt="The query lies at distances one and two from the keys. The weighted mean lies closer to the value associated with the first key." loading="lazy" decoding="async" />
+    
+  </a>
+  <figcaption class="fig-cap"><strong>Figure 10 · One query, two keys.</strong> Applying softmax to the negative distances gives weights of $0.731$ and $0.269$. The orange point lies closer to the first value because its key is closer to the query. <a class="diagram-full" href="/images/figs/hyperbolic-attention.svg">Enlarge figure</a></figcaption>
+</figure>
+
+<p>The example separates scoring from aggregation. Published architectures make different choices. Hyperbolic Attention Networks uses an Einstein midpoint in Klein coordinates <span class="paper-cite">[<a id="cite-attention-2" href="#ref-attention" title="Hyperbolic Attention Networks (2019)" aria-label="Reference 21. Hyperbolic Attention Networks">21</a>]</span>. HyboNet normalizes a weighted Lorentz sum <span class="paper-cite">[<a id="cite-hybonet" href="#ref-hybonet" title="Fully Hyperbolic Neural Networks (2022)" aria-label="Reference 14. Fully Hyperbolic Neural Networks">14</a>]</span>. Hypformer uses the product $Q_s(K_s^\top V_s)$ in its linear variant, avoiding a full pairwise attention matrix <span class="paper-cite">[<a id="cite-hypformer" href="#ref-hypformer" title="Hypformer: Exploring Efficient Transformer Fully in Hyperbolic Space (2024)" aria-label="Reference 23. Hypformer: Exploring Efficient Transformer Fully in Hyperbolic Space">23</a>]</span>.</p>
+
+<h3 id="42-multi-resolution-processing">4.2 Multi-Resolution Processing</h3>
+
+<p>A query for “camera” and a query for a particular model refer to the same branch at different levels of detail. If radius tracks specificity, a head could attend to a category for broad context and another head to a nearby product for detail. A direct test is to measure attention to ancestors, siblings, and unrelated nodes at each depth while controlling for token frequency and sequence position.</p>
+
+<h3 id="43-hyperbolic-position-encodings">4.3 Hyperbolic Position Encodings</h3>
+
+<p>A token’s sequence index and its position in a hierarchy carry different information. HELM’s hyperbolic rotary positional encoding rotates pairs of spatial coordinates in the query and key while leaving the time coordinate fixed <span class="paper-cite">[<a id="cite-helm" href="#ref-helm" title="HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts (2025)" aria-label="Reference 24. HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts">24</a>]</span>. Each rotation preserves the spatial norm, so the point stays on the hyperboloid. Applying position-dependent rotations changes the score through the relative angle.</p>
+
+<h3 id="44-notable-hyperbolic-transformer-models">4.4 Notable Hyperbolic Transformer Models</h3>
+
+<p>The table follows the model names used in the papers, ordered by conference year. The first two rows describe variants evaluated in the same study <span class="paper-cite">[<a id="cite-helm-2" href="#ref-helm" title="HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts (2025)" aria-label="Reference 24. HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts">24</a>]</span>.</p>
+
+<div class="model-table-wrap" role="region" aria-label="Hyperbolic Transformer model comparison">
+<table class="model-table" role="table">
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Name used in the paper</th><th scope="col" role="columnheader">Key characteristics</th><th scope="col" role="columnheader">Venue</th><th scope="col" role="columnheader">Year</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row"><th scope="row" role="rowheader"><a href="https://arxiv.org/abs/2505.24722">HELM-MiCE</a></th><td role="cell">A learned router combines experts with different negative curvatures. Hyperbolic multi-head latent attention compresses cached keys and values. Evaluated at 120M and 1B parameters.</td><td role="cell"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/d1e2f808a51842eedaf6ef0099d716c6-Abstract-Conference.html">NeurIPS</a></td><td role="cell">2025</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="https://arxiv.org/abs/2505.24722">HELM-D</a></th><td role="cell">Dense decoder with hyperbolic rotary positions and RMS normalization. Evaluated at 115M parameters.</td><td role="cell"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/d1e2f808a51842eedaf6ef0099d716c6-Abstract-Conference.html">NeurIPS</a></td><td role="cell">2025</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="https://arxiv.org/abs/2407.01290">Hypformer</a></th><td role="cell">Linear attention reassociates spatial matrix products, then reconstructs the Lorentz time coordinate. The paper studies large graphs and sequences.</td><td role="cell"><a href="https://doi.org/10.1145/3637528.3672039">KDD</a></td><td role="cell">2024</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="https://arxiv.org/abs/2105.14686">HyboNet</a></th><td role="cell">Direct Lorentz transformations, attention scores based on a squared Lorentzian distance surrogate, and normalized Lorentz centroids. Evaluated on translation and syntax.</td><td role="cell"><a href="https://aclanthology.org/2022.acl-long.389/">ACL</a></td><td role="cell">2022</td></tr>
+    <tr role="row"><th scope="row" role="rowheader"><a href="https://arxiv.org/abs/1805.09786">Hyperbolic Transformer</a></th><td role="cell">The translation model uses hyperbolic distances to score keys and an Einstein midpoint to combine values. Other Transformer components remain Euclidean.</td><td role="cell"><a href="https://iclr.cc/virtual/2019/poster/805">ICLR</a></td><td role="cell">2019</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="5-hyperbolic-foundation-models">5. Hyperbolic Foundation Models</h2>
+
+<p>The phrase “hyperbolic model” can describe very different systems. In one, every Transformer block processes hyperbolic states. In another, a conventional language model reads passages selected by a hyperbolic retriever. The distinction determines what to train, what to measure, and which baseline makes the comparison informative.</p>
+
+<figure class="fig-container diagram" id="geometry-in-foundation-models" style="max-width: 760px">
+  <a href="/images/figs/foundation-model-geometry.svg" aria-label="Enlarge Figure 11. HELM uses hyperbolic layers, HypLoRA adds a geometric update alongside a frozen layer, and HypRAG uses a geometric retriever to supply passages to a generator.">
+    <img src="/images/figs/foundation-model-geometry.svg" width="760" height="352" alt="HELM uses hyperbolic layers, HypLoRA adds a geometric update alongside a frozen layer, and HypRAG uses a geometric retriever to supply passages to a generator." loading="lazy" decoding="async" />
+    
+  </a>
+  <figcaption class="fig-cap"><strong>Figure 11 · Where geometry enters the system.</strong> Teal marks the hyperbolic component. The middle row shows a single adapted layer. The bottom row follows retrieved passages into a generator that can remain unchanged. <a class="diagram-full" href="/images/figs/foundation-model-geometry.svg">Enlarge figure</a></figcaption>
+</figure>
+
+<h3 id="51-hyperbolic-large-language-models">5.1 Hyperbolic Large Language Models</h3>
+
+<p><strong>Pretraining.</strong> HELM-D uses a dense hyperbolic decoder. HELM-MiCE learns to route token representations among experts operating at different negative curvatures <span class="paper-cite">[<a id="cite-helm-3" href="#ref-helm" title="HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts (2025)" aria-label="Reference 24. HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts">24</a>]</span>. The authors evaluated the dense model at 115 million parameters and the mixture at 120 million and 1 billion. The smaller pair offers the closer comparison of the two architectures.</p>
+
+<p><strong>Adaptation.</strong> <a href="/work/hyplora/">HypLoRA</a> freezes the original weights and trains a low-rank update that transforms representations in Lorentz space <span class="paper-cite">[<a id="cite-hyplora" href="#ref-hyplora" title="Hyperbolic Fine-Tuning for Large Language Models (2025)" aria-label="Reference 25. Hyperbolic Fine-Tuning for Large Language Models">25</a>]</span>. Its experiments cover arithmetic and commonsense reasoning. To test the contribution of geometry, compare it with Euclidean LoRA at the same rank, using the same base model and training examples.</p>
+
+<p><strong>Vocabulary prediction.</strong> HypTip changes the geometry of the language model’s output layer. On OpenWebText, the hyperbolic readout achieved lower validation loss in 17 of 20 matched configurations spanning 86 million to 1.32 billion parameters <span class="paper-cite">[<a id="cite-hyptip" href="#ref-hyptip" title="Hyperbolic Language Models: From Zipf to Compute-Optimal Scaling (2026)" aria-label="Reference 26. Hyperbolic Language Models: From Zipf to Compute-Optimal Scaling">26</a>]</span>. This comparison isolates a narrower question than replacing the entire decoder. A related approach, rLLM, learns a positive diagonal metric that depends on the token context <span class="paper-cite">[<a id="cite-rllm" href="#ref-rllm" title="Riemannian Large Language Modeling (2026)" aria-label="Reference 27. Riemannian Large Language Modeling">27</a>]</span>. Such a local metric need not have constant negative curvature.</p>
+
+<h3 id="52-hyperbolic-vision-foundation-models">5.2 Hyperbolic Vision Foundation Models</h3>
+
+<p>Imagine an image search for “camera” followed by “mirrorless camera.” A useful embedding should retrieve a range of camera types for the first query and separate visually similar models for the second. Early work on hyperbolic image embeddings studied classification, image retrieval, and few-shot recognition <span class="paper-cite">[<a id="cite-image" href="#ref-image" title="Hyperbolic Image Embeddings (2020)" aria-label="Reference 28. Hyperbolic Image Embeddings">28</a>]</span>.</p>
+
+<p>A pretrained vision encoder can also supply features to a hyperbolic embedding head. Hyperbolic Vision Transformers maps the encoder output into a Poincaré ball and trains with a pairwise metric-learning objective <span class="paper-cite">[<a id="cite-vit" href="#ref-vit" title="Hyperbolic Vision Transformers: Combining Improvements in Metric Learning (2022)" aria-label="Reference 29. Hyperbolic Vision Transformers: Combining Improvements in Metric Learning">29</a>]</span>. The relevant comparison keeps the encoder fixed in design and varies the output geometry and loss separately.</p>
+
+<h3 id="53-hyperbolic-multi-modal-models">5.3 Hyperbolic Multi-Modal Models</h3>
+
+<p>A caption usually omits details visible in its paired image. For example, “a camera” could describe many images, while a particular photograph fixes a model, viewpoint, and background. A symmetric distance can reward a match, yet the relationship between the description and the image is directional.</p>
+
+<p>MERU maps image and text features onto a shared Lorentz hyperboloid <span class="paper-cite">[<a id="cite-meru" href="#ref-meru" title="Hyperbolic Image-Text Representations (2023)" aria-label="Reference 30. Hyperbolic Image-Text Representations">30</a>]</span>. A contrastive objective scores pairs by negative geodesic distance. An entailment loss also penalizes an image embedding when it falls outside the cone associated with its caption. This second term gives the model a training signal for which representation is more specific.</p>
+
+<h3 id="54-hyperbolic-retrieval-and-generation"><span id="54-key-advantages">5.4 Hyperbolic Retrieval and Generation</span></h3>
+
+<p>For a query about the battery that fits a particular camera, a retriever must distinguish the right manual from manuals for closely related models. A generator then has to extract the correct part number from the selected text.</p>
+
+<p>HypRAG compares two ways to build the retriever <span class="paper-cite">[<a id="cite-hyprag" href="#ref-hyprag" title="HypRAG: Hyperbolic Dense Retrieval for Retrieval Augmented Generation (2026)" aria-label="Reference 31. HypRAG: Hyperbolic Dense Retrieval for Retrieval Augmented Generation">31</a>]</span>. HyTE-H projects pretrained Euclidean representations into Lorentz space, while HyTE-FH encodes text with a fully hyperbolic Transformer. Both use an outward Einstein midpoint to pool token representations. Evaluate retrieval first by measuring whether the right passage appears in the top $k$ results. Then hold the generator fixed and check whether the answer is correct and supported by that passage.</p>
+
+<h2 id="6-challenges-and-opportunities">6. Challenges and Opportunities</h2>
+
+<p><strong>Numerical precision.</strong> The Poincaré ball compresses distant points into a narrow band near its boundary. The Lorentz model can lose precision when large terms nearly cancel <span class="paper-cite">[<a id="cite-stability" href="#ref-stability" title="The Numerical Stability of Hyperbolic Representation Learning (2023)" aria-label="Reference 10. The Numerical Stability of Hyperbolic Representation Learning">10</a>]</span>. Monitor the distance of each point to itself, errors after a round trip between models, and the fraction of values that require clipping.</p>
+
+<p><strong>Curvature and scale.</strong> The area law in Section 1 depends on $r/R$. Changing the curvature radius therefore changes the scale at which branching becomes visible. Compare learned curvature with fixed-curvature models that can tune embedding scale and attention temperature.</p>
+
+<p><strong>Evaluation.</strong> A comparison of attention layers should keep the projection dimensions, training data, and optimization budget comparable. Vary the score and the aggregation rule separately. For retrieval, report recall by hierarchy depth alongside latency and memory use. A gain concentrated in deep categories can disappear in a single average.</p>
+
+<p><strong>Mixed geometry.</strong> A catalog combines a taxonomy with attributes such as price and weight. A product space can assign one factor to the hierarchy and another to continuous features <span class="paper-cite">[<a id="cite-mixed" href="#ref-mixed" title="Learning Mixed-Curvature Representations in Product Spaces (2019)" aria-label="Reference 2. Learning Mixed-Curvature Representations in Product Spaces">2</a>]</span>. Under the standard Riemannian product metric,</p>
+
+<div class="math-block">
+$$\mathcal{M}=\mathcal{M}_1\times\cdots\times\mathcal{M}_m,$$
+$$d_{\mathcal{M}}(\mathbf{x},\mathbf{y})^2=\sum_{j=1}^{m}d_{\mathcal{M}_j}(\mathbf{x}_j,\mathbf{y}_j)^2.$$
+</div>
+
+<p>This decomposition lets us inspect how much each factor contributes to a retrieval decision. For the camera example, changing the query’s price range should affect the attribute component while leaving the requested category intact.</p>
+
+<figure class="fig-container diagram" id="product-ranking" style="max-width: 720px">
+  <a href="/images/figs/product-ranking.svg" aria-label="Enlarge Figure 12. With a target price of 800 dollars, Model A has squared distance ten and Model B has squared distance five.">
+    <img src="/images/figs/product-ranking.svg" width="720" height="238" alt="With a target price of 800 dollars, Model A has squared distance ten and Model B has squared distance five." loading="lazy" decoding="async" />
+    
+  </a>
+  <figcaption class="fig-cap"><strong>Figure 12 · How price changes a ranking.</strong> Model A wins on category alone. If every 100 dollars of price difference counts as one unit, Model B wins overall. The ranking depends on how we scale price relative to category distance. Both models are hypothetical. <a class="diagram-full" href="/images/figs/product-ranking.svg">Enlarge figure</a></figcaption>
+</figure>
+
+<h2 id="7-conclusion">7. Conclusion</h2>
+
+<p>A category, an individual product, and a passage in its manual have different relationships to the same query. Hyperbolic geometry provides room for branching, while the training objective determines how a model uses that room. To understand a result, identify where the model uses curvature, what relation the loss rewards, and which comparison isolates the effect of geometry.</p>
+
+<p>The <a href="/survey/">survey</a> develops the mathematics in more detail. Browse the <a href="/collection#collection-search">Paper Collection</a> for individual studies or the <a href="/events/">tutorials and workshops</a> for teaching materials.</p>
+
+<h2 id="contributors">Contributors</h2>
+
+<p>Menglin Yang, Neil He, Hiren Madhu, Ngoc Bui, Ali Maatouk, Rishabh Anand, Yifei Zhang, Jialin Chen, Jiahong Liu, Bo Xiong, Min Zhou, Irwin King, Melanie Weber, Rex Ying</p>
+
+<p>Invited Speakers: Philip S. Yu, Shirui Pan, Min Zhou, Pascal Mettes, Smita Krishnaswamy</p>
+
+<h2 id="references">References</h2>
+
+<ol class="refs-list">
+
+  
+  <li id="ref-poincare">Maximilian Nickel and Douwe Kiela (2017). <a href="https://proceedings.neurips.cc/paper_files/paper/2017/hash/59dfa2df42d9e3d41f5b02bfc32229dd-Abstract.html">Poincaré Embeddings for Learning Hierarchical Representations</a>. <span class="ref-venue">NeurIPS 30</span>.
+    <a class="ref-return" href="/#cite-poincare" aria-label="Back to text at citation 1" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-mixed">Albert Gu, Frederic Sala, Beliz Gunel, and Christopher Ré (2019). <a href="https://openreview.net/forum?id=HJxeWnCcF7">Learning Mixed-Curvature Representations in Product Spaces</a>. <span class="ref-venue">ICLR</span>. <a href="https://openreview.net/pdf?id=HJxeWnCcF7">PDF</a>
+    <a class="ref-return" href="#cite-mixed" aria-label="Back to text at citation 2" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-survey">Menglin Yang, Zihao Liu, Jiahong Liu, Jindong Li, Linxiao Cao, Buze Zhang, and Irwin King (2026). <a href="/survey/">A Survey of Non-Euclidean Geometric Learning from Hyperbolic to Mixed-Curvature Spaces</a>. <span class="ref-venue">Survey manuscript</span>.
+    <a class="ref-return" href="/#cite-survey" aria-label="Back to text at citation 3" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-geometry">James W. Cannon, William J. Floyd, Richard Kenyon, and Walter R. Parry (1997). <a href="https://library.slmath.org/books/Book31/files/cannon.pdf">Hyperbolic Geometry</a>. <span class="ref-venue">Flavors of Geometry, MSRI Publications 31, pp. 59–115</span>.
+    <a class="ref-return" href="/#cite-geometry" aria-label="Back to text at citation 4" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-trees">Rik Sarkar (2012). <a href="https://doi.org/10.1007/978-3-642-25878-7_34">Low Distortion Delaunay Embedding of Trees in Hyperbolic Plane</a>. <span class="ref-venue">Graph Drawing (GD 2011), LNCS 7034, pp. 355–366</span>.
+    <a class="ref-return" href="/#cite-trees" aria-label="Back to text at citation 5" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-tradeoffs">Frederic Sala, Chris De Sa, Albert Gu, and Christopher Ré (2018). <a href="https://proceedings.mlr.press/v80/sala18a.html">Representation Tradeoffs for Hyperbolic Embeddings</a>. <span class="ref-venue">ICML, PMLR 80, pp. 4460–4469</span>.
+    <a class="ref-return" href="/#cite-tradeoffs" aria-label="Back to text at citation 6" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-gromov">Mikhail Gromov (1987). <a href="https://doi.org/10.1007/978-1-4613-9586-7_3">Hyperbolic Groups</a>. <span class="ref-venue">Essays in Group Theory, MSRI Publications 8, pp. 75–263</span>.
+    <a class="ref-return" href="/#cite-gromov" aria-label="Back to text at citation 7" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-networks">Aaron B. Adcock, Blair D. Sullivan, and Michael W. Mahoney (2013). <a href="https://www.stat.berkeley.edu/~mmahoney/pubs/treelike-icdm13.pdf">Tree-Like Structure in Large Social and Information Networks</a>. <span class="ref-venue">IEEE ICDM, pp. 1–10</span>. <a href="https://doi.org/10.1109/ICDM.2013.77">DOI</a>
+    <a class="ref-return" href="/#cite-networks" aria-label="Back to text at citation 8" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-lorentz">Maximilian Nickel and Douwe Kiela (2018). <a href="https://proceedings.mlr.press/v80/nickel18a.html">Learning Continuous Hierarchies in the Lorentz Model of Hyperbolic Geometry</a>. <span class="ref-venue">ICML, PMLR 80, pp. 3779–3788</span>.
+    <a class="ref-return" href="/#cite-lorentz" aria-label="Back to text at citation 9" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-stability">Gal Mishne, Zhengchao Wan, Yusu Wang, and Sheng Yang (2023). <a href="https://proceedings.mlr.press/v202/mishne23a.html">The Numerical Stability of Hyperbolic Representation Learning</a>. <span class="ref-venue">ICML, PMLR 202, pp. 24925–24949</span>.
+    <a class="ref-return" href="#cite-stability" aria-label="Back to text at citation 10" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-gyro">Abraham A. Ungar (2008). <a href="https://doi.org/10.1142/9789812772305">Analytic Hyperbolic Geometry and Albert Einstein’s Special Theory of Relativity</a>. <span class="ref-venue">World Scientific</span>.
+    <a class="ref-return" href="/#cite-gyro" aria-label="Back to text at citation 11" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hnn">Octavian Ganea, Gary Bécigneul, and Thomas Hofmann (2018). <a href="https://proceedings.neurips.cc/paper_files/paper/2018/hash/dbab2adc8f9d078009ee3fa810bea142-Abstract.html">Hyperbolic Neural Networks</a>. <span class="ref-venue">NeurIPS 31</span>.
+    <a class="ref-return" href="/#cite-hnn" aria-label="Back to text at citation 12" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hnnpp">Ryohei Shimizu, Yusuke Mukuta, and Tatsuya Harada (2021). <a href="https://openreview.net/forum?id=Ec85b0tUwbA">Hyperbolic Neural Networks++</a>. <span class="ref-venue">ICLR</span>. <a href="https://arxiv.org/abs/2006.08210">arXiv</a>
+    <a class="ref-return" href="/#cite-hnnpp" aria-label="Back to text at citation 13" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hybonet">Weize Chen, Xu Han, Yankai Lin, Hexu Zhao, Zhiyuan Liu, Peng Li, Maosong Sun, and Jie Zhou (2022). <a href="https://aclanthology.org/2022.acl-long.389/">Fully Hyperbolic Neural Networks</a>. <span class="ref-venue">ACL, pp. 5672–5686</span>.
+    <a class="ref-return" href="#cite-hybonet" aria-label="Back to text at citation 14" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hgnn">Qi Liu, Maximilian Nickel, and Douwe Kiela (2019). <a href="https://proceedings.neurips.cc/paper_files/paper/2019/hash/103303dd56a731e377d01f6a37badae3-Abstract.html">Hyperbolic Graph Neural Networks</a>. <span class="ref-venue">NeurIPS 32</span>.
+    <a class="ref-return" href="/#cite-hgnn" aria-label="Back to text at citation 15" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hgcn">Ines Chami, Zhitao Ying, Christopher Ré, and Jure Leskovec (2019). <a href="https://proceedings.neurips.cc/paper_files/paper/2019/hash/0415740eaa4d9decbc8da001d3fd805f-Abstract.html">Hyperbolic Graph Convolutional Neural Networks</a>. <span class="ref-venue">NeurIPS 32</span>.
+    <a class="ref-return" href="/#cite-hgcn" aria-label="Back to text at citation 16" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-kgcn">Gregor Bachmann, Gary Bécigneul, and Octavian Ganea (2020). <a href="https://proceedings.mlr.press/v119/bachmann20a.html">Constant Curvature Graph Convolutional Networks</a>. <span class="ref-venue">ICML, PMLR 119, pp. 486–496</span>.
+    <a class="ref-return" href="/#cite-kgcn" aria-label="Back to text at citation 17" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-rsgd">Silvère Bonnabel (2013). <a href="https://doi.org/10.1109/TAC.2013.2254619">Stochastic Gradient Descent on Riemannian Manifolds</a>. <span class="ref-venue">IEEE Transactions on Automatic Control 58(9), pp. 2217–2229</span>. <a href="https://arxiv.org/abs/1111.5280">arXiv</a>
+    <a class="ref-return" href="/#cite-rsgd" aria-label="Back to text at citation 18" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-adam">Gary Bécigneul and Octavian Ganea (2019). <a href="https://openreview.net/forum?id=r1eiqi09K7">Riemannian Adaptive Optimization Methods</a>. <span class="ref-venue">ICLR</span>. <a href="https://arxiv.org/abs/1810.00760">arXiv</a>
+    <a class="ref-return" href="/#cite-adam" aria-label="Back to text at citation 19" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-transformer">Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin (2017). <a href="https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html">Attention Is All You Need</a>. <span class="ref-venue">NeurIPS 30</span>.
+    <a class="ref-return" href="#cite-transformer" aria-label="Back to text at citation 20" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-attention">Caglar Gulcehre, Misha Denil, Mateusz Malinowski, Ali Razavi, Razvan Pascanu, Karl Moritz Hermann, Peter Battaglia, Victor Bapst, David Raposo, Adam Santoro, and Nando de Freitas (2019). <a href="https://iclr.cc/virtual/2019/poster/805">Hyperbolic Attention Networks</a>. <span class="ref-venue">ICLR</span>. <a href="https://arxiv.org/abs/1805.09786">arXiv</a>
+    <a class="ref-return" href="#cite-attention" aria-label="Back to text at citation 21" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-frechet">Aaron Lou, Isay Katsman, Qingxuan Jiang, Serge Belongie, Ser-Nam Lim, and Christopher De Sa (2020). <a href="https://proceedings.mlr.press/v119/lou20a.html">Differentiating through the Fréchet Mean</a>. <span class="ref-venue">ICML, PMLR 119, pp. 6393–6403</span>.
+    <a class="ref-return" href="#cite-frechet" aria-label="Back to text at citation 22" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hypformer">Menglin Yang, Harshit Verma, Delvin Ce Zhang, Jiahong Liu, Irwin King, and Rex Ying (2024). <a href="https://doi.org/10.1145/3637528.3672039">Hypformer: Exploring Efficient Transformer Fully in Hyperbolic Space</a>. <span class="ref-venue">KDD, pp. 3770–3781</span>. <a href="https://arxiv.org/abs/2407.01290">arXiv</a>
+    <a class="ref-return" href="#cite-hypformer" aria-label="Back to text at citation 23" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-helm">Neil He, Rishabh Anand, Hiren Madhu, Ali Maatouk, Smita Krishnaswamy, Leandros Tassiulas, Menglin Yang, and Rex Ying (2025). <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/d1e2f808a51842eedaf6ef0099d716c6-Abstract-Conference.html">HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts</a>. <span class="ref-venue">NeurIPS 38</span>. <a href="https://github.com/graph-and-geometric-learning/helm">Code</a>
+    <a class="ref-return" href="#cite-helm" aria-label="Back to text at citation 24" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hyplora">Menglin Yang, Ram Samarth B B, Aosong Feng, Bo Xiong, Jiahong Liu, Irwin King, and Rex Ying (2025). <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/2a711847bb13b3c55ad74853b7efd70a-Abstract-Conference.html">Hyperbolic Fine-Tuning for Large Language Models</a>. <span class="ref-venue">NeurIPS 38</span>. <a href="/work/hyplora/">Project</a>
+    <a class="ref-return" href="#cite-hyplora" aria-label="Back to text at citation 25" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hyptip">Jinrui Lin, Menglin Yang, and Rex Ying (2026). <a href="https://neurips.cc/virtual/2026/poster/148771">Hyperbolic Language Models: From Zipf to Compute-Optimal Scaling</a>. <span class="ref-venue">NeurIPS</span>.
+    <a class="ref-return" href="#cite-hyptip" aria-label="Back to text at citation 26" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-rllm">Shu Xu, Jiahong Liu, Wenhao Zhuang, Jiabao Li, Yefan Wang, Ming Sun, and Menglin Yang (2026). <a href="https://aclanthology.org/2026.findings-emnlp.2087/">Riemannian Large Language Modeling</a>. <span class="ref-venue">Findings of EMNLP, pp. 44427–44440</span>.
+    <a class="ref-return" href="#cite-rllm" aria-label="Back to text at citation 27" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-image">Valentin Khrulkov, Leyla Mirvakhabova, Evgeniya Ustinova, Ivan Oseledets, and Victor Lempitsky (2020). <a href="https://openaccess.thecvf.com/content_CVPR_2020/html/Khrulkov_Hyperbolic_Image_Embeddings_CVPR_2020_paper.html">Hyperbolic Image Embeddings</a>. <span class="ref-venue">CVPR, pp. 6418–6428</span>.
+    <a class="ref-return" href="#cite-image" aria-label="Back to text at citation 28" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-vit">Aleksandr Ermolov, Leyla Mirvakhabova, Valentin Khrulkov, Nicu Sebe, and Ivan Oseledets (2022). <a href="https://openaccess.thecvf.com/content/CVPR2022/html/Ermolov_Hyperbolic_Vision_Transformers_Combining_Improvements_in_Metric_Learning_CVPR_2022_paper.html">Hyperbolic Vision Transformers: Combining Improvements in Metric Learning</a>. <span class="ref-venue">CVPR, pp. 7409–7419</span>.
+    <a class="ref-return" href="#cite-vit" aria-label="Back to text at citation 29" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-meru">Karan Desai, Maximilian Nickel, Tanmay Rajpurohit, Justin Johnson, and Shanmukha Ramakrishna Vedantam (2023). <a href="https://proceedings.mlr.press/v202/desai23a.html">Hyperbolic Image-Text Representations</a>. <span class="ref-venue">ICML, PMLR 202, pp. 7694–7731</span>.
+    <a class="ref-return" href="#cite-meru" aria-label="Back to text at citation 30" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+  
+  <li id="ref-hyprag">Hiren Madhu, Ngoc Bui, Ali Maatouk, Leandros Tassiulas, Smita Krishnaswamy, Menglin Yang, Sukanta Ganguly, Kiran Srinivasan, and Zhitao Ying (2026). <a href="https://proceedings.mlr.press/v306/madhu26a.html">HypRAG: Hyperbolic Dense Retrieval for Retrieval Augmented Generation</a>. <span class="ref-venue">ICML, PMLR 306, pp. 85524–85547</span>. <a href="https://arxiv.org/pdf/2602.07739">PDF</a>
+    <a class="ref-return" href="#cite-hyprag" aria-label="Back to text at citation 31" title="Back to text"><span aria-hidden="true">↩</span><span class="return-label"> Back to text</span></a>
+  </li>
+
+</ol>
+
+      <nav class="guide-pagination" aria-label="Guide pages">
+        
+        <a href="/#introduction" rel="prev"><span aria-hidden="true">←</span> Previous</a>
+        
+        <a href="/#introduction" aria-label="Page 1">1</a>
+        <a href="#4-hyperbolic-transformers" aria-label="Page 2" aria-current="page">2</a>
+        
+        <span role="link" aria-disabled="true">Next <span aria-hidden="true">→</span></span>
+        
+      </nav>
+    </div>
+  </div>
+</article>
+
+      </div>
+    </main>
+
+  </body>
+
+</html>

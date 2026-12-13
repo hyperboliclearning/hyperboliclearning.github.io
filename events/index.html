@@ -11,8 +11,8 @@
 <meta name="generator" content="Jekyll v4.3.4" />
 <meta property="og:title" content="Events" />
 <meta property="og:locale" content="en_US" />
-<meta name="description" content="By leveraging hyperbolic space’s unique properties, we aim to develop more efficient, scalable, and expressive models that can better understand and process complex data, leading to advancements in various applications." />
-<meta property="og:description" content="By leveraging hyperbolic space’s unique properties, we aim to develop more efficient, scalable, and expressive models that can better understand and process complex data, leading to advancements in various applications." />
+<meta name="description" content="Tutorials and workshops on hyperbolic learning, with presentation slides, schedules and accepted papers." />
+<meta property="og:description" content="Tutorials and workshops on hyperbolic learning, with presentation slides, schedules and accepted papers." />
 <link rel="canonical" href="https://hyperboliclearning.github.io/events/" />
 <meta property="og:url" content="https://hyperboliclearning.github.io/events/" />
 <meta property="og:site_name" content="Home" />
@@ -20,12 +20,17 @@
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="Events" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"By leveraging hyperbolic space’s unique properties, we aim to develop more efficient, scalable, and expressive models that can better understand and process complex data, leading to advancements in various applications.","headline":"Events","url":"https://hyperboliclearning.github.io/events/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"Tutorials and workshops on hyperbolic learning, with presentation slides, schedules and accepted papers.","headline":"Events","url":"https://hyperboliclearning.github.io/events/"}</script>
 <!-- End Jekyll SEO tag -->
 <!-- Main CSS File -->
   <link rel="stylesheet" href="/assets/main.css">
   <!-- HypLoRA-style global theme -->
   <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" href="/assets/site-navigation.css">
+  <link rel="stylesheet" href="/assets/events.css">
+  
+    <link rel="stylesheet" href="/assets/reading.css">
   
   <!-- Optional Feed Metadata -->
   <!--<link type="application/atom+xml" rel="alternate" href="https://hyperboliclearning.github.io/feed.xml" title="Home" />-->
@@ -53,75 +58,197 @@
     }
   </style>
 </head>
-<body>
-    <main class="page-content" aria-label="Content">
+<body class="reading-page events-page"><header class="hl-header">
+  <div class="hl-nav">
+    <a class="hl-brand" href="/">
+      <svg width="32" height="32" aria-hidden="true" viewBox="-18 -18 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle r="16"/>
+        <path d="M0 -16 A16 16 0 0 0 16 0 A16 16 0 0 0 0 16 A16 16 0 0 0 -16 0 A16 16 0 0 0 0 -16 Z"/>
+        <path d="M0 -16 A16 16 0 0 0 16 0 A16 16 0 0 0 0 16 A16 16 0 0 0 -16 0 A16 16 0 0 0 0 -16 Z" transform="rotate(45)"/>
+      </svg>
+      Hyperbolic Learning
+    </a>
+    <button type="button" aria-label="Toggle navigation" aria-controls="hl-menu" aria-expanded="false" hidden>
+      <svg width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav id="hl-menu" aria-label="Site navigation">
+      <a href="/">Home</a>
+      <a href="/survey/">Survey</a>
+      <a href="/collection">Paper Collection</a>
+      <a href="/events/" aria-current="page">Events</a>
+      <a class="hl-github" href="https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<script>
+(() => {
+  const menu = document.getElementById('hl-menu');
+  const toggle = menu.previousElementSibling;
+  toggle.hidden = false;
+  const setOpen = open => toggle.setAttribute('aria-expanded', String(open));
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', () => setOpen(false));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (!toggle.parentElement.contains(event.target)) setOpen(false);
+  });
+})();
+</script>
+<main class="page-content" aria-label="Content">
       <div class="wrapper">
-        <style>
-.ev-card {
-  max-width: 860px;
-  margin: 2rem auto;
-  background: var(--surface, #fff);
-  border: 1px solid var(--border, #e5e2dd);
-  border-radius: 12px;
-  padding: 2.5rem 2.8rem;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.06), 0 1px 4px rgba(0,0,0,0.04);
-  position: relative;
-  overflow: hidden;
-}
-.ev-card::before {
-  content: '';
-  position: absolute; top: 0; left: 0; right: 0; height: 3px;
-  background: linear-gradient(90deg, var(--primary, #3a5a7c), var(--accent, #c0603c), var(--primary, #3a5a7c));
-  opacity: 0.7;
-}
-.ev-card h2 {
-  font-family: 'Source Sans Pro', 'Inter', sans-serif;
-  font-size: 1.55em;
-  font-weight: 700;
-  color: var(--heading, #1e2a36);
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-top: 0;
-  border: none;
-}
-.ev-card h2::before {
-  content: '';
-  display: inline-block;
-  width: 4px; height: 0.85em;
-  background: linear-gradient(180deg, var(--primary, #3a5a7c), var(--primary-light, #4d7a9e));
-  border-radius: 2px;
-  flex-shrink: 0;
-}
-.ev-card p { color: var(--text, #3d424a); font-size: 1em; line-height: 1.8; }
-.ev-card ul { padding-left: 1.2em; }
-.ev-card li { margin-bottom: 0.6em; color: var(--text, #3d424a); }
-.ev-card a { color: var(--primary, #3a5a7c); font-weight: 600; text-decoration: none; transition: color 0.2s; }
-.ev-card a:hover { color: var(--accent, #c0603c); text-decoration: underline; }
-</style>
+        <article class="event-directory">
+  <header class="event-heading">
+    <h1>Events</h1>
+    <nav aria-label="On this page">
+      <a href="#past-tutorials">Past tutorials</a>
+      <a href="#workshops">Workshops</a>
+      <a href="#community-and-resources">Resources</a>
+    </nav>
+  </header>
 
-<div class="ev-card">
+  
+  <section id="tutorials" class="event-feature" aria-labelledby="wsdm-heading">
+    <p class="event-date">Upcoming tutorial</p>
+    <h2 id="wsdm-heading"><a href="/events/wsdm2027tutorial">WSDM 2027 Tutorial</a></h2>
+    <p class="event-name">Hyperbolic Foundation Models for Web Search, Recommendation, and Structured Retrieval</p>
+    <p class="event-when"><time datetime="2027-02-15">February 15, 2027</time> &nbsp;·&nbsp; Hong Kong</p>
+    <a class="event-details" href="/events/wsdm2027tutorial">View tutorial <span aria-hidden="true">→</span></a>
+  </section>
 
-  <h2 id="events">Events</h2>
+  
+  
+  
+  
+  
+  <section class="event-archive" aria-labelledby="past-tutorials">
+    <h2 id="past-tutorials">Past tutorials</h2>
+    <ul>
+    
+      <li>
+        <div class="event-place">
+          <strong>KDD 2026</strong>
+          <span><time datetime="2026-08-09">Aug 9</time> · Jeju</span>
+        </div>
+        <h3><a href="/events/kdd2026tutorial">Hyperbolic Learning for Structured Data, Knowledge, and Memory</a></h3>
+        <div class="event-materials">
+        
+          <a href="/events/kdd2026tutorial#tutorial-topics" aria-label="KDD 2026 Topics">Topics <span aria-hidden="true">→</span></a>
+        
+        </div>
+      </li>
+    
+      <li>
+        <div class="event-place">
+          <strong>AAAI 2026</strong>
+          <span><time datetime="2026-01-20">Jan 20</time> · Singapore</span>
+        </div>
+        <h3><a href="/events/aaai2026tutorial">Hyperbolic Geometry for Foundation Models</a></h3>
+        <div class="event-materials">
+        
+          <a href="/events/aaai2026tutorial#tutorial-outline" aria-label="AAAI 2026 Outline">Outline <span aria-hidden="true">→</span></a>
+        
+        </div>
+      </li>
+    
+      <li>
+        <div class="event-place">
+          <strong>KDD 2025</strong>
+          <span><time datetime="2025-08-04">Aug 4</time> · Toronto</span>
+        </div>
+        <h3><a href="/events/kdd2025tutorial">Hyperbolic Deep Learning for Foundation Models</a></h3>
+        <div class="event-materials">
+        
+          <a href="/events/materials/kdd25.pdf" aria-label="KDD 2025 Slides (PDF)">Slides (PDF) <span aria-hidden="true">→</span></a>
+        
+        </div>
+      </li>
+    
+      <li>
+        <div class="event-place">
+          <strong>KDD 2023</strong>
+          <span><time datetime="2023-08-06">Aug 6</time> · Long Beach</span>
+        </div>
+        <h3><a href="https://hyperbolicgnn.github.io/">Hyperbolic Graph Neural Networks: A Tutorial on Methods and Applications <span aria-hidden="true">↗</span></a></h3>
+        <div class="event-materials">
+        
+          <a href="https://github.com/hyperbolicgnn/hyperbolicgnn.github.io/blob/master/HGNN-Tutorial-KDD2023.pdf" aria-label="KDD 2023 Slides (PDF)">Slides (PDF) <span aria-hidden="true">↗</span></a>
+        
+        </div>
+      </li>
+    
+    </ul>
+  </section>
+  
+  
+  
+  
+  <section class="event-archive" aria-labelledby="workshops">
+    <h2 id="workshops">Workshops</h2>
+    <ul>
+    
+      <li>
+        <div class="event-place">
+          <strong>KDD 2026</strong>
+          <span><time datetime="2026-08-09">Aug 9</time> · Jeju</span>
+        </div>
+        <h3><a href="/events/kdd2026workshop">Geometric Space, Architecture and Learning Objectives for Large Pre-Trained Models (GALOP)</a></h3>
+        <div class="event-materials">
+        
+          <a href="/events/kdd2026workshop#program" aria-label="KDD 2026 Program">Program <span aria-hidden="true">→</span></a>
+        
+          <a href="/events/kdd2026workshop#accepted-papers" aria-label="KDD 2026 Papers">Papers <span aria-hidden="true">→</span></a>
+        
+        </div>
+      </li>
+    
+      <li>
+        <div class="event-place">
+          <strong>NeurIPS 2025</strong>
+          <span><time datetime="2025-12-07">Dec 7</time> · San Diego</span>
+        </div>
+        <h3><a href="/events/neurips2025negelworkshop">Non-Euclidean Foundation Models and Geometric Learning (NEGEL)</a></h3>
+        <div class="event-materials">
+        
+          <a href="/events/neurips2025negelworkshop#4-tentative-schedule-san-diego-local-time" aria-label="NeurIPS 2025 Schedule">Schedule <span aria-hidden="true">→</span></a>
+        
+          <a href="/events/neurips2025negelworkshop#5-invited-speakers-and-panelists" aria-label="NeurIPS 2025 Speakers">Speakers <span aria-hidden="true">→</span></a>
+        
+        </div>
+      </li>
+    
+      <li>
+        <div class="event-place">
+          <strong>TheWebConf 2025</strong>
+          <span><time datetime="2025-04-29">Apr 29</time> · Sydney</span>
+        </div>
+        <h3><a href="/events/www2025workshop">Non-Euclidean Foundation Models and Geometric Learning (NEGEL)</a></h3>
+        <div class="event-materials">
+        
+          <a href="/events/www2025workshop#workshop-agenda" aria-label="TheWebConf 2025 Agenda">Agenda <span aria-hidden="true">→</span></a>
+        
+          <a href="/events/www2025workshop#accepted-papers" aria-label="TheWebConf 2025 Papers">Papers <span aria-hidden="true">→</span></a>
+        
+        </div>
+      </li>
+    
+    </ul>
+  </section>
+  
 
-  <p>Welcome to our events page! Here you can find information about our tutorials, workshops, and more.</p>
-
-  <ul>
-    <li><a href="/events/kdd2026tutorial">KDD 2026 Hyperbolic Learning Tutorial (🔥)</a></li>
-    <li><a href="/events/kdd2026workshop">KDD 2026 Geometric Learning Workshop (🔥)</a></li>
-    <li><a href="/events/neurips2025negelworkshop">NeurIPS 2025 NEGEL Workshop</a></li>
-    <li><a href="/events/aaai2026tutorial">AAAI 2026 Hyperbolic FM Tutorial</a></li>
-    <li><a href="/events/kdd2025tutorial">KDD 2025 Hyperbolic FM Tutorial</a></li>
-    <li><a href="/events/www2025workshop">WWW 2025 NEGEL Workshop</a></li>
-    <li><a href="https://hyperbolicgnn.github.io/">KDD 2023 Tutorial - Website</a></li>
-    <li><a href="https://join.slack.com/t/hyperboliclearning/shared_invite/zt-1qcqgtwfr-HpsRSzDhvkAEal6dOnKDvA">Slack channel for more discussions and tracking updates!</a></li>
-    <li><a href="/collection">Awesome Hyperbolic Representation and Deep Learning Repository</a></li>
-  </ul>
-
-</div>
+  <section class="event-resources" aria-labelledby="community-and-resources">
+    <h2 id="community-and-resources">Community and resources</h2>
+    <p>Join the <a href="https://join.slack.com/t/hyperboliclearning/shared_invite/zt-1qcqgtwfr-HpsRSzDhvkAEal6dOnKDvA">Hyperbolic Learning Slack group</a> for event announcements and research discussions. For background reading, explore the <a href="/survey/">survey</a> or search the <a href="/collection#collection-search">Paper Collection</a>.</p>
+  </section>
+</article>
 
       </div>
     </main>
+
   </body>
 
 </html>
