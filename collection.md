@@ -279,7 +279,7 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 ## Latest Update
 
-- December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
+- December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026) and [LLM Orchestration with Geometry-Aware Memory](#icbdml-2026) (ICBDML 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
 - November 30, 2026: add LoG 2026 paper 🔥
 - November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata
 - November 8, 2026: add NeurIPS 2026 papers
@@ -730,6 +730,11 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Dual-Domain Multimodal Hyperbolic Fusion for Cardiopulmonary Disease Diagnosis in Emergency Care](https://openaccess.thecvf.com/content/WACV2026/html/Nan_Dual-Domain_Multimodal_Hyperbolic_Fusion_for_Cardiopulmonary_Disease_Diagnosis_in_Emergency_WACV_2026_paper.html), WACV 2026 \
 *Ke Nan, Maggie Samaan, Benjamin Burns, Xia Ning, Yuchi Han, Yuan Xue*
 
+#### ICBDML 2026
+
+1. [LLM Orchestration with Geometry-Aware Memory](https://doi.org/10.1109/ICBDML68582.2026.11544690), ICBDML 2026 \
+*Dhruv Mojila*
+
 #### WSDM 2026
 
 1. [PR-CapsNet: Pseudo-Riemannian Capsule Network with Adaptive Curvature Routing for Graph Learning](https://wsdm-conference.org/2026/index.php/accepted-papers/), WSDM 2026 \
@@ -1101,6 +1106,9 @@ Anoushka Vyas, Nurendra Choudhary, Mehrdad Khatir, Chandan K. Reddy
 
 1. [Manify: A Python Library for Learning Non-Euclidean Representations](https://arxiv.org/abs/2503.09576) \
    Philippe Chlenski, Kaizhu Du, Dylan Satow, Itsik Pe'er
+
+1. [poincare-memory: hierarchy-aware, time-aware memory for LLM agents on the Poincaré ball](https://github.com/dhruvmojila/poincare-memory), [poincare-ball (TypeScript)](https://github.com/dhruvmojila/poincare-explainer/tree/main/packages/poincare-ball), ICBDML 2026 \
+Dhruv Mojila
 
 ### 1.4 Tutorials
 
@@ -1580,6 +1588,9 @@ Zekun Wang, Jingjie Zeng, Yingxu Li, Hongfei Lin, Liang Yang
 
 1. [Generalizing Graph Foundation Models via Hyperbolic Retrieval-Augmented Generation](https://dl.acm.org/doi/10.1145/3770855.3817750), KDD 2026 \
 Yifan Jin, Qirui Ji, Bin Qin, Jiangmeng Li, Lixiang Liu, Fuchun Sun, Changwen Zheng
+
+1. [LLM Orchestration with Geometry-Aware Memory](https://doi.org/10.1109/ICBDML68582.2026.11544690), ICBDML 2026 \
+*Dhruv Mojila*
 
 ## 3. Domain Applications
 
