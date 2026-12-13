@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{% include home-styles.html %}
+{% assign first_url = '/' | relative_url %}
+{% assign second_url = '/page/2/' | relative_url %}
+{% if page.url == '/' %}
+  {% assign current_page = 1 %}
+  {% assign second_prefix = second_url %}
+{% else %}
+  {% assign current_page = 2 %}
+  {% assign first_prefix = first_url %}
+{% endif %}
+{% assign first_start = first_prefix | append: '#introduction' %}
+{% assign second_start = second_prefix | append: '#4-hyperbolic-transformers' %}
+<article class="post">
+  {%- assign home = site.pages | where: "url", "/" | first %}
+  {% include home-intro.html home=home %}
+  <div class="post-content">
+    <nav class="sticky-outline" aria-label="Guide contents">
+      <details open>
+        <summary>Contents · Page {{ current_page }} of 2</summary>
+        <p class="outline-title" id="outline-one">Page 1</p>
+        <ul aria-labelledby="outline-one">
+          <li><a href="#recent-papers-and-events">Recent Papers and Events</a></li>
+          <li><a href="{{ first_start }}">Introduction</a></li>
+          <li><a href="{{ first_prefix }}#1-hyperbolic-geometry">Hyperbolic Geometry</a></li>
+          <li class="demo-link"><a href="{{ first_prefix }}#geometry-interactive">Distance and area</a></li>
+          <li><a href="{{ first_prefix }}#2-hyperbolic-models">Hyperbolic Models</a></li>
+          <li class="demo-link"><a href="{{ first_prefix }}#projection-interactive">Model projection</a></li>
+          <li><a href="{{ first_prefix }}#3-hyperbolic-neural-networks">Hyperbolic Neural Networks</a></li>
+        </ul>
+        <p class="outline-title" id="outline-two">Page 2</p>
+        <ul aria-labelledby="outline-two">
+          <li><a href="{{ second_start }}">Hyperbolic Transformers</a></li>
+          <li><a href="{{ second_prefix }}#5-hyperbolic-foundation-models">Hyperbolic Foundation Models</a></li>
+          <li><a href="{{ second_prefix }}#6-challenges-and-opportunities">Challenges and Opportunities</a></li>
+          <li><a href="{{ second_prefix }}#7-conclusion">Conclusion</a></li>
+          <li><a href="{{ second_prefix }}#contributors">Contributors</a></li>
+          <li><a href="{{ second_prefix }}#references">References</a></li>
+        </ul>
+      </details>
+    </nav>
+    <div class="home-article">
+      {% if current_page == 2 %}
+      <header class="guide-continuation">
+        <a href="{{ first_start }}" rel="prev"><span aria-hidden="true">←</span> Back to page 1</a>
+        <span>Page 2 of 2</span>
+      </header>
+      {% endif %}
+      {{ content }}
+      <nav class="guide-pagination" aria-label="Guide pages">
+        {% if current_page == 1 %}
+        <span role="link" aria-disabled="true"><span aria-hidden="true">←</span> Previous</span>
+        {% else %}
+        <a href="{{ first_start }}" rel="prev"><span aria-hidden="true">←</span> Previous</a>
+        {% endif %}
+        <a href="{{ first_start }}" aria-label="Page 1"{% if current_page == 1 %} aria-current="page"{% endif %}>1</a>
+        <a href="{{ second_start }}" aria-label="Page 2"{% if current_page == 2 %} aria-current="page"{% endif %}>2</a>
+        {% if current_page == 1 %}
+        <a href="{{ second_start }}" rel="next">Next <span aria-hidden="true">→</span></a>
+        {% else %}
+        <span role="link" aria-disabled="true">Next <span aria-hidden="true">→</span></span>
+        {% endif %}
+      </nav>
+    </div>
+  </div>
+</article>

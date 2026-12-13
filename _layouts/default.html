@@ -3,7 +3,7 @@
 
   {%- include head.html -%}
 
-  <body>
+  <body{% if page.home %} class="learning-home"{% elsif page.path == 'collection.md' or page.path contains 'events/' %} class="reading-page{% if page.url == '/events/' %} events-page{% endif %}"{% endif %}>
 
     {%- include header.html -%}
 

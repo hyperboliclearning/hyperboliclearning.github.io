@@ -1,0 +1,315 @@
+<style>
+.home-article h2, .home-article h3 { scroll-margin-top: 90px; }
+/* ---- Section titles (h2): chapter-divider style ---- */
+.home-article h2 {
+  margin: 2em 0 0.6em 0;
+  padding: 0.7em 0 0 0;
+  font-size: 1.55em;
+  font-weight: 700;
+  color: var(--primary, #3a5a7c);
+  letter-spacing: -0.015em;
+  display: block;
+  border-top: 2px solid var(--primary, #3a5a7c);
+  position: relative;
+}
+.home-article h2::before {
+  display: none !important;
+  content: none !important;
+}
+/* ---- Subsection titles (h3): clean numbered marker ---- */
+.home-article h3 {
+  margin: 1.4em 0 0.5em 0;
+  padding: 0;
+  font-size: 1.12em;
+  font-weight: 600;
+  color: var(--primary, #3a5a7c);
+  letter-spacing: -0.005em;
+  border: none;
+  display: block;
+  position: relative;
+}
+.home-article h3::before,
+.home-article h3::after {
+  display: none !important;
+  content: none !important;
+}
+/* No leading bar — clean, blue subsection title */
+.home-article h3 {
+  padding-left: 0;
+  border-left: none;
+  border-radius: 0;
+}
+.notation-note {
+  background: var(--bg, #f7f5f2);
+  border-left: 3px solid var(--primary, #3a5a7c);
+  border-radius: 0 8px 8px 0;
+  padding: 0.85rem 1rem;
+  margin: 1.1rem 0;
+  font-size: 0.92rem;
+}
+.notation-note p:last-child { margin-bottom: 0; }
+.math-block mjx-container[display="true"] { width: max-content; min-width: 100%; margin: 0 !important; }
+.math-block mjx-container[display="true"] + mjx-container[display="true"] { margin-top: 0.65em !important; }
+.home-article ul, .home-article ol { margin-bottom: 0.9em; }
+.home-article li { margin-bottom: 0.25em; }
+
+/* Body links use the same slate blue as subsection titles */
+.home-article p a,
+.home-article li a {
+  color: var(--primary, #3a5a7c);
+  text-decoration: none;
+}
+.home-article p a:hover,
+.home-article li a:hover {
+  color: var(--accent, #c0603c);
+  text-decoration: underline;
+}
+
+/* ---- Critical-question callout (uses site primary palette) ---- */
+.callout-question {
+  background: linear-gradient(135deg, #f1f5f9 0%, #f7f5f2 100%);
+  border-left: 4px solid var(--primary, #3a5a7c);
+  color: var(--heading, #1e2a36);
+  font-weight: 600;
+  font-size: 1.02em;
+  line-height: 1.6;
+  padding: 0.95rem 1.2rem;
+  margin: 1.1em 0;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(58, 90, 124, 0.08);
+}
+.callout-question::before {
+  content: "❝ ";
+  color: var(--primary, #3a5a7c);
+  font-size: 1.3em;
+  font-weight: 700;
+  margin-right: 0.15em;
+}
+
+/* Center display math and keep long expressions scrollable on narrow screens. */
+.math-block {
+  margin: 1.15em auto;
+  padding-block: .25em;
+  text-align: center;
+  overflow-x: auto;
+  color: var(--heading, #1e2a36);
+}
+
+/* ---- Citation block: matches palette ---- */
+.cite-block {
+  background: var(--bg, #f7f5f2);
+  border: 1px solid var(--border, #e5e2dd);
+  border-left: 3px solid var(--primary, #3a5a7c);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  position: relative;
+  margin-top: 0.8em;
+}
+.cite-block pre {
+  margin: 0; color: var(--text, #3d424a); font-size: 0.78rem; line-height: 1.6;
+  white-space: pre-wrap; word-break: break-all;
+  font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+  background: transparent; padding: 0; border-radius: 0;
+}
+.cite-block .copy-btn {
+  position: absolute; top: 0.6rem; right: 0.7rem;
+  font-size: 0.72rem; color: var(--primary, #3a5a7c);
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #e5e2dd);
+  padding: 0.3em 0.8em; border-radius: 6px;
+  cursor: pointer; transition: all 0.2s;
+  font-family: 'Inter', sans-serif; font-weight: 600;
+}
+.cite-block .copy-btn:hover {
+  background: var(--primary, #3a5a7c);
+  color: #fff;
+}
+
+/* ---- Figures ---- */
+.fig-container {
+  text-align: center;
+  margin: 1.75em 0;
+}
+.fig-container > a { cursor: zoom-in; }
+.fig-container.fig-compact { max-width: 640px; margin-left: auto; margin-right: auto; }
+.fig-container img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.fig-container .fig-cap {
+  font-size: 0.86em;
+  color: var(--text-soft, #6b7280);
+  margin-top: 1em;
+  text-align: left;
+  text-wrap: pretty;
+  line-height: 1.55;
+}
+
+/* ---- Interactive geometry plots ---- */
+#geometry-interactive { scroll-margin-top: 90px; }
+.geometry-charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem clamp(1.5rem, 3vw, 2.5rem);
+  text-align: left;
+}
+.geometry-chart { min-width: 0; }
+.geometry-chart .chart-title { margin: 0 0 4px; color: var(--heading, #1e2a36); font-size: 0.88rem; font-weight: 600; }
+.geometry-chart svg { display: block; width: 100%; height: auto; overflow: visible; font-family: inherit; touch-action: pan-y; }
+.chart-grid { stroke: #e5e8ec; stroke-width: 1; }
+.chart-axis { stroke: #aeb9c5; stroke-width: 1; }
+.chart-label { fill: #586575; font-size: 12px; }
+.chart-curve { fill: none; stroke-width: 2.5; stroke-linecap: round; }
+.chart-guide { stroke: #94a3b8; stroke-width: 1; stroke-dasharray: 4 4; }
+.chart-marker { stroke: white; stroke-width: 1.5; }
+.chart-hitbox { fill: transparent; cursor: crosshair; }
+.chart-controls { display: flex; align-items: center; gap: 9px; margin-top: 8px; }
+.chart-controls label { flex: 1; color: var(--text-soft, #6b7280); font-size: 0.78rem; white-space: nowrap; }
+.chart-controls input { width: 100%; display: block; margin: 7px 0 0; accent-color: var(--primary, #3a5a7c); cursor: pointer; }
+.chart-play {
+  flex-shrink: 0;
+  min-width: 58px;
+  min-height: 36px;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: var(--primary, #3a5a7c);
+  font: inherit;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.chart-play:hover { text-decoration: underline; text-underline-offset: .22em; }
+.chart-play:focus-visible, .chart-controls input:focus-visible { outline: 2px solid var(--primary, #3a5a7c); outline-offset: 3px; }
+.chart-values { min-height: 3.4em; margin: 8px 0 0; color: var(--text, #3d424a); font-size: 0.78rem; line-height: 1.65; font-variant-numeric: tabular-nums; }
+.chart-values .hyp-value { color: #c0392b; }
+.chart-values .eu-value { color: #222222; }
+.chart-help { margin: 6px 0 0; color: var(--text-soft, #6b7280); font-size: 0.73rem; }
+@media (max-width: 600px) {
+  .geometry-charts { grid-template-columns: 1fr; gap: 1.75rem; }
+}
+
+/* ---- Model comparison: keep long descriptions readable on small screens ---- */
+.model-table-wrap { overflow-x: auto; margin: 1em 0; border: 1px solid var(--border, #e5e2dd); border-radius: 8px; }
+.model-table { width: 100%; min-width: 620px; margin: 0; border-collapse: collapse; font-size: 0.88rem; line-height: 1.55; }
+.model-table th, .model-table td { padding: 0.75rem 0.85rem; text-align: left; vertical-align: top; border: 0; border-bottom: 1px solid var(--border, #e5e2dd); }
+.model-table thead th { color: var(--heading, #1e2a36); background: var(--bg, #f7f5f2); font-weight: 600; }
+.model-table tbody th { width: 18%; font-weight: 600; }
+.model-table td:nth-child(3), .model-table td:nth-child(4) { white-space: nowrap; }
+.model-table tbody tr:last-child th, .model-table tbody tr:last-child td { border-bottom: 0; }
+.model-table a { color: var(--primary, #3a5a7c); }
+.model-table a:hover { color: var(--accent, #c0603c); text-decoration: underline; }
+@media (max-width: 780px) {
+  /* Keep the column names available to screen readers when each row becomes a grid. */
+  .model-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .model-table-wrap, .home-article .model-table, .model-table tbody {
+    display: block;
+    min-width: 0;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+  }
+  .model-table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: baseline;
+    gap: .4rem .55rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--hairline);
+    background: transparent;
+  }
+  .model-table tbody th, .home-article .model-table tbody td {
+    display: block;
+    width: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .model-table tbody th { font-size: 1rem; overflow-wrap: anywhere; }
+  .model-table tbody th + td {
+    grid-area: 2 / 1 / 3 / -1;
+    font-size: .95rem;
+    color: #334759;
+  }
+  .model-table tbody td:nth-child(n+3) { font-size: .875rem; color: #536877; }
+  .model-table tbody td a { color: var(--sea); }
+}
+
+/* ---- Section divider for Challenges/Opportunities ---- */
+.section-lead {
+  color: var(--primary, #3a5a7c);
+  font-weight: 600;
+  font-size: 1.02em;
+  margin: 0.6em 0 0.4em 0;
+  padding-left: 0.7rem;
+  border-left: 3px solid var(--primary, #3a5a7c);
+}
+
+/* ---- References ---- */
+.refs-list { padding-left: 1.4em; font-size: 0.9em; line-height: 1.55; color: var(--text, #3d424a); }
+.refs-list li { text-align: left; margin-bottom: .6em; scroll-margin-top: 100px; }
+.refs-list a { color: var(--primary, #3a5a7c); }
+.refs-list a:hover { color: var(--accent, #c0603c); text-decoration: underline; }
+.refs-list .ref-venue { font-style: normal; }
+.refs-list a.ref-return {
+  display: inline-block;
+  white-space: nowrap;
+  color: var(--sea);
+  font-size: .9em;
+  line-height: 1.8;
+  padding-inline: .3em;
+}
+.ref-return > span:first-child { font-size: 1.15em; }
+.refs-list li:not(:target) .return-label { display: none; }
+[id="54-key-advantages"] { scroll-margin-top: 90px; }
+.refs-list li:target { background: #edf7f5; }
+.paper-cite { white-space: nowrap; color: var(--primary); font-size: .87em; }
+.paper-cite a { scroll-margin-top: clamp(100px, 30vh, 260px); }
+.paper-cite a:target { background: #ffedb5; outline: 2px solid #ffedb5; }
+.fig-container.diagram { margin-inline: auto; scroll-margin-top: 90px; }
+.diagram-full, .diagram-pair img + img { display: none; }
+/* On phones, show the panels of each two-part SVG at reading size. */
+@media (max-width: 540px) {
+  .diagram-pair { display: block; }
+  .diagram-pair img {
+    aspect-ratio: var(--split) / var(--height);
+    object-fit: cover;
+    object-position: left center;
+    max-width: min(355px, calc(var(--split) * 1px));
+    margin-inline: auto;
+  }
+  .diagram-pair img + img {
+    display: block;
+    aspect-ratio: calc(var(--width) - var(--split)) / var(--height);
+    max-width: min(355px, calc((var(--width) - var(--split)) * 1px));
+    object-position: right center;
+    margin-top: 1rem;
+  }
+}
+@media (max-width: 600px) {
+  .diagram .fig-cap { margin-top: .7rem; }
+  .diagram-full { display: inline; white-space: nowrap; }
+}
+</style>
+<link rel="stylesheet" href="{{ '/assets/home-pagination.css' | relative_url }}">
+
+<script src="{{ '/assets/homepage-outline.js' | relative_url }}" defer></script>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+  chtml: { scale: 0.95, mtextInheritFont: true },
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" defer></script>
+{% if page.url == '/' %}
+<script src="{{ '/assets/geometry-charts.js' | relative_url }}" defer></script>
+{% endif %}

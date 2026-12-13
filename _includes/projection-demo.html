@@ -1,0 +1,92 @@
+<link rel="stylesheet" href="{{ '/assets/projection-demo.css' | relative_url }}">
+<figure class="fig-container" id="projection-interactive">
+  <a class="projection-original" href="{{ '/images/figs/model-projections.svg' | relative_url }}">
+    <picture>
+      <source media="(max-width: 600px)" srcset="{{ '/images/figs/model-projections-stacked.svg' | relative_url }}">
+      <img src="{{ '/images/figs/model-projections.svg' | relative_url }}" alt="The upper hyperboloid projects inside the open unit ball. The sphere excluding the south pole projects onto the entire plane." loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <div class="geometry-charts projection-panels" hidden>
+    <div class="geometry-chart">
+      <p class="chart-title">Lorentz → Poincaré</p>
+      <div class="projection-equation">$-X_0^2+X_s^2=-1,\quad X_0>0$</div>
+      <div class="projection-plot" role="img" aria-label="Drag the blue point horizontally along the hyperbola to project it onto the open green interval.">
+        <svg viewBox="-2 -2.5 4 3.9" aria-hidden="true">
+          <defs>
+            <marker id="projection-tip" viewBox="0 0 7 7" markerWidth="6" markerHeight="6" refX="11" refY="3.5" orient="auto">
+              <path d="M0 0L7 3.5L0 7L2 3.5Z" fill="#c0603c"/>
+            </marker>
+            <g id="projection-axes">
+              <path d="M-1.88 0H1.88m-.07 .04L1.88 0l-.07-.04M0-1.15V2.28m-.04-.07L0 2.28l.04-.07" fill="none" stroke="#bbc4ce" stroke-width=".014"/>
+              <circle cy="-1" r=".049" fill="#c0603c"/>
+            </g>
+          </defs>
+          <g transform="scale(1 -1)">
+            <use href="#projection-axes"/>
+            <path class="projection-curve" data-hyperbola/>
+            <g stroke="#28776b" fill="white" stroke-width=".02">
+              <path d="M-1 0H1" stroke-width=".037"/>
+              <circle cx="-1" r=".045"/><circle cx="1" r=".045"/>
+            </g>
+            <line class="projection-extension" y1="-1" y2="0"/>
+            <line class="projection-ray" y2="0"/>
+            <circle class="projection-u" r=".053"/>
+            <g class="projection-handle">
+              <circle r=".128" opacity=".14"/>
+              <circle r=".076" stroke="white" stroke-width=".017"/>
+            </g>
+          </g>
+        </svg>
+        <span class="axis-x">$X_s$</span><span class="axis-y">$X_0$</span>
+        <span class="projection-pole">$S=(-1,0)$</span>
+        <span class="projection-x moving-x">$X$</span>
+        <span class="projection-u moving-u">$u$</span>
+        <span class="projection-u" style="--x:-1;--y:-.25">$-1$</span>
+        <span class="projection-u" style="--x:1;--y:-.25">$1$</span>
+      </div>
+      <div class="projection-readout">
+        <span>$X_s$ = <output data-xs for="projection-coordinate"></output></span>
+        <span>$X_0$ = <output data-x0 for="projection-coordinate"></output></span>
+        <span class="projection-u">$u$ = <output data-u for="projection-coordinate"></output></span>
+      </div>
+      <div class="chart-controls">
+        <label>Drag $X$ or adjust $X_s$<input id="projection-coordinate" type="range" min="-1.7" max="1.7" value="0.75" step="0.01" aria-label="Lorentz spatial coordinate"></label>
+        <button type="button" class="chart-play">Reset</button>
+      </div>
+    </div>
+    <div class="geometry-chart">
+      <p class="chart-title">Sphere → stereographic plane</p>
+      <div class="projection-equation">$X_0^2+X_s^2=1$</div>
+      <div class="projection-plot" role="img" aria-label="Two rays through the sphere project to 0.5 and −1.5. The second projection is outside the unit interval.">
+        <svg viewBox="-2 -2.5 4 3.9" aria-hidden="true">
+          <g transform="scale(1 -1)">
+            <circle class="projection-curve" r="1"/>
+            <use href="#projection-axes"/>
+            <line class="projection-extension" y1="-1" x2="-1.5" y2="0" stroke-dasharray=".065 .04"/>
+            <line class="projection-extension" y1="-1" x2=".5" y2="0"/>
+            <line class="projection-ray" x1=".8" y1=".6" x2=".5" y2="0"/>
+            <circle class="projection-x" cx=".8" cy=".6" r=".053"/>
+            <circle class="projection-u" cx=".5" r=".053"/>
+            <circle class="projection-x" cx="-.923077" cy="-.384615" r=".047"/>
+            <circle class="projection-u" cx="-1.5" r=".047"/>
+          </g>
+        </svg>
+        <span class="axis-x">$X_s$</span><span class="axis-y">$X_0$</span>
+        <span class="projection-pole">$S=(-1,0)$</span>
+        <span class="projection-x" style="--x:1.02;--y:.8">$X$</span>
+        <span class="projection-u" style="--x:.72;--y:.22">$u$</span>
+        <span class="projection-x" style="--x:-1.16;--y:-.63">$X'$</span>
+        <span class="projection-u" style="--x:-1.58;--y:.25">$u'$</span>
+      </div>
+      <div class="projection-readout">
+        <span>$X=(0.6,0.8)$</span><span class="projection-u">$u=0.5$</span>
+      </div>
+      <div class="projection-readout">
+        <span>$X'=(-\frac{5}{13},-\frac{12}{13})$</span><span class="projection-u">$u'=-1.5$</span>
+      </div>
+    </div>
+    <div class="projection-rule">$u=\dfrac{X_s}{1+X_0}$</div>
+  </div>
+  <figcaption class="fig-cap"><strong>Figure 7 · From manifold points to coordinates.</strong> The ray from $S$ through each blue point $X$ meets the horizontal axis at the green point $u$. The hyperboloid maps into the open interval $(-1,1)$ in this cross-section. The sphere with its south pole removed covers the entire line. <a href="{{ '/images/figs/model-projections.svg' | relative_url }}">Enlarge the original figure</a> or see the <a href="{{ '/survey/' | relative_url }}">survey</a>.</figcaption>
+</figure>
+<script src="{{ '/assets/projection-demo.js' | relative_url }}" defer></script>

@@ -1,0 +1,8 @@
+<ul id="recent-papers" class="paper-highlights" aria-label="Selected papers">
+  {% for paper in include.papers %}
+  <li>
+    <span>{{ paper.venue | escape }}</span>
+    <a href="{{ paper.url | relative_url | escape }}">{{ paper.title | escape }}</a>
+  </li>
+  {% endfor %}
+</ul>

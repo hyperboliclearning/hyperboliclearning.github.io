@@ -1,0 +1,83 @@
+#projection-interactive {
+  max-width: 740px;
+  margin-inline: auto;
+  scroll-margin-top: 90px;
+  --projection-blue: var(--primary, #3a5a7c);
+  --projection-green: #216f63;
+  --projection-orange: #c0603c;
+}
+#projection-interactive [hidden] { display: none; }
+.projection-equation {
+  color: var(--projection-blue);
+  font-size: .9rem;
+  min-height: 1.8em;
+}
+.projection-plot {
+  position: relative;
+  margin-block: .3rem;
+  font-size: .94rem;
+  color: #64748b;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.projection-plot svg { aspect-ratio: 4 / 3.9; }
+.projection-plot .projection-curve {
+  fill: none;
+  stroke: var(--projection-blue);
+  stroke-width: .03;
+}
+.projection-ray, .projection-extension { stroke: var(--projection-orange); stroke-width: .021; }
+.projection-ray { marker-end: url(#projection-tip); }
+.projection-extension { opacity: .65; }
+.projection-x, .projection-handle { fill: var(--projection-blue); color: var(--projection-blue); }
+.projection-u { fill: var(--projection-green); color: var(--projection-green); }
+.projection-panels .geometry-chart:first-child .projection-plot { cursor: ew-resize; }
+.projection-handle { cursor: grab; touch-action: none; }
+.projection-handle:active { cursor: grabbing; }
+
+/* Labels follow the SVG viewBox and use the same typesetter as the article. */
+.projection-plot > span {
+  position: absolute;
+  left: calc(50% + var(--x) * 25%);
+  top: calc((2.5 - var(--y)) * 100% / 3.9);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  white-space: nowrap;
+  line-height: 1;
+}
+.projection-plot .axis-x { --x: 1.73; --y: -.22; }
+.projection-plot .axis-y { --x: .23; --y: 2.24; }
+.projection-plot .projection-pole {
+  --x: .15;
+  --y: -1.2;
+  transform: translateY(-50%);
+  color: #ab4d2a;
+  font-size: .84rem;
+}
+.projection-plot .moving-x { background: var(--surface, white); }
+.projection-readout {
+  display: flex;
+  gap: .3rem .8rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: .86rem;
+  line-height: 1.7;
+  font-variant-numeric: tabular-nums;
+  color: var(--projection-blue);
+}
+.projection-readout + .projection-readout { margin-top: .55rem; }
+.projection-readout > span { white-space: nowrap; }
+.projection-readout > span:last-child { padding-right: .28rem; }
+.projection-panels .chart-controls input { margin: 4px 0 0; height: 24px; }
+.projection-rule {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--heading, #1e2a36);
+  padding-block: .25rem;
+}
+@media (max-width: 660px) {
+  .geometry-charts.projection-panels { grid-template-columns: 1fr; gap: 1rem; }
+  .projection-panels .geometry-chart + .geometry-chart { margin-top: 1rem; }
+  .projection-plot { max-width: 325px; margin-inline: auto; }
+}

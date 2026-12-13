@@ -1,0 +1,46 @@
+<header class="home-hero">
+  <div class="hero-copy">
+    <h1>{{ include.home.title | escape | replace: 'Non-Euclidean', '<span>Non-Euclidean</span>' | replace: 'Geometric Learning', '<span>Geometric Learning</span>' | replace: ' in the Era of LLM', ' <i>in the Era of LLM</i>' }}</h1>
+    <p>Explore how geometry shapes the way language models represent hierarchies and retrieve knowledge.</p>
+    <div class="hero-links">
+      <a class="primary" href="{{ '/survey/' | relative_url }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h5a2 2 0 0 1 2 2v12a3 3 0 0 0-3-2H2V3h1Zm14 0h-5a2 2 0 0 0-2 2v12a3 3 0 0 1 3-2h5V3h-1Z"/></svg>Read Survey</a>
+      <a class="secondary" href="{{ '/collection' | relative_url }}#collection-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>Search Papers</a>
+      <a href="{{ first_prefix }}#geometry-interactive">Interactive Demo <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <div class="hero-harbour">
+    <svg class="hero-orbits" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke="#c0ece7" stroke-opacity=".32" stroke-width="1.2">
+        <path d="M130-35Q438 349 840 16M177 182Q493-112 840 80M318-50Q411 227 842 164"/>
+      </g>
+      <g fill="#bdece6">
+        <circle cx="303" cy="104" r="3"/>
+        <circle cx="689" cy="19" r="3.3"/>
+        <circle cx="743" cy="172" r="2.5"/>
+      </g>
+    </svg>
+    {% include harbour-boat.html %}
+    <a class="hero-geometry" href="{{ first_prefix }}#projection-interactive" aria-label="Explore the Lorentz to Poincaré projection in Figure 7">
+      <svg id="poincare-tiling" viewBox="-102 -102 204 204" aria-hidden="true"><circle r="100" fill="#ffde9b" stroke-width=".5"/></svg>
+    </a>
+  </div>
+  <small class="home-updated">Update: <time datetime="{{ include.home.display_date }}">{{ include.home.display_date }}</time></small>
+</header>
+<script src="{{ '/assets/poincare-disk.js' | relative_url }}" defer></script>
+
+<section class="home-highlights" id="events-and-news" aria-labelledby="recent-papers-and-events">
+  <div class="highlight-heading">
+    <h2 id="recent-papers-and-events">Recent Papers and Events</h2>
+    <a href="{{ '/events/' | relative_url }}">All events <span aria-hidden="true">→</span></a>
+  </div>
+  {% include recent-papers.html papers=include.home.recent_papers %}
+  <aside class="group-events" aria-label="Tutorials and workshops">
+    <div class="event-kicker"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2"/><path d="M2.5 8.5h15M6 2v4m8-4v4"/></svg>15 Feb 2027 <span>·</span> Hong Kong</div>
+    <h3><a id="wsdm-link" href="{{ '/events/wsdm2027tutorial' | relative_url }}">WSDM 2027 Tutorial <span aria-hidden="true">→</span></a></h3>
+    <p>Hyperbolic Foundation Models for Web Search, Recommendation, and Structured Retrieval</p>
+    <div class="past-events">
+      <a href="{{ '/events/kdd2026tutorial' | relative_url }}">KDD 2026 Tutorial</a>
+      <a href="{{ '/events/kdd2026workshop' | relative_url }}">KDD 2026 Workshop</a>
+    </div>
+  </aside>
+</section>

@@ -1,0 +1,16 @@
+{%- comment -%} Count exact key matches per page, retaining the first citation for static return links. {%- endcomment -%}
+{%- assign keys = include.ids | split: "," -%}
+<span class="paper-cite">[
+{%- for key in keys -%}
+  {%- unless forloop.first %}, {% endunless -%}
+  {%- for item in site.data.home_references -%}
+    {%- if item.id == key -%}
+      {%- assign marker = "|" | append: key | append: "|" -%}
+      {%- assign occurrence = cited_keys | append: "end" | split: marker | size -%}
+      <a id="cite-{{ key }}{% if occurrence > 1 %}-{{ occurrence }}{% endif %}" href="{% if page.url == '/' %}{{ '/page/2/' | relative_url }}{% endif %}#ref-{{ key }}" title="{{ item.title | escape }} ({{ item.year }})" aria-label="Reference {{ forloop.index }}. {{ item.title | escape }}">{{ forloop.index }}</a>
+      {%- assign cited_keys = cited_keys | append: marker -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+]</span>{%- comment -%} Trim the trailing newline before punctuation. {%- endcomment -%}

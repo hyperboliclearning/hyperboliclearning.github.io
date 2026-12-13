@@ -1,0 +1,8 @@
+{%- assign diagram_url = include.file | prepend: '/images/figs/' | append: '.svg' | relative_url -%}
+<figure class="fig-container diagram" id="{{ include.id | default: include.file }}" style="max-width: {{ include.width }}px">
+  <a href="{{ diagram_url }}"{% if include.split %} class="diagram-pair" style="--split: {{ include.split }}; --width: {{ include.width }}; --height: {{ include.height }}"{% endif %} aria-label="Enlarge Figure {{ include.number }}. {{ include.alt | escape }}">
+    <img src="{{ diagram_url }}" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async">
+    {% if include.split %}<img src="{{ diagram_url }}" width="{{ include.width }}" height="{{ include.height }}" alt="" loading="lazy" decoding="async">{% endif %}
+  </a>
+  <figcaption class="fig-cap"><strong>Figure {{ include.number }} · {{ include.title }}</strong> {{ include.caption }} <a class="diagram-full" href="{{ diagram_url }}">Enlarge figure</a></figcaption>
+</figure>

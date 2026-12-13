@@ -13,6 +13,11 @@
   <!-- HypLoRA-style global theme -->
   <link rel="stylesheet" href="{{ "/style.css" | relative_url }}">
   
+  <link rel="stylesheet" href="{{ '/assets/site-navigation.css' | relative_url }}">
+  {% if page.stylesheet %}<link rel="stylesheet" href="{{ page.stylesheet | relative_url }}">{% endif %}
+  {% if page.home or page.path == 'collection.md' or page.path contains 'events/' %}
+    <link rel="stylesheet" href="{{ '/assets/reading.css' | relative_url }}">
+  {% endif %}
   <!-- Optional Feed Metadata -->
   <!-- {%- feed_meta -%} -->
 

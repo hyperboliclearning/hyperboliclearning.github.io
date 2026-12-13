@@ -1,0 +1,81 @@
+body { background: #f1efed; }
+body::before, .page-content > .wrapper::before { display: none; }
+.page-content > .wrapper {
+  border-color: #d8d9dc;
+  border-radius: 24px;
+  box-shadow: 0 16px 42px rgba(24, 33, 46, .08);
+}
+.post-header {
+  background: linear-gradient(175deg, #e7ebef, #f2f1ef 58%, #fff);
+  border-bottom: 1px solid #d8d9dc;
+  margin-bottom: 1.3rem;
+}
+.post-title { text-wrap: balance; margin-bottom: 0; }
+.post-content :is(p, li) { text-align: left; hyphens: none; }
+.post-content .tutorial-lead { font-size: 1.02rem; margin-bottom: 1.5rem; }
+.tutorial-lead strong { color: #8b1e1e; }
+.tutorial-banner {
+  background: #12364d url('wsdm-harbour.svg') center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  aspect-ratio: 3/1;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(24, 33, 46, .08);
+  margin: 0 auto 1.7rem;
+}
+.banner-text {
+  text-shadow: 0 1px 4px rgba(3, 24, 43, .45);
+  color: #e1f4ed;
+  line-height: 1.3;
+  padding: 6% 0 8% 6%;
+  font-weight: 600;
+  font-size: clamp(.83rem, 1.75vw, 1rem);
+}
+.banner-text span:first-child {
+  letter-spacing: .16em;
+  color: #ffc78b;
+}
+.banner-text strong {
+  display: block;
+  color: #fff;
+  font: 700 clamp(1.55rem, 4.1vw, 2.45rem)/1.08 'Source Sans Pro', sans-serif;
+  margin: .25em 0 .42em;
+  max-width: 9em;
+  letter-spacing: -.022em;
+}
+.post-content h2 {
+  color: var(--primary);
+  font-weight: 800;
+  padding: .45rem 0 .15rem;
+  margin: 1.35rem 0 .55rem;
+  scroll-margin-top: 84px;
+}
+.tutorial-info {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: .55rem 1.7rem;
+  padding: 1.25rem 1.45rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .06);
+}
+.tutorial-info dt { color: var(--heading); font-weight: 650; }
+.tutorial-info dd { margin: 0; text-align: left; }
+.post-content li { margin-bottom: .75rem; }
+.post-content ol li::marker { color: var(--primary); font-weight: bold; }
+.tutor-names a { font-weight: 700; }
+@media (max-width: 640px) {
+  .page-content > .wrapper { border-radius: 14px; }
+  .post-title { font-size: 1.5rem; }
+  .tutorial-info { display: block; padding: 1rem; }
+  .tutorial-info dt:not(:first-child) { margin-top: .7rem; }
+  .tutorial-banner { aspect-ratio: 1.85; background-position: 66% center; }
+  .banner-text {
+    text-align: left;
+    font-size: .77rem;
+    text-shadow: 0 1px 5px #0e334b;
+    padding-left: 5%;
+  }
+  .banner-text strong { font-size: clamp(1.18rem, 5.25vw, 1.6rem); max-width: 6em; }
+}

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <title>Hong Kong skyline across Victoria Harbour at sunset</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b405d"/>
+      <stop offset=".46" stop-color="#4994a8"/>
+      <stop offset=".79" stop-color="#f8c89a"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#ffd997" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#fd9d7c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="harbour" x2="0" y2="1">
+      <stop stop-color="#347b8c"/>
+      <stop offset="1" stop-color="#0e354e"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#09263d"/>
+      <stop offset=".32" stop-color="#0c3048" stop-opacity=".95"/>
+      <stop offset=".68" stop-color="#0b3049" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#0c3048" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="windows" width="14" height="16" patternUnits="userSpaceOnUse">
+      <path stroke="#a5e4db" stroke-opacity=".55" stroke-width="2" d="M2 3h4m2 0h3M2 11h4"/>
+      <path stroke="#ffcb89" stroke-width="2" d="M8 11h3"/>
+    </pattern>
+    <g id="block">
+      <path fill="#15445c" d="M0 0h36v126H0z"/>
+      <path fill="url(#windows)" d="M3 4h30v117H3z"/>
+    </g>
+  </defs>
+  <rect width="1200" height="400" fill="url(#sky)"/>
+  <ellipse cx="860" cy="203" rx="365" ry="210" fill="url(#haze)"/>
+  <circle cx="868" cy="200" r="60" fill="#ffdf9f"/>
+  <path fill="#fff5d4" opacity=".55" d="M788 168h101l-50-3zM886 181h109l-17-4h-65zM621 132h110l-39-4-28 1z"/>
+  <path fill="#638796" d="m240 273 122-81 66 6 79 26 78-2 52-28 19 8 49-23 56-11 13 9 38 4 33 34 45 18 60-12 65-40 37 9 63-44 85 28v157H240z"/>
+  <path fill="#35667a" d="m200 283 130-57 100 19 67-28 74 39 46-27 87-14 49-13 96 46 153-19 123-23 75-48v167H200z"/>
+  <g fill="none" stroke="#b1e3de" stroke-opacity=".32" stroke-width="1.5">
+    <path d="M309-50Q493 377 750 114T1240 79M455-51Q708 218 965 36T1325 126M595-48Q754 191 1200 120"/>
+  </g>
+  <g fill="#c2ece3">
+    <circle cx="750" cy="114" r="4"/><circle cx="965" cy="36" r="4"/><circle cx="606" cy="156" r="3"/><circle cx="1138" cy="125" r="3"/>
+  </g>
+  <g fill="#215166">
+    <path d="M396 314v-82h18v-22h26v40h39v-59h19v-9h27v70h34v-65h35v37h23v-22h20v84h39v-55h50v34h36v-40h17v-11h20v24h28v22h35v-34h34v51h18v-29h61v-35h41v27h31v-53h25v12h24v-33h21v71h23v-42h30v-6h30v116z"/>
+    <path stroke="#16394e" stroke-width="4" d="M536 190v-43m30 61v-31m508 44v-78m65 42v-31"/>
+  </g>
+  <use href="#block" x="481" y="188"/>
+  <use href="#block" x="584" y="198"/>
+  <use href="#block" x="750" y="219"/>
+  <use href="#block" x="872" y="233"/>
+  <use href="#block" x="1047" y="194"/>
+  <use href="#block" x="1152" y="200"/>
+  <!-- Two International Finance Centre -->
+  <path fill="#12384e" d="M637 313V118l5-14 4-32 5 12 4-25 5 15h12l5-15 4 25 5-12 4 32 5 14v195z"/>
+  <path fill="#2f6781" d="M668 86h11l5 20 5 13v191h-21z"/>
+  <path stroke="#90bdc3" fill="none" stroke-width="2" d="M644 303V123l8-31v210m7 0V91m7-9v220m10-205v205m8-180v180"/>
+  <path stroke="#0d3449" stroke-width="5" d="M637 146h58m-58 56h58m-58 54h58"/>
+  <!-- Bank of China Tower -->
+  <path stroke="#17344d" stroke-width="3" d="M983 127V54m12 87V65"/>
+  <path fill="#0c3049" d="M932 312v-95l25-26v-84l26 25 25 53v127z"/>
+  <path fill="#386781" d="m957 107 26 25v74l-26-30zm26 99v97l-51-42zm0 0 25-21v76z"/>
+  <path fill="none" stroke="#c5e5df" stroke-width="2.5" d="M957 111v66l26 29v-74m-26 45-25 40 51 88 25-44-51-84m-25 115 76-107m-25 21-51 55m76 0-25-55"/>
+  <path fill="#16364b" d="M1089 308V158l20-28 22 28v150zM704 231h34v83h-34zM509 312v-88h15v-55h25v55h23v88z"/>
+  <path fill="url(#windows)" d="M1095 163h29v135h-29zM707 239h27v65h-27zM527 180h19v108h-19z"/>
+  <path fill="#0c2a42" d="M0 306h500v-24h57v-13h38v6h44v-24h53v25h22v-10h43v15h21v-22h35v10h15v-12h15v33h57v-20h45v15h64v-22h51v19h52v-27h32v5h56v70H0z"/>
+  <path fill="#ffd391" d="M540 297h74v3h-74zm95-10h48v3h-48zm131 11h49v3h-49zm79-3h80v3h-80zm109 3h45v3h-45zm81-9h57v3h-57zm90 7h69v3h-69z"/>
+  <rect y="316" width="1200" height="84" fill="url(#harbour)"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#82cacf" opacity=".6" stroke-width="2" d="M413 329h196m108 9h61m-176 21h126m248-30h96m69 9h98m-304 38h58M527 377h69m439-15h53"/>
+    <path stroke="#ffd395" opacity=".9" stroke-width="3" d="M818 321h94m-78 6h100m-125 7h70m-36 8h48m-18 7h44m-96 2h25m9 8h38m-11 9h30m-82 1h23m9 12h54m-92 10h50"/>
+    <path stroke="#ffba7d" opacity=".6" stroke-width="2" d="M571 324h54m-44 7h18m49 11h30m409-10h78m-69 14h28m-9 7h17m-84 35h69"/>
+  </g>
+  <!-- A traditional sailing junk -->
+  <g transform="translate(755 313)">
+    <path stroke="#0a263b" stroke-width="3" d="M0 54v-80m-23 83V6m47 47V-5"/>
+    <path fill="#de654b" d="M3-23Q32-13 19 36L3 43zM-4-19Q-25-4-17 36l13 7zM-26 5Q-47 15-37 41l11 4zm52-7q26 11 17 39l-17 4z"/>
+    <path stroke="#9d4139" fill="none" d="m4-9 15 6M4 7l18 4M4 23l17 2m-36-24 11 3m-15 14 15 1m31-3 17 2m-66 7h-16"/>
+    <path fill="#09273d" d="m-49 49 25 3h44l37-6-13 17h-80z"/>
+    <path stroke="#ffca86" stroke-width="2" d="M-26 56h51"/>
+  </g>
+  <rect width="1200" height="400" fill="url(#shade)"/>
+</svg>

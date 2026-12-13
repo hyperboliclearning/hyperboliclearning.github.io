@@ -7,6 +7,8 @@ permlink: /
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning) [![Stars](https://img.shields.io/github/stars/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning?color=yellow)](https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning) [![Forks](https://img.shields.io/github/forks/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning?color=blue&label=Fork)](https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning)
 
+{% include collection-search.html %}
+
 ## Introduction
 
 Recently, hyperbolic spaces have emerged as a promising alternative for processing data with a tree-like structure or power-law distribution, owing to their exponential growth property and tree-likeness prior. Different from the Euclidean space, which expands polynomially, the hyperbolic space grows exponentially which makes it gain natural advantages in abstracting tree-like or scale-free data with hierarchical organizations. In this repository, we organize papers into core methods, domain applications, and cross-domain task settings to make the taxonomy easier to navigate. We will keep updating this repository with the latest research developments. We are aware that there will inevitably be some mistakes and oversights, so if you have any questions or suggestions, please feel free to contact us (menglin.yang[@]outlook.com).
@@ -208,7 +210,9 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
   position: fixed;
   top: 80px;
   left: 20px;
-  width: 320px;
+  /* Fit the sidebar in the space left of the 920px content column. */
+  box-sizing: border-box;
+  width: min(352px, calc(50vw - 494px));
   max-height: 85vh;
   overflow-y: auto;
   background: var(--surface, #fff);
@@ -228,6 +232,8 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
   margin-bottom: 6px;
 }
 .sticky-outline li {
+  text-align: left;
+  overflow-wrap: anywhere;
   margin-bottom: 2px;
 }
 .sticky-outline > ul > li > a {

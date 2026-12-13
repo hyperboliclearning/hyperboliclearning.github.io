@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="292" viewBox="0 0 708 292" role="img" aria-labelledby="title desc">
+  <title id="title">An equal-weight update from two neighbors</title>
+  <desc id="desc">At the origin of the unit Poincaré disk, the two neighbors map to tangent vectors (−0.8, 0.6) and (0.8, 0.6). The midpoint of their tips is the mean vector (0, 0.6). The exponential map moves the receiving node to (0, tanh(0.6)), approximately (0, 0.537).</desc>
+  <g id="tangent-plane" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46">
+    <text x="165" y="21" text-anchor="middle" font-size="15" font-weight="600">Tangent plane at the origin</text>
+    <!-- Coordinate scale 135 px per unit. The diagonal from the origin to the sum passes through the mean. -->
+    <g id="parallelogram" stroke="#8da7b5" stroke-width="1.7" stroke-dasharray="5 5" fill="none">
+      <path d="M57 143 L165 62 L273 143"/>
+      <path d="M165 62 L165 143 M57 143 L273 143"/>
+    </g>
+    <circle cx="165" cy="62" r="4.5" fill="#637e90"/>
+    <text x="183" y="63" text-anchor="start" fill="#506879">Sum</text>
+    <g id="neighbor-vectors" fill="#13786f">
+      <path d="M165 224 L64.2 148.4 M165 224 L265.8 148.4" fill="none" stroke="#13786f" stroke-width="2.7"/>
+      <path d="M57 143 L70.8 146.6 L64.2 155.4 Z M273 143 L259.2 146.6 L265.8 155.4 Z"/>
+      <text x="53" y="100" text-anchor="middle" fill="#116965">(−0.8, 0.6)</text>
+      <text x="277" y="100" text-anchor="middle" fill="#116965">(0.8, 0.6)</text>
+    </g>
+    <g id="tangent-mean">
+      <path d="M165 224 L165 143" stroke="#bf512b" stroke-width="3" fill="none"/>
+      <circle cx="165" cy="143" r="7" fill="#bf512b" stroke="#ffffff" stroke-width="1.5"/>
+      <text x="181" y="130" text-anchor="start" fill="#ae4422" font-weight="600">Mean</text>
+    </g>
+    <circle cx="165" cy="224" r="6" fill="#142f46" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="165" y="251" text-anchor="middle">Origin</text>
+    <text x="165" y="280" text-anchor="middle">Mean vector (0, 0.6)</text>
+  </g>
+  <g id="exponential-map" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46">
+    <text x="365" y="127" text-anchor="middle">exp</text>
+    <path d="M312 143 L418 143 M408 134 L418 143 L408 152" fill="none" stroke="#275875" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="poincare-disk" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46">
+    <text x="545" y="21" text-anchor="middle" font-size="15" font-weight="600">Poincaré disk</text>
+    <circle cx="545" cy="143" r="104" fill="none" stroke="#275875" stroke-width="2.3"/>
+    <!-- From the origin, exp(v) = tanh(|v|) v / |v| in disk coordinates, at 104 px per unit. -->
+    <g id="neighbors" fill="#13786f">
+      <path d="M481.635 95.477 L545 143 L608.365 95.477" fill="none" stroke="#13786f" stroke-width="2.4"/>
+      <circle cx="481.635" cy="95.477" r="5.8"/>
+      <circle cx="608.365" cy="95.477" r="5.8"/>
+    </g>
+    <g id="updated-node">
+      <path d="M545 143 L545 87.147" stroke="#bf512b" stroke-width="3" fill="none"/>
+      <circle cx="545" cy="87.147" r="7" fill="#bf512b" stroke="#ffffff" stroke-width="1.5"/>
+      <text x="545" y="72" text-anchor="middle" fill="#ae4422" font-weight="600">Updated</text>
+    </g>
+    <circle cx="545" cy="143" r="6" fill="#142f46" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="545" y="171" text-anchor="middle">Origin</text>
+    <text x="545" y="280" text-anchor="middle">Updated point ≈ (0, 0.537)</text>
+  </g>
+</svg>

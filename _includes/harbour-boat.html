@@ -1,0 +1,44 @@
+<input class="boat-pause" type="checkbox" id="boat-pause" aria-label="Pause boat animation" title="Pause or resume the boat">
+<label class="harbour-boat" for="boat-pause" title="Pause or resume the boat">
+  <svg viewBox="0 0 290 252" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="junk-silk" x2="1" y2=".35">
+        <stop stop-color="#7e1410"/>
+        <stop offset=".43" stop-color="#c12a13"/>
+        <stop offset="1" stop-color="#781111"/>
+      </linearGradient>
+      <linearGradient id="junk-hull" x2="0" y2="1">
+        <stop stop-color="#692119"/>
+        <stop offset="1" stop-color="#170e1c"/>
+      </linearGradient>
+      <g id="junk-sail">
+        <path fill="url(#junk-silk)" stroke="#64191a" stroke-width="1.8" d="M1 117Q8 86 12 48L47 3Q58 16 72 23Q93 64 96 122Z"/>
+        <path fill="#ffc378" opacity=".14" d="M47 4L5 115L29 67ZM71 23L54 118L80 85Z"/>
+        <path fill="none" stroke="#5a1212" stroke-width="4" d="M9 59L73 24M5 76L85 50M2 93L91 77M0 105L95 102M0 117L98 122"/>
+        <path fill="none" stroke="#ffaf42" stroke-width="1.7" d="M8 57L74 22M5 74L85 48M1 91L91 75M0 103L95 100M1 116L98 120"/>
+        <path stroke="#461723" stroke-width="3.5" d="M20 20V130"/>
+      </g>
+    </defs>
+    <g class="boat-reflection" fill="none" stroke-linecap="round">
+      <path stroke="#032333" stroke-width="9" opacity=".75" d="M55 169H236M86 179H205M106 188H188"/>
+      <path stroke="#dc5622" stroke-width="4" d="M65 170H106M159 171H202M219 171H235M84 178H111M209 178H222M64 185H91M188 186H222M73 193H113M168 194H187M108 202H164M131 212H193M125 223H159"/>
+      <path stroke="#ffbf4c" stroke-width="4" d="M119 172H135M143 172H160M172 173H187M121 180H151M158 181H187M131 188H148M158 189H179M116 196H153M169 204H181"/>
+      <path stroke="#ffe0a8" stroke-width="2" d="M34 166H90M197 166H258M237 171H270M43 173H53"/>
+    </g>
+    <g class="boat-rig">
+      <g stroke="#371421" fill="none">
+        <path d="M48 132L73 65L101 144M93 143L148 4L215 147M197 142L224 78L249 139M121 24L163 137"/>
+        <path stroke-width="4" d="M69 103V141M121 85V137M217 98V142"/>
+      </g>
+      <use href="#junk-sail" transform="translate(47 60) scale(.53 .57)"/>
+      <use href="#junk-sail" transform="translate(101 1)"/>
+      <use href="#junk-sail" transform="translate(201 76) scale(.44 .45)"/>
+      <path fill="#381323" stroke="#190f1a" stroke-width="2" d="M100 132H206V152H100Z"/>
+      <path fill="#220f1b" stroke="#c1682c" stroke-width="2" d="M92 132L100 126L201 128L215 135Z"/>
+      <path stroke="#f48826" stroke-width="2" fill="#ffe38d" d="M110 136h7v8h-7zM124 136h10v9h-10zM139 136h10v9h-10zM154 136h10v9h-10zM169 136h10v9h-10zM184 136h9v8h-9zM198 136h6v6h-6z"/>
+      <path fill="url(#junk-hull)" stroke="#240d1b" stroke-width="2" d="M39 126Q131 159 239 138L224 164Q159 168 75 163Z"/>
+      <path fill="none" stroke="#c05831" stroke-width="2" d="M39 126Q131 159 239 138"/>
+      <path fill="none" stroke="#972c21" stroke-width="2" d="M60 143Q147 164 233 147"/>
+    </g>
+  </svg>
+</label>

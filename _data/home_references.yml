@@ -1,0 +1,237 @@
+# Ordered by first citation on the homepage. Keep IDs stable for deep links.
+- id: poincare
+  authors: "Maximilian Nickel and Douwe Kiela"
+  title: "Poincaré Embeddings for Learning Hierarchical Representations"
+  venue: "NeurIPS 30"
+  year: 2017
+  url: "https://proceedings.neurips.cc/paper_files/paper/2017/hash/59dfa2df42d9e3d41f5b02bfc32229dd-Abstract.html"
+
+- id: mixed
+  authors: "Albert Gu, Frederic Sala, Beliz Gunel, and Christopher Ré"
+  title: "Learning Mixed-Curvature Representations in Product Spaces"
+  venue: "ICLR"
+  year: 2019
+  url: "https://openreview.net/forum?id=HJxeWnCcF7"
+  extra: "https://openreview.net/pdf?id=HJxeWnCcF7"
+  label: PDF
+
+- id: survey
+  authors: "Menglin Yang, Zihao Liu, Jiahong Liu, Jindong Li, Linxiao Cao, Buze Zhang, and Irwin King"
+  title: "A Survey of Non-Euclidean Geometric Learning from Hyperbolic to Mixed-Curvature Spaces"
+  venue: "Survey manuscript"
+  year: 2026
+  url: "/survey/"
+
+- id: geometry
+  authors: "James W. Cannon, William J. Floyd, Richard Kenyon, and Walter R. Parry"
+  title: "Hyperbolic Geometry"
+  venue: "Flavors of Geometry, MSRI Publications 31, pp. 59–115"
+  year: 1997
+  url: "https://library.slmath.org/books/Book31/files/cannon.pdf"
+
+- id: trees
+  authors: "Rik Sarkar"
+  title: "Low Distortion Delaunay Embedding of Trees in Hyperbolic Plane"
+  venue: "Graph Drawing (GD 2011), LNCS 7034, pp. 355–366"
+  year: 2012
+  url: "https://doi.org/10.1007/978-3-642-25878-7_34"
+
+- id: tradeoffs
+  authors: "Frederic Sala, Chris De Sa, Albert Gu, and Christopher Ré"
+  title: "Representation Tradeoffs for Hyperbolic Embeddings"
+  venue: "ICML, PMLR 80, pp. 4460–4469"
+  year: 2018
+  url: "https://proceedings.mlr.press/v80/sala18a.html"
+
+- id: gromov
+  authors: "Mikhail Gromov"
+  title: "Hyperbolic Groups"
+  venue: "Essays in Group Theory, MSRI Publications 8, pp. 75–263"
+  year: 1987
+  url: "https://doi.org/10.1007/978-1-4613-9586-7_3"
+
+- id: networks
+  authors: "Aaron B. Adcock, Blair D. Sullivan, and Michael W. Mahoney"
+  title: "Tree-Like Structure in Large Social and Information Networks"
+  venue: "IEEE ICDM, pp. 1–10"
+  year: 2013
+  url: "https://www.stat.berkeley.edu/~mmahoney/pubs/treelike-icdm13.pdf"
+  extra: "https://doi.org/10.1109/ICDM.2013.77"
+  label: DOI
+
+- id: lorentz
+  authors: "Maximilian Nickel and Douwe Kiela"
+  title: "Learning Continuous Hierarchies in the Lorentz Model of Hyperbolic Geometry"
+  venue: "ICML, PMLR 80, pp. 3779–3788"
+  year: 2018
+  url: "https://proceedings.mlr.press/v80/nickel18a.html"
+
+- id: stability
+  authors: "Gal Mishne, Zhengchao Wan, Yusu Wang, and Sheng Yang"
+  title: "The Numerical Stability of Hyperbolic Representation Learning"
+  venue: "ICML, PMLR 202, pp. 24925–24949"
+  year: 2023
+  url: "https://proceedings.mlr.press/v202/mishne23a.html"
+
+- id: gyro
+  authors: "Abraham A. Ungar"
+  title: "Analytic Hyperbolic Geometry and Albert Einstein’s Special Theory of Relativity"
+  venue: "World Scientific"
+  year: 2008
+  url: "https://doi.org/10.1142/9789812772305"
+
+- id: hnn
+  authors: "Octavian Ganea, Gary Bécigneul, and Thomas Hofmann"
+  title: "Hyperbolic Neural Networks"
+  venue: "NeurIPS 31"
+  year: 2018
+  url: "https://proceedings.neurips.cc/paper_files/paper/2018/hash/dbab2adc8f9d078009ee3fa810bea142-Abstract.html"
+
+- id: hnnpp
+  authors: "Ryohei Shimizu, Yusuke Mukuta, and Tatsuya Harada"
+  title: "Hyperbolic Neural Networks++"
+  venue: "ICLR"
+  year: 2021
+  url: "https://openreview.net/forum?id=Ec85b0tUwbA"
+  extra: "https://arxiv.org/abs/2006.08210"
+  label: arXiv
+
+- id: hybonet
+  authors: "Weize Chen, Xu Han, Yankai Lin, Hexu Zhao, Zhiyuan Liu, Peng Li, Maosong Sun, and Jie Zhou"
+  title: "Fully Hyperbolic Neural Networks"
+  venue: "ACL, pp. 5672–5686"
+  year: 2022
+  url: "https://aclanthology.org/2022.acl-long.389/"
+
+- id: hgnn
+  authors: "Qi Liu, Maximilian Nickel, and Douwe Kiela"
+  title: "Hyperbolic Graph Neural Networks"
+  venue: "NeurIPS 32"
+  year: 2019
+  url: "https://proceedings.neurips.cc/paper_files/paper/2019/hash/103303dd56a731e377d01f6a37badae3-Abstract.html"
+
+- id: hgcn
+  authors: "Ines Chami, Zhitao Ying, Christopher Ré, and Jure Leskovec"
+  title: "Hyperbolic Graph Convolutional Neural Networks"
+  venue: "NeurIPS 32"
+  year: 2019
+  url: "https://proceedings.neurips.cc/paper_files/paper/2019/hash/0415740eaa4d9decbc8da001d3fd805f-Abstract.html"
+
+- id: kgcn
+  authors: "Gregor Bachmann, Gary Bécigneul, and Octavian Ganea"
+  title: "Constant Curvature Graph Convolutional Networks"
+  venue: "ICML, PMLR 119, pp. 486–496"
+  year: 2020
+  url: "https://proceedings.mlr.press/v119/bachmann20a.html"
+
+- id: rsgd
+  authors: "Silvère Bonnabel"
+  title: "Stochastic Gradient Descent on Riemannian Manifolds"
+  venue: "IEEE Transactions on Automatic Control 58(9), pp. 2217–2229"
+  year: 2013
+  url: "https://doi.org/10.1109/TAC.2013.2254619"
+  extra: "https://arxiv.org/abs/1111.5280"
+  label: arXiv
+
+- id: adam
+  authors: "Gary Bécigneul and Octavian Ganea"
+  title: "Riemannian Adaptive Optimization Methods"
+  venue: "ICLR"
+  year: 2019
+  url: "https://openreview.net/forum?id=r1eiqi09K7"
+  extra: "https://arxiv.org/abs/1810.00760"
+  label: arXiv
+
+- id: transformer
+  authors: "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin"
+  title: "Attention Is All You Need"
+  venue: "NeurIPS 30"
+  year: 2017
+  url: "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html"
+
+- id: attention
+  authors: "Caglar Gulcehre, Misha Denil, Mateusz Malinowski, Ali Razavi, Razvan Pascanu, Karl Moritz Hermann, Peter Battaglia, Victor Bapst, David Raposo, Adam Santoro, and Nando de Freitas"
+  title: "Hyperbolic Attention Networks"
+  venue: "ICLR"
+  year: 2019
+  url: "https://iclr.cc/virtual/2019/poster/805"
+  extra: "https://arxiv.org/abs/1805.09786"
+  label: arXiv
+
+- id: frechet
+  authors: "Aaron Lou, Isay Katsman, Qingxuan Jiang, Serge Belongie, Ser-Nam Lim, and Christopher De Sa"
+  title: "Differentiating through the Fréchet Mean"
+  venue: "ICML, PMLR 119, pp. 6393–6403"
+  year: 2020
+  url: "https://proceedings.mlr.press/v119/lou20a.html"
+
+- id: hypformer
+  authors: "Menglin Yang, Harshit Verma, Delvin Ce Zhang, Jiahong Liu, Irwin King, and Rex Ying"
+  title: "Hypformer: Exploring Efficient Transformer Fully in Hyperbolic Space"
+  venue: "KDD, pp. 3770–3781"
+  year: 2024
+  url: "https://doi.org/10.1145/3637528.3672039"
+  extra: "https://arxiv.org/abs/2407.01290"
+  label: arXiv
+
+- id: helm
+  authors: "Neil He, Rishabh Anand, Hiren Madhu, Ali Maatouk, Smita Krishnaswamy, Leandros Tassiulas, Menglin Yang, and Rex Ying"
+  title: "HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts"
+  venue: "NeurIPS 38"
+  year: 2025
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d1e2f808a51842eedaf6ef0099d716c6-Abstract-Conference.html"
+  extra: "https://github.com/graph-and-geometric-learning/helm"
+  label: Code
+
+- id: hyplora
+  authors: "Menglin Yang, Ram Samarth B B, Aosong Feng, Bo Xiong, Jiahong Liu, Irwin King, and Rex Ying"
+  title: "Hyperbolic Fine-Tuning for Large Language Models"
+  venue: "NeurIPS 38"
+  year: 2025
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2a711847bb13b3c55ad74853b7efd70a-Abstract-Conference.html"
+  extra: "/work/hyplora/"
+  label: Project
+
+- id: hyptip
+  authors: "Jinrui Lin, Menglin Yang, and Rex Ying"
+  title: "Hyperbolic Language Models: From Zipf to Compute-Optimal Scaling"
+  venue: "NeurIPS"
+  year: 2026
+  url: "https://neurips.cc/virtual/2026/poster/148771"
+
+- id: rllm
+  authors: "Shu Xu, Jiahong Liu, Wenhao Zhuang, Jiabao Li, Yefan Wang, Ming Sun, and Menglin Yang"
+  title: "Riemannian Large Language Modeling"
+  venue: "Findings of EMNLP, pp. 44427–44440"
+  year: 2026
+  url: "https://aclanthology.org/2026.findings-emnlp.2087/"
+
+- id: image
+  authors: "Valentin Khrulkov, Leyla Mirvakhabova, Evgeniya Ustinova, Ivan Oseledets, and Victor Lempitsky"
+  title: "Hyperbolic Image Embeddings"
+  venue: "CVPR, pp. 6418–6428"
+  year: 2020
+  url: "https://openaccess.thecvf.com/content_CVPR_2020/html/Khrulkov_Hyperbolic_Image_Embeddings_CVPR_2020_paper.html"
+
+- id: vit
+  authors: "Aleksandr Ermolov, Leyla Mirvakhabova, Valentin Khrulkov, Nicu Sebe, and Ivan Oseledets"
+  title: "Hyperbolic Vision Transformers: Combining Improvements in Metric Learning"
+  venue: "CVPR, pp. 7409–7419"
+  year: 2022
+  url: "https://openaccess.thecvf.com/content/CVPR2022/html/Ermolov_Hyperbolic_Vision_Transformers_Combining_Improvements_in_Metric_Learning_CVPR_2022_paper.html"
+
+- id: meru
+  authors: "Karan Desai, Maximilian Nickel, Tanmay Rajpurohit, Justin Johnson, and Shanmukha Ramakrishna Vedantam"
+  title: "Hyperbolic Image-Text Representations"
+  venue: "ICML, PMLR 202, pp. 7694–7731"
+  year: 2023
+  url: "https://proceedings.mlr.press/v202/desai23a.html"
+
+- id: hyprag
+  authors: "Hiren Madhu, Ngoc Bui, Ali Maatouk, Leandros Tassiulas, Smita Krishnaswamy, Menglin Yang, Sukanta Ganguly, Kiran Srinivasan, and Zhitao Ying"
+  title: "HypRAG: Hyperbolic Dense Retrieval for Retrieval Augmented Generation"
+  venue: "ICML, PMLR 306, pp. 85524–85547"
+  year: 2026
+  url: "https://proceedings.mlr.press/v306/madhu26a.html"
+  extra: "https://arxiv.org/pdf/2602.07739"
+  label: PDF

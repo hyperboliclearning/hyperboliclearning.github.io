@@ -1,0 +1,150 @@
+/* Keep the static lists available when JavaScript is disabled. */
+#collection-search.is-filtered ~ * { display: none; }
+#collection-search {
+  margin: 1.4rem 0 2rem;
+  text-align: left;
+  scroll-margin-top: 5rem;
+}
+#collection-search .search-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  min-height: 2rem;
+  gap: 0.3rem 0.75rem;
+  margin-bottom: 0.65rem;
+}
+#collection-search h2 {
+  color: var(--primary);
+  font-size: 1.45rem;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+.search-count {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.search-actions:not([hidden]) {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.search-actions button {
+  padding: .15rem 0;
+  font: inherit;
+  font-weight: 600;
+  font-size: .9rem;
+  line-height: 1.6;
+  color: var(--primary);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.search-actions button:hover { text-decoration: underline; }
+.search-actions .search-copy { color: var(--sea); min-width: 6rem; }
+.search-copy svg { vertical-align: -.18em; margin-right: .15rem; }
+#collection-search .share-url {
+  width: 100%;
+  margin-bottom: .6rem;
+  padding: .35rem .7rem;
+  border: 1px solid #bbc6d0;
+  border-radius: 6px;
+}
+#collection-search form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 12rem 7.5rem;
+  gap: 0.6rem;
+}
+.search-query, #collection-search form > select {
+  background: var(--surface);
+  border: 1px solid #bbc6d0;
+  border-radius: 8px;
+  min-width: 0;
+}
+.search-query {
+  display: flex;
+  align-items: center;
+  padding: 0 0.45rem 0 0.8rem;
+  gap: 0.55rem;
+  color: var(--primary);
+}
+.search-query svg { flex: none; }
+#collection-search input, #collection-search select {
+  box-sizing: border-box;
+  margin: 0;
+  min-height: 46px;
+  font: inherit;
+  font-size: 0.96rem;
+  color: var(--heading);
+}
+#collection-search input {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  padding: 0;
+  outline: none;
+}
+#collection-search input::placeholder { color: var(--text-soft); }
+#collection-search select {
+  padding-inline: 0.65rem;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+#collection-search .search-query select {
+  min-height: 28px;
+  border: 0;
+  border-left: 1px solid var(--border);
+  border-radius: 0;
+  color: var(--primary);
+  font-size: 0.9rem;
+  background: transparent;
+}
+.search-query:focus-within, #collection-search select:focus-visible, .search-actions button:focus-visible {
+  outline: 2px solid var(--primary-light);
+  outline-offset: 2px;
+}
+#collection-search .search-results {
+  margin: 1.2rem 0 0;
+  padding: 0;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+#collection-search .search-results li {
+  text-align: left;
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
+  margin: 0;
+  line-height: 1.5;
+}
+.search-results li > a { font-size: 1.05rem; }
+.search-results li div { font-size: 0.9rem; margin-top: 0.32rem; }
+.search-results li span { color: var(--heading); font-weight: 600; }
+.search-authors { color: var(--text); }
+#collection-search .search-empty {
+  margin: 1.6rem 0 0;
+  text-align: left;
+}
+@media (max-width: 850px) {
+  #collection-search form { grid-template-columns: minmax(0, 1fr) minmax(7.3rem, 1fr); }
+  .search-query { grid-column: 1 / -1; }
+  #collection-search input, #collection-search select { font-size: 1rem; }
+}
+@media (max-width: 470px) {
+  #collection-search form { grid-template-columns: minmax(0, 1fr) 7.4rem; }
+  #collection-search .search-header { column-gap: 0.5rem; }
+  #collection-search h2 { font-size: 1.2rem; }
+  .search-count, .search-actions button { font-size: .82rem; }
+  .search-actions:not([hidden]) { margin-left: 0; width: 100%; justify-content: space-between; }
+  .search-actions button { min-height: 2.25rem; }
+  .search-actions .search-copy { text-align: right; }
+  .search-query { padding-left: 0.5rem; gap: 0.4rem; }
+  #collection-search .search-query select { padding-inline: 0.2rem; }
+}
+@media (max-width: 365px) {
+  #collection-search form { grid-template-columns: minmax(0, 1fr) 5.9rem; }
+  #collection-search form > select { padding-inline: .3rem; font-size: .91rem; }
+}
