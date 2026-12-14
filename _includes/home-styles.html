@@ -186,7 +186,7 @@
 .chart-values { min-height: 3.4em; margin: 8px 0 0; color: var(--text, #3d424a); font-size: 0.78rem; line-height: 1.65; font-variant-numeric: tabular-nums; }
 .chart-values .hyp-value { color: #c0392b; }
 .chart-values .eu-value { color: #222222; }
-.chart-help { margin: 6px 0 0; color: var(--text-soft, #6b7280); font-size: 0.73rem; }
+.fig-container .chart-help { margin: 6px 0 0; color: var(--text-soft, #6b7280); font-size: .8125rem; line-height: 1.55; text-wrap: pretty; }
 @media (max-width: 600px) {
   .geometry-charts { grid-template-columns: 1fr; gap: 1.75rem; }
 }
@@ -278,7 +278,7 @@
 .fig-container.diagram { margin-inline: auto; scroll-margin-top: 90px; }
 .diagram-full, .diagram-pair img + img { display: none; }
 /* On phones, show the panels of each two-part SVG at reading size. */
-@media (max-width: 540px) {
+@media (max-width: 640px) {
   .diagram-pair { display: block; }
   .diagram-pair img {
     aspect-ratio: var(--split) / var(--height);
@@ -294,8 +294,6 @@
     object-position: right center;
     margin-top: 1rem;
   }
-}
-@media (max-width: 600px) {
   .diagram .fig-cap { margin-top: .7rem; }
   .diagram-full { display: inline; white-space: nowrap; }
 }

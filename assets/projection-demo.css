@@ -9,13 +9,13 @@
 #projection-interactive [hidden] { display: none; }
 .projection-equation {
   color: var(--projection-blue);
-  font-size: .9rem;
+  font-size: .85rem;
   min-height: 1.8em;
 }
 .projection-plot {
   position: relative;
   margin-block: .3rem;
-  font-size: .94rem;
+  font-size: .85rem;
   color: #64748b;
   user-select: none;
   -webkit-user-select: none;
@@ -52,7 +52,7 @@
   --y: -1.2;
   transform: translateY(-50%);
   color: #ab4d2a;
-  font-size: .84rem;
+  font-size: .8rem;
 }
 .projection-plot .moving-x { background: var(--surface, white); }
 .projection-readout {
@@ -71,6 +71,7 @@
 .projection-readout > span:last-child { padding-right: .28rem; }
 .projection-panels .chart-controls input { margin: 4px 0 0; height: 24px; }
 .projection-rule {
+  font-size: .875rem;
   grid-column: 1 / -1;
   text-align: center;
   color: var(--heading, #1e2a36);

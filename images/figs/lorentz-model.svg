@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="326" viewBox="0 0 700 326" role="img" aria-labelledby="title desc">
   <title id="title">The upper sheet of the Lorentz hyperboloid</title>
   <desc id="desc">A hyperboloid in three-dimensional ambient space and a vertical section through the time axis. The same point has spatial coordinate 0.75 and time coordinate 1.25. The highlighted geodesic starts at the tip.</desc>
-  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46" text-anchor="middle">
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" fill="#142f46" text-anchor="middle">
     <g id="axes">
-      <text x="174" y="21" fill="#142f46" font-size="15" font-weight="600">Upper sheet</text>
+      <text x="174" y="21" fill="#142f46" font-size="14" font-weight="600">Upper sheet</text>
       <path d="M16.5 273 L335.25 273" stroke="#a1b9c5" stroke-width="1.6" fill="none"/>
       <path d="M57.75 302.32 L290.25 243.68" stroke="#a1b9c5" stroke-width="1.6" fill="none"/>
       <path d="M174 273 L174 36" stroke="#597385" stroke-width="1.55" fill="none"/>
       <path d="M169 45 L174 35 L179 45" stroke="#597385" stroke-width="1.6" fill="none"/>
-      <text x="200" y="48" fill="#597385" font-size="15" font-family="Georgia, Times New Roman, serif" font-style="italic">X₀</text>
-      <text x="326" y="296" fill="#597385" font-size="15" font-family="Georgia, Times New Roman, serif" font-style="italic">X₁</text>
-      <text x="40" y="314" fill="#597385" font-size="15" font-family="Georgia, Times New Roman, serif" font-style="italic">X₂</text>
+      <text x="200" y="48" fill="#597385" font-size="14" font-family="Georgia, Times New Roman, serif" font-style="italic">X₀</text>
+      <text x="326" y="296" fill="#597385" font-size="14" font-family="Georgia, Times New Roman, serif" font-style="italic">X₁</text>
+      <text x="40" y="314" fill="#597385" font-size="14" font-family="Georgia, Times New Roman, serif" font-style="italic">X₂</text>
     </g>
     <g id="hyperboloid">
       <path d="M24 110.72 L30.82 116.59 L37.64 122.4 L44.45 128.15 L51.27 133.82 L58.09 139.41 L64.91 144.9 L71.73 150.28 L78.55 155.53 L85.36 160.65 L92.18 165.6 L99 170.36 L105.82 174.92 L112.64 179.23 L119.45 183.26 L126.27 186.98 L133.09 190.33 L139.91 193.28 L146.73 195.78 L153.55 197.77 L160.36 199.24 L167.18 200.13 L174 200.43 L180.82 200.13 L187.64 199.24 L194.45 197.77 L201.27 195.78 L208.09 193.28 L214.91 190.33 L221.73 186.98 L228.55 183.26 L235.36 179.23 L242.18 174.92 L249 170.36 L255.82 165.6 L262.64 160.65 L269.45 155.53 L276.27 150.28 L283.09 144.9 L289.91 139.41 L296.73 133.82 L303.55 128.15 L310.36 122.4 L317.18 116.59 L324 110.72 Z" stroke="none" stroke-width="0" fill="#f0f8fa"/>
@@ -40,28 +40,28 @@
       <path d="M174 200.43 L177.52 200.35 L181.03 200.11 L184.55 199.71 L188.06 199.16 L191.58 198.46 L195.09 197.61 L198.61 196.62 L202.13 195.49 L205.64 194.23 L209.16 192.85 L212.67 191.35 L216.19 189.73 L219.7 188.01 L223.22 186.19 L226.73 184.28 L230.25 182.28" stroke="#bf512b" stroke-width="4" fill="none"/>
       <circle cx="174" cy="200.43" r="5.7" fill="#142f46" stroke="#ffffff" stroke-width="1.6"/>
       <circle cx="230.25" cy="182.28" r="7" fill="#bf512b" stroke="#ffffff" stroke-width="1.6"/>
-      <text x="157" y="225" fill="#142f46" font-size="15" font-family="Georgia, Times New Roman, serif" font-style="italic">O</text>
-      <text x="257" y="201" fill="#bf512b" font-size="16" font-family="Georgia, Times New Roman, serif" font-style="italic">X</text>
+      <text x="157" y="225" fill="#142f46" font-size="14" font-family="Georgia, Times New Roman, serif" font-style="italic">O</text>
+      <text x="257" y="201" fill="#bf512b" font-size="14.5" font-family="Georgia, Times New Roman, serif" font-style="italic">X</text>
     </g>
     <g id="section">
-      <text x="527" y="21" fill="#142f46" font-size="15" font-weight="600">Vertical section</text>
+      <text x="527" y="21" fill="#142f46" font-size="14" font-weight="600">Vertical section</text>
       <path d="M368 273 L674 273" stroke="#597385" stroke-width="1.5" fill="none"/>
       <path d="M666 269 L674 273 L666 277" stroke="#597385" stroke-width="1.5" fill="none"/>
       <path d="M508 273 L508 46" stroke="#597385" stroke-width="1.5" fill="none"/>
       <path d="M503 55 L508 45 L513 55" stroke="#597385" stroke-width="1.5" fill="none"/>
-      <text x="532" y="55" fill="#597385" font-size="15" font-family="Georgia, Times New Roman, serif" font-style="italic">X₀</text>
-      <text x="671" y="297" fill="#597385" font-size="15" font-family="Georgia, Times New Roman, serif" font-style="italic">X₁</text>
+      <text x="532" y="55" fill="#597385" font-size="14" font-family="Georgia, Times New Roman, serif" font-style="italic">X₀</text>
+      <text x="671" y="297" fill="#597385" font-size="14" font-family="Georgia, Times New Roman, serif" font-style="italic">X₁</text>
       <path d="M369.76 104.7 L375.27 109.19 L380.78 113.63 L386.29 117.99 L391.8 122.28 L397.32 126.48 L402.83 130.6 L408.34 134.62 L413.85 138.54 L419.36 142.34 L424.87 146.01 L430.38 149.55 L435.89 152.94 L441.4 156.16 L446.92 159.21 L452.43 162.07 L457.94 164.73 L463.45 167.17 L468.96 169.37 L474.47 171.31 L479.98 173 L485.49 174.4 L491 175.51 L496.52 176.32 L502.03 176.81 L507.54 177 L513.05 176.87 L518.56 176.42 L524.07 175.66 L529.58 174.6 L535.09 173.25 L540.6 171.61 L546.12 169.71 L551.63 167.55 L557.14 165.16 L562.65 162.54 L568.16 159.71 L573.67 156.69 L579.18 153.49 L584.69 150.13 L590.2 146.61 L595.72 142.96 L601.23 139.18 L606.74 135.29 L612.25 131.28 L617.76 127.18 L623.27 122.99 L628.78 118.71 L634.29 114.36 L639.8 109.94 L645.32 105.45 L650.83 100.91 L656.34 96.31 L661.85 91.66 L667.36 86.96" stroke="#275875" stroke-width="2.7" fill="none"/>
       <path d="M508 153 L580 153 L580 273" stroke="#13786f" stroke-width="1.8" fill="none" stroke-dasharray="5 4"/>
       <path d="M508 177 L512.5 176.89 L517 176.58 L521.5 176.06 L526 175.33 L530.5 174.4 L535 173.28 L539.5 171.96 L544 170.47 L548.5 168.81 L553 166.98 L557.5 164.99 L562 162.85 L566.5 160.58 L571 158.17 L575.5 155.64 L580 153" stroke="#bf512b" stroke-width="4" fill="none"/>
       <circle cx="508" cy="177" r="5.7" fill="#142f46" stroke="#ffffff" stroke-width="1.6"/>
       <circle cx="580" cy="153" r="7" fill="#bf512b" stroke="#ffffff" stroke-width="1.6"/>
-      <text x="576" y="128" fill="#bf512b" font-size="16" font-family="Georgia, Times New Roman, serif" font-style="italic">X</text>
-      <text x="526" y="202" fill="#142f46" font-size="15" font-family="Georgia, Times New Roman, serif" font-style="italic">O</text>
-      <text x="497" y="159" fill="#13786f" font-size="14" text-anchor="end">1.25</text>
-      <text x="494" y="199" fill="#142f46" font-size="14" text-anchor="end">1</text>
-      <text x="508" y="298" fill="#597385" font-size="14">0</text>
-      <text x="580" y="298" fill="#13786f" font-size="14">0.75</text>
+      <text x="576" y="128" fill="#bf512b" font-size="14.5" font-family="Georgia, Times New Roman, serif" font-style="italic">X</text>
+      <text x="526" y="202" fill="#142f46" font-size="14" font-family="Georgia, Times New Roman, serif" font-style="italic">O</text>
+      <text x="497" y="159" fill="#13786f" font-size="13" text-anchor="end">1.25</text>
+      <text x="494" y="199" fill="#142f46" font-size="13" text-anchor="end">1</text>
+      <text x="508" y="298" fill="#597385" font-size="13">0</text>
+      <text x="580" y="298" fill="#13786f" font-size="13">0.75</text>
     </g>
   </g>
 </svg>

@@ -1,9 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="238" viewBox="0 0 720 238" role="img" aria-labelledby="title desc">
   <title id="title">Including price changes which camera is closest</title>
   <desc id="desc">For a target price of 800 dollars, every 100 dollars of difference counts as one unit. Model A costs 1,100 dollars, with a category distance of 1 and price distance of 3. Model B costs 900 dollars, with distances 2 and 1. Adding the squared distances gives totals of 10 for A and 5 for B, so B ranks first.</desc>
-  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#142f46" font-size="14">
+  <style>
+    /* Compensate for scaling the entire diagram to fit a narrow column. */
+    @media (max-width: 600px) {
+      text { font-size: clamp(15px, 28px - 2.4vw, 20px); }
+    }
+  </style>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#142f46" font-size="13">
     <g id="query">
-      <text x="8" y="22" font-size="15" font-weight="600">Target price $800</text>
+      <text x="8" y="22" font-size="14" font-weight="600">Target price $800</text>
       <text x="710" y="22" text-anchor="end" fill="#506879">Every $100 of price difference counts as one unit</text>
     </g>
     <g id="legend">
@@ -15,26 +21,26 @@
     </g>
     <!-- One squared unit is 38 pixels on both rows. -->
     <g id="model-a">
-      <text x="8" y="96" font-size="15" font-weight="600">Model A</text>
-      <text x="8" y="119" fill="#506879">$1,100</text>
+      <text x="8" y="94" font-size="14" font-weight="600">Model A</text>
+      <text x="8" y="121" fill="#506879">$1,100</text>
       <rect x="120" y="79" width="38" height="44" fill="#13786f"/>
       <rect x="158" y="79" width="342" height="44" fill="#bf512b"/>
-      <g fill="#ffffff" text-anchor="middle" font-size="15" font-weight="600">
+      <g fill="#ffffff" text-anchor="middle" font-size="14" font-weight="600">
         <text x="139" y="108">1</text>
         <text x="329" y="108">9</text>
       </g>
-      <text x="624" y="108" text-anchor="middle" font-size="15" font-weight="600">1² + 3² = 10</text>
+      <text x="624" y="108" text-anchor="middle" font-size="14" font-weight="600">1² + 3² = 10</text>
     </g>
     <g id="model-b">
-      <text x="8" y="162" font-size="15" font-weight="600">Model B</text>
-      <text x="8" y="185" fill="#506879">$900</text>
+      <text x="8" y="160" font-size="14" font-weight="600">Model B</text>
+      <text x="8" y="187" fill="#506879">$900</text>
       <rect x="120" y="145" width="152" height="44" fill="#13786f"/>
       <rect x="272" y="145" width="38" height="44" fill="#bf512b"/>
-      <g fill="#ffffff" text-anchor="middle" font-size="15" font-weight="600">
+      <g fill="#ffffff" text-anchor="middle" font-size="14" font-weight="600">
         <text x="196" y="174">4</text>
         <text x="291" y="174">1</text>
       </g>
-      <text x="624" y="174" text-anchor="middle" font-size="15" font-weight="600">2² + 1² = 5</text>
+      <text x="624" y="174" text-anchor="middle" font-size="14" font-weight="600">2² + 1² = 5</text>
     </g>
     <text x="360" y="228" text-anchor="middle">Adding price changes the top match from Model A to Model B.</text>
   </g>
