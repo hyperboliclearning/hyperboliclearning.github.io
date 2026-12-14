@@ -289,7 +289,7 @@
 .chart-values { min-height: 3.4em; margin: 8px 0 0; color: var(--text, #3d424a); font-size: 0.78rem; line-height: 1.65; font-variant-numeric: tabular-nums; }
 .chart-values .hyp-value { color: #c0392b; }
 .chart-values .eu-value { color: #222222; }
-.chart-help { margin: 6px 0 0; color: var(--text-soft, #6b7280); font-size: 0.73rem; }
+.fig-container .chart-help { margin: 6px 0 0; color: var(--text-soft, #6b7280); font-size: .8125rem; line-height: 1.55; text-wrap: pretty; }
 @media (max-width: 600px) {
   .geometry-charts { grid-template-columns: 1fr; gap: 1.75rem; }
 }
@@ -381,7 +381,7 @@
 .fig-container.diagram { margin-inline: auto; scroll-margin-top: 90px; }
 .diagram-full, .diagram-pair img + img { display: none; }
 /* On phones, show the panels of each two-part SVG at reading size. */
-@media (max-width: 540px) {
+@media (max-width: 640px) {
   .diagram-pair { display: block; }
   .diagram-pair img {
     aspect-ratio: var(--split) / var(--height);
@@ -397,8 +397,6 @@
     object-position: right center;
     margin-top: 1rem;
   }
-}
-@media (max-width: 600px) {
   .diagram .fig-cap { margin-top: .7rem; }
   .diagram-full { display: inline; white-space: nowrap; }
 }
@@ -588,11 +586,11 @@ $$\mathbf{o}_i=\underset{\mathbf{z}\in\mathbb H_\kappa^n}{\operatorname{argmin}}
 <p>With two keys at distances $1$ and $2$ and $\beta=1$, the nearer key receives weight $1/(1+e^{-1})\approx0.731$. For two values the Fréchet mean lies on their connecting geodesic. Starting from $\mathbf{v}_1$, travel 26.9% of the geodesic length toward $\mathbf{v}_2$ to reach the output.</p>
 
 <figure class="fig-container diagram" id="attention-example" style="max-width: 680px">
-  <a href="/images/figs/hyperbolic-attention.svg" aria-label="Enlarge Figure 10. The query lies at distances one and two from the keys. The weighted mean lies closer to the value associated with the first key.">
-    <img src="/images/figs/hyperbolic-attention.svg" width="680" height="292" alt="The query lies at distances one and two from the keys. The weighted mean lies closer to the value associated with the first key." loading="lazy" decoding="async" />
+  <a href="/images/figs/hyperbolic-attention.svg?v=1797230393" aria-label="Enlarge Figure 10. The query lies at distances one and two from the keys. The weighted mean lies closer to the value associated with the first key.">
+    <img src="/images/figs/hyperbolic-attention.svg?v=1797230393" width="680" height="292" alt="The query lies at distances one and two from the keys. The weighted mean lies closer to the value associated with the first key." loading="lazy" decoding="async" />
     
   </a>
-  <figcaption class="fig-cap"><strong>Figure 10 · One query, two keys.</strong> Applying softmax to the negative distances gives weights of $0.731$ and $0.269$. The orange point lies closer to the first value because its key is closer to the query. <a class="diagram-full" href="/images/figs/hyperbolic-attention.svg">Enlarge figure</a></figcaption>
+  <figcaption class="fig-cap"><strong>Figure 10 · One query, two keys.</strong> Applying softmax to the negative distances gives weights of $0.731$ and $0.269$. The orange point lies closer to the first value because its key is closer to the query. <a class="diagram-full" href="/images/figs/hyperbolic-attention.svg?v=1797230393">Enlarge figure</a></figcaption>
 </figure>
 
 <p>The example separates scoring from aggregation. Published architectures make different choices. Hyperbolic Attention Networks uses an Einstein midpoint in Klein coordinates <span class="paper-cite">[<a id="cite-attention-2" href="#ref-attention" title="Hyperbolic Attention Networks (2019)" aria-label="Reference 21. Hyperbolic Attention Networks">21</a>]</span>. HyboNet normalizes a weighted Lorentz sum <span class="paper-cite">[<a id="cite-hybonet" href="#ref-hybonet" title="Fully Hyperbolic Neural Networks (2022)" aria-label="Reference 14. Fully Hyperbolic Neural Networks">14</a>]</span>. Hypformer uses the product $Q_s(K_s^\top V_s)$ in its linear variant, avoiding a full pairwise attention matrix <span class="paper-cite">[<a id="cite-hypformer" href="#ref-hypformer" title="Hypformer: Exploring Efficient Transformer Fully in Hyperbolic Space (2024)" aria-label="Reference 23. Hypformer: Exploring Efficient Transformer Fully in Hyperbolic Space">23</a>]</span>.</p>
@@ -627,11 +625,11 @@ $$\mathbf{o}_i=\underset{\mathbf{z}\in\mathbb H_\kappa^n}{\operatorname{argmin}}
 <p>The phrase “hyperbolic model” can describe very different systems. In one, every Transformer block processes hyperbolic states. In another, a conventional language model reads passages selected by a hyperbolic retriever. The distinction determines what to train, what to measure, and which baseline makes the comparison informative.</p>
 
 <figure class="fig-container diagram" id="geometry-in-foundation-models" style="max-width: 760px">
-  <a href="/images/figs/foundation-model-geometry.svg" aria-label="Enlarge Figure 11. HELM uses hyperbolic layers, HypLoRA adds a geometric update alongside a frozen layer, and HypRAG uses a geometric retriever to supply passages to a generator.">
-    <img src="/images/figs/foundation-model-geometry.svg" width="760" height="352" alt="HELM uses hyperbolic layers, HypLoRA adds a geometric update alongside a frozen layer, and HypRAG uses a geometric retriever to supply passages to a generator." loading="lazy" decoding="async" />
+  <a href="/images/figs/foundation-model-geometry.svg?v=1797230393" aria-label="Enlarge Figure 11. HELM uses hyperbolic layers, HypLoRA adds a geometric update alongside a frozen layer, and HypRAG uses a geometric retriever to supply passages to a generator.">
+    <img src="/images/figs/foundation-model-geometry.svg?v=1797230393" width="760" height="352" alt="HELM uses hyperbolic layers, HypLoRA adds a geometric update alongside a frozen layer, and HypRAG uses a geometric retriever to supply passages to a generator." loading="lazy" decoding="async" />
     
   </a>
-  <figcaption class="fig-cap"><strong>Figure 11 · Where geometry enters the system.</strong> Teal marks the hyperbolic component. The middle row shows a single adapted layer. The bottom row follows retrieved passages into a generator that can remain unchanged. <a class="diagram-full" href="/images/figs/foundation-model-geometry.svg">Enlarge figure</a></figcaption>
+  <figcaption class="fig-cap"><strong>Figure 11 · Where geometry enters the system.</strong> Teal marks the hyperbolic component. The middle row shows a single adapted layer. The bottom row follows retrieved passages into a generator that can remain unchanged. <a class="diagram-full" href="/images/figs/foundation-model-geometry.svg?v=1797230393">Enlarge figure</a></figcaption>
 </figure>
 
 <h3 id="51-hyperbolic-large-language-models">5.1 Hyperbolic Large Language Models</h3>
@@ -678,11 +676,11 @@ $$d_{\mathcal{M}}(\mathbf{x},\mathbf{y})^2=\sum_{j=1}^{m}d_{\mathcal{M}_j}(\math
 <p>This decomposition lets us inspect how much each factor contributes to a retrieval decision. For the camera example, changing the query’s price range should affect the attribute component while leaving the requested category intact.</p>
 
 <figure class="fig-container diagram" id="product-ranking" style="max-width: 720px">
-  <a href="/images/figs/product-ranking.svg" aria-label="Enlarge Figure 12. With a target price of 800 dollars, Model A has squared distance ten and Model B has squared distance five.">
-    <img src="/images/figs/product-ranking.svg" width="720" height="238" alt="With a target price of 800 dollars, Model A has squared distance ten and Model B has squared distance five." loading="lazy" decoding="async" />
+  <a href="/images/figs/product-ranking.svg?v=1797230393" aria-label="Enlarge Figure 12. With a target price of 800 dollars, Model A has squared distance ten and Model B has squared distance five.">
+    <img src="/images/figs/product-ranking.svg?v=1797230393" width="720" height="238" alt="With a target price of 800 dollars, Model A has squared distance ten and Model B has squared distance five." loading="lazy" decoding="async" />
     
   </a>
-  <figcaption class="fig-cap"><strong>Figure 12 · How price changes a ranking.</strong> Model A wins on category alone. If every 100 dollars of price difference counts as one unit, Model B wins overall. The ranking depends on how we scale price relative to category distance. Both models are hypothetical. <a class="diagram-full" href="/images/figs/product-ranking.svg">Enlarge figure</a></figcaption>
+  <figcaption class="fig-cap"><strong>Figure 12 · How price changes a ranking.</strong> Model A wins on category alone. If every 100 dollars of price difference counts as one unit, Model B wins overall. The ranking depends on how we scale price relative to category distance. Both models are hypothetical. <a class="diagram-full" href="/images/figs/product-ranking.svg?v=1797230393">Enlarge figure</a></figcaption>
 </figure>
 
 <h2 id="7-conclusion">7. Conclusion</h2>

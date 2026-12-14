@@ -1,8 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="708" height="292" viewBox="0 0 708 292" role="img" aria-labelledby="title desc">
   <title id="title">An equal-weight update from two neighbors</title>
   <desc id="desc">At the origin of the unit Poincaré disk, the two neighbors map to tangent vectors (−0.8, 0.6) and (0.8, 0.6). The midpoint of their tips is the mean vector (0, 0.6). The exponential map moves the receiving node to (0, tanh(0.6)), approximately (0, 0.537).</desc>
-  <g id="tangent-plane" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46">
-    <text x="165" y="21" text-anchor="middle" font-size="15" font-weight="600">Tangent plane at the origin</text>
+  <style>
+    /* Compensate for scaling the entire diagram to fit a narrow column. */
+    @media (max-width: 600px) {
+      text { font-size: clamp(15px, 28px - 2.4vw, 20px); }
+    }
+  </style>
+  <g id="tangent-plane" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" fill="#142f46">
+    <text x="165" y="21" text-anchor="middle" font-size="14" font-weight="600">Tangent plane at the origin</text>
     <!-- Coordinate scale 135 px per unit. The diagonal from the origin to the sum passes through the mean. -->
     <g id="parallelogram" stroke="#8da7b5" stroke-width="1.7" stroke-dasharray="5 5" fill="none">
       <path d="M57 143 L165 62 L273 143"/>
@@ -25,12 +31,12 @@
     <text x="165" y="251" text-anchor="middle">Origin</text>
     <text x="165" y="280" text-anchor="middle">Mean vector (0, 0.6)</text>
   </g>
-  <g id="exponential-map" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46">
+  <g id="exponential-map" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" fill="#142f46">
     <text x="365" y="127" text-anchor="middle">exp</text>
     <path d="M312 143 L418 143 M408 134 L418 143 L408 152" fill="none" stroke="#275875" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <g id="poincare-disk" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46">
-    <text x="545" y="21" text-anchor="middle" font-size="15" font-weight="600">Poincaré disk</text>
+  <g id="poincare-disk" font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" fill="#142f46">
+    <text x="545" y="21" text-anchor="middle" font-size="14" font-weight="600">Poincaré disk</text>
     <circle cx="545" cy="143" r="104" fill="none" stroke="#275875" stroke-width="2.3"/>
     <!-- From the origin, exp(v) = tanh(|v|) v / |v| in disk coordinates, at 104 px per unit. -->
     <g id="neighbors" fill="#13786f">

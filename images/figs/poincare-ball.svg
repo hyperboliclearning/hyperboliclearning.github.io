@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="290" viewBox="0 0 700 290" role="img" aria-labelledby="title desc">
   <title id="title">Equal steps in the Poincaré ball</title>
   <desc id="desc">The sphere is the excluded boundary. Three steps of length log 2 along one radius place points at coordinate radii 1/3, 3/5 and 7/9. As the points approach the boundary, their coordinate gaps shrink.</desc>
-  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#142f46" text-anchor="middle">
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" fill="#142f46" text-anchor="middle">
     <g id="open-ball">
       <text x="147" y="22" fill="#142f46" font-size="14" font-weight="600">Open unit ball</text>
       <circle cx="147" cy="157" r="116" fill="#f4f9fb" stroke="#275875" stroke-width="2.3"/>
@@ -18,10 +18,10 @@
       <circle cx="216.6" cy="157" r="5.4" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
       <circle cx="237.22" cy="157" r="5.4" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
       <circle cx="263" cy="157" r="4.6" fill="white" stroke="#275875" stroke-width="2"/>
-      <text x="132" y="145" fill="#142f46" font-size="15" font-family="Georgia, Times New Roman, serif" font-style="italic">O</text>
+      <text x="132" y="145" fill="#142f46" font-size="14" font-family="Georgia, Times New Roman, serif" font-style="italic">O</text>
     </g>
     <g id="equal-steps">
-      <text x="497" y="22" fill="#142f46" font-size="15" font-weight="600">Steps from the center</text>
+      <text x="497" y="22" fill="#142f46" font-size="14" font-weight="600">Steps from the center</text>
       <path d="M331 92 L331 185" stroke="#a1b9c5" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
       <path d="M436 92 L441.67 185" stroke="#d58666" stroke-width="1.6" fill="none"/>
       <path d="M541 92 L530.2 185" stroke="#a1b9c5" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
@@ -30,23 +30,23 @@
       <path d="M331 185 L663 185" stroke="#13786f" stroke-width="2.3" fill="none"/>
       <circle cx="331" cy="92" r="6.6" fill="#142f46" stroke="#ffffff" stroke-width="1.6"/>
       <circle cx="331" cy="185" r="6.6" fill="#142f46" stroke="#ffffff" stroke-width="1.6"/>
-      <text x="331" y="75" fill="#142f46" font-size="15" font-weight="600">0</text>
-      <text x="331" y="215" fill="#142f46" font-size="14" font-weight="500">0</text>
+      <text x="331" y="75" fill="#142f46" font-size="14" font-weight="600">0</text>
+      <text x="331" y="215" fill="#142f46" font-size="13" font-weight="500">0</text>
       <circle cx="436" cy="92" r="6.6" fill="#bf512b" stroke="#ffffff" stroke-width="1.6"/>
       <circle cx="441.67" cy="185" r="6.6" fill="#bf512b" stroke="#ffffff" stroke-width="1.6"/>
-      <text x="436" y="75" fill="#bf512b" font-size="15" font-weight="600">1</text>
-      <text x="441.67" y="215" fill="#bf512b" font-size="14" font-weight="500">1/3</text>
+      <text x="436" y="75" fill="#bf512b" font-size="14" font-weight="600">1</text>
+      <text x="441.67" y="215" fill="#bf512b" font-size="13" font-weight="500">1/3</text>
       <circle cx="541" cy="92" r="6.6" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
       <circle cx="530.2" cy="185" r="6.6" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
-      <text x="541" y="75" fill="#13786f" font-size="15" font-weight="600">2</text>
-      <text x="530.2" y="215" fill="#13786f" font-size="14" font-weight="500">3/5</text>
+      <text x="541" y="75" fill="#13786f" font-size="14" font-weight="600">2</text>
+      <text x="530.2" y="215" fill="#13786f" font-size="13" font-weight="500">3/5</text>
       <circle cx="646" cy="92" r="6.6" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
       <circle cx="589.22" cy="185" r="6.6" fill="#13786f" stroke="#ffffff" stroke-width="1.6"/>
-      <text x="646" y="75" fill="#13786f" font-size="15" font-weight="600">3</text>
-      <text x="589.22" y="215" fill="#13786f" font-size="14" font-weight="500">7/9</text>
+      <text x="646" y="75" fill="#13786f" font-size="14" font-weight="600">3</text>
+      <text x="589.22" y="215" fill="#13786f" font-size="13" font-weight="500">7/9</text>
       <circle cx="663" cy="185" r="5.7" fill="white" stroke="#275875" stroke-width="2"/>
-      <text x="663" y="215" fill="#275875" font-size="14">1</text>
-      <text x="497" y="255" fill="#142f46" font-size="15" font-weight="600">Coordinate radius</text>
+      <text x="663" y="215" fill="#275875" font-size="13">1</text>
+      <text x="497" y="255" fill="#142f46" font-size="14" font-weight="600">Coordinate radius</text>
     </g>
   </g>
 </svg>

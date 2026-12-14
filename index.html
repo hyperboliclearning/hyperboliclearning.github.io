@@ -289,7 +289,7 @@
 .chart-values { min-height: 3.4em; margin: 8px 0 0; color: var(--text, #3d424a); font-size: 0.78rem; line-height: 1.65; font-variant-numeric: tabular-nums; }
 .chart-values .hyp-value { color: #c0392b; }
 .chart-values .eu-value { color: #222222; }
-.chart-help { margin: 6px 0 0; color: var(--text-soft, #6b7280); font-size: 0.73rem; }
+.fig-container .chart-help { margin: 6px 0 0; color: var(--text-soft, #6b7280); font-size: .8125rem; line-height: 1.55; text-wrap: pretty; }
 @media (max-width: 600px) {
   .geometry-charts { grid-template-columns: 1fr; gap: 1.75rem; }
 }
@@ -381,7 +381,7 @@
 .fig-container.diagram { margin-inline: auto; scroll-margin-top: 90px; }
 .diagram-full, .diagram-pair img + img { display: none; }
 /* On phones, show the panels of each two-part SVG at reading size. */
-@media (max-width: 540px) {
+@media (max-width: 640px) {
   .diagram-pair { display: block; }
   .diagram-pair img {
     aspect-ratio: var(--split) / var(--height);
@@ -397,8 +397,6 @@
     object-position: right center;
     margin-top: 1rem;
   }
-}
-@media (max-width: 600px) {
   .diagram .fig-cap { margin-top: .7rem; }
   .diagram-full { display: inline; white-space: nowrap; }
 }
@@ -631,11 +629,11 @@ $$d_{\mathbb{B}}(\mathbf{0},\mathbf{x})=2\operatorname{artanh}(\rho)=\log\!\frac
 <p>In a rooted tree where each node has $b$ children for the first $d$ levels, depth $d$ contains $b^d$ nodes. A catalog with ten subcategories per category already has 10,000 entries at depth four. Hyperbolic space provides exponentially more room as radius increases, so it can separate many descendants while keeping their common ancestor nearby.</p>
 
 <figure class="fig-container diagram" id="catalog-hierarchy" style="max-width: 720px">
-  <a href="/images/figs/catalog-hierarchy.svg" class="diagram-pair" style="--split: 365; --width: 720; --height: 298" aria-label="Enlarge Figure 3. The camera category sits at the center. Mirrorless and compact cameras occupy opposite branches, each with two models farther out.">
-    <img src="/images/figs/catalog-hierarchy.svg" width="720" height="298" alt="The camera category sits at the center. Mirrorless and compact cameras occupy opposite branches, each with two models farther out." loading="lazy" decoding="async" />
-    <img src="/images/figs/catalog-hierarchy.svg" width="720" height="298" alt="" loading="lazy" decoding="async" />
+  <a href="/images/figs/catalog-hierarchy.svg?v=1797230393" class="diagram-pair" style="--split: 365; --width: 720; --height: 298" aria-label="Enlarge Figure 3. The camera category sits at the center. Mirrorless and compact cameras occupy opposite branches, each with two models farther out.">
+    <img src="/images/figs/catalog-hierarchy.svg?v=1797230393" width="720" height="298" alt="The camera category sits at the center. Mirrorless and compact cameras occupy opposite branches, each with two models farther out." loading="lazy" decoding="async" />
+    <img src="/images/figs/catalog-hierarchy.svg?v=1797230393" width="720" height="298" alt="" loading="lazy" decoding="async" />
   </a>
-  <figcaption class="fig-cap"><strong>Figure 3 · From a catalog to a disk.</strong> Trace M1 and M2 back to their shared category, Mirrorless. On the disk, both sit on the same outer ring as C1 and C2. Radius shows depth, while direction separates the two camera families. <a class="diagram-full" href="/images/figs/catalog-hierarchy.svg">Enlarge figure</a></figcaption>
+  <figcaption class="fig-cap"><strong>Figure 3 · From a catalog to a disk.</strong> Trace M1 and M2 back to their shared category, Mirrorless. On the disk, both sit on the same outer ring as C1 and C2. Radius shows depth, while direction separates the two camera families. <a class="diagram-full" href="/images/figs/catalog-hierarchy.svg?v=1797230393">Enlarge figure</a></figcaption>
 </figure>
 
 <p>This intuition has a precise counterpart. A finite weighted tree admits a low-distortion embedding in the hyperbolic plane after a suitable rescaling <span class="paper-cite">[<a id="cite-trees" href="/page/2/#ref-trees" title="Low Distortion Delaunay Embedding of Trees in Hyperbolic Plane (2012)" aria-label="Reference 5. Low Distortion Delaunay Embedding of Trees in Hyperbolic Plane">5</a>]</span>. The coordinate precision needed to realize it can grow with tree depth, branching, and the desired accuracy <span class="paper-cite">[<a id="cite-tradeoffs" href="/page/2/#ref-tradeoffs" title="Representation Tradeoffs for Hyperbolic Embeddings (2018)" aria-label="Reference 6. Representation Tradeoffs for Hyperbolic Embeddings">6</a>]</span>. In learned embeddings, the loss and the choice of origin determine whether radius actually tracks depth.</p>
@@ -663,11 +661,11 @@ $$d_{\mathbb{B},\kappa}(\mathbf{x},\mathbf{y})=\frac{1}{\sqrt{-\kappa}}\operator
 <p>With $\mathbf{y}=\mathbf{0}$ and $\kappa=-1$, this reduces to the radial distance in Section 1.1. The denominator explains the sensitivity to rounding as either point approaches the boundary.</p>
 
 <figure class="fig-container diagram" id="poincare-ball" style="max-width: 700px">
-  <a href="/images/figs/poincare-ball.svg" class="diagram-pair" style="--split: 294; --width: 700; --height: 290" aria-label="Enlarge Figure 4. Three equal hyperbolic steps from the center reach coordinate radii one third, three fifths and seven ninths inside a unit sphere.">
-    <img src="/images/figs/poincare-ball.svg" width="700" height="290" alt="Three equal hyperbolic steps from the center reach coordinate radii one third, three fifths and seven ninths inside a unit sphere." loading="lazy" decoding="async" />
-    <img src="/images/figs/poincare-ball.svg" width="700" height="290" alt="" loading="lazy" decoding="async" />
+  <a href="/images/figs/poincare-ball.svg?v=1797230393" class="diagram-pair" style="--split: 294; --width: 700; --height: 290" aria-label="Enlarge Figure 4. Three equal hyperbolic steps from the center reach coordinate radii one third, three fifths and seven ninths inside a unit sphere.">
+    <img src="/images/figs/poincare-ball.svg?v=1797230393" width="700" height="290" alt="Three equal hyperbolic steps from the center reach coordinate radii one third, three fifths and seven ninths inside a unit sphere." loading="lazy" decoding="async" />
+    <img src="/images/figs/poincare-ball.svg?v=1797230393" width="700" height="290" alt="" loading="lazy" decoding="async" />
   </a>
-  <figcaption class="fig-cap"><strong>Figure 4 · Equal steps in the Poincaré ball.</strong> The shaded disk is a central slice of the three-dimensional ball. Each step along the radius has hyperbolic length $\log 2$. The coordinate gaps shrink from $1/3$ to $4/15$ to $8/45$. The open circle marks the excluded boundary. <a class="diagram-full" href="/images/figs/poincare-ball.svg">Enlarge figure</a></figcaption>
+  <figcaption class="fig-cap"><strong>Figure 4 · Equal steps in the Poincaré ball.</strong> The shaded disk is a central slice of the three-dimensional ball. Each step along the radius has hyperbolic length $\log 2$. The coordinate gaps shrink from $1/3$ to $4/15$ to $8/45$. The open circle marks the excluded boundary. <a class="diagram-full" href="/images/figs/poincare-ball.svg?v=1797230393">Enlarge figure</a></figcaption>
 </figure>
 
 <h3 id="22-lorentz-hyperboloid-model">2.2 Lorentz (Hyperboloid) Model</h3>
@@ -687,11 +685,11 @@ $$d_{\mathbb{H},\kappa}(\mathbf{X},\mathbf{Y})=R\,\operatorname{arcosh}\!\left(-
 <p>Substituting $\mathbf{Y}=\mathbf{X}$ gives $\operatorname{arcosh}(1)=0$. This identity is also a useful numerical check. When the coordinates are large, cancellation between the time and spatial terms can spoil it <span class="paper-cite">[<a id="cite-stability" href="/page/2/#ref-stability" title="The Numerical Stability of Hyperbolic Representation Learning (2023)" aria-label="Reference 10. The Numerical Stability of Hyperbolic Representation Learning">10</a>]</span>.</p>
 
 <figure class="fig-container diagram" id="lorentz-model" style="max-width: 700px">
-  <a href="/images/figs/lorentz-model.svg" class="diagram-pair" style="--split: 344; --width: 700; --height: 326" aria-label="Enlarge Figure 5. A mesh on the upper sheet and its vertical cross-section both show the geodesic from the tip to a point with spatial coordinate 0.75 and time coordinate 1.25.">
-    <img src="/images/figs/lorentz-model.svg" width="700" height="326" alt="A mesh on the upper sheet and its vertical cross-section both show the geodesic from the tip to a point with spatial coordinate 0.75 and time coordinate 1.25." loading="lazy" decoding="async" />
-    <img src="/images/figs/lorentz-model.svg" width="700" height="326" alt="" loading="lazy" decoding="async" />
+  <a href="/images/figs/lorentz-model.svg?v=1797230393" class="diagram-pair" style="--split: 344; --width: 700; --height: 326" aria-label="Enlarge Figure 5. A mesh on the upper sheet and its vertical cross-section both show the geodesic from the tip to a point with spatial coordinate 0.75 and time coordinate 1.25.">
+    <img src="/images/figs/lorentz-model.svg?v=1797230393" width="700" height="326" alt="A mesh on the upper sheet and its vertical cross-section both show the geodesic from the tip to a point with spatial coordinate 0.75 and time coordinate 1.25." loading="lazy" decoding="async" />
+    <img src="/images/figs/lorentz-model.svg?v=1797230393" width="700" height="326" alt="" loading="lazy" decoding="async" />
   </a>
-  <figcaption class="fig-cap"><strong>Figure 5 · The Lorentz hyperboloid.</strong> Cut the surface through $X_2=0$ to obtain the curve on the right. The orange segment from $O=(1,0,0)$ to $X=(1.25,0.75,0)$ has length $\log 2$, the first step in <a href="#poincare-ball">Figure 4</a>. <a class="diagram-full" href="/images/figs/lorentz-model.svg">Enlarge figure</a></figcaption>
+  <figcaption class="fig-cap"><strong>Figure 5 · The Lorentz hyperboloid.</strong> Cut the surface through $X_2=0$ to obtain the curve on the right. The orange segment from $O=(1,0,0)$ to $X=(1.25,0.75,0)$ has length $\log 2$, the first step in <a href="#poincare-ball">Figure 4</a>. <a class="diagram-full" href="/images/figs/lorentz-model.svg?v=1797230393">Enlarge figure</a></figcaption>
 </figure>
 
 <h3 id="23-klein-model">2.3 Klein Model</h3>
@@ -699,11 +697,11 @@ $$d_{\mathbb{H},\kappa}(\mathbf{X},\mathbf{Y})=R\,\operatorname{arcosh}\!\left(-
 <p>Project a Lorentz point from the ambient origin onto the plane $X_0=R$. The spatial coordinates $\mathbf{z}=R\mathbf{X}_s/X_0$ lie in a ball of radius $R$. Geodesics appear as straight chords, which makes interpolation paths easy to draw. Angles and distances along those chords still require the hyperbolic metric.</p>
 
 <figure class="fig-container diagram" id="geodesic-models" style="max-width: 700px">
-  <a href="/images/figs/geodesic-models.svg" aria-label="Enlarge Figure 6. A geodesic between A and B appears as an arc in the Poincaré disk and a straight chord in the Klein disk.">
-    <img src="/images/figs/geodesic-models.svg" width="700" height="285" alt="A geodesic between A and B appears as an arc in the Poincaré disk and a straight chord in the Klein disk." loading="lazy" decoding="async" />
+  <a href="/images/figs/geodesic-models.svg?v=1797230393" aria-label="Enlarge Figure 6. A geodesic between A and B appears as an arc in the Poincaré disk and a straight chord in the Klein disk.">
+    <img src="/images/figs/geodesic-models.svg?v=1797230393" width="700" height="285" alt="A geodesic between A and B appears as an arc in the Poincaré disk and a straight chord in the Klein disk." loading="lazy" decoding="async" />
     
   </a>
-  <figcaption class="fig-cap"><strong>Figure 6 · One geodesic in two coordinate systems.</strong> The orange point $M$ is halfway from $A$ to $B$ in hyperbolic distance. For the unit disk, the conversion $\mathbf{z}=2\mathbf{u}/(1+\lVert\mathbf{u}\rVert^2)$ moves all three points while preserving their intrinsic distances. <a class="diagram-full" href="/images/figs/geodesic-models.svg">Enlarge figure</a></figcaption>
+  <figcaption class="fig-cap"><strong>Figure 6 · One geodesic in two coordinate systems.</strong> The orange point $M$ is halfway from $A$ to $B$ in hyperbolic distance. For the unit disk, the conversion $\mathbf{z}=2\mathbf{u}/(1+\lVert\mathbf{u}\rVert^2)$ moves all three points while preserving their intrinsic distances. <a class="diagram-full" href="/images/figs/geodesic-models.svg?v=1797230393">Enlarge figure</a></figcaption>
 </figure>
 
 <h3 id="24-poincaré-half-plane-model">2.4 Poincaré Half-Plane Model</h3>
@@ -858,11 +856,11 @@ $$\mathbf{x}'_i=\exp_{\mathbf{x}_i}\!\left(\sum_{j\in\mathcal N(i)} a_{ij}\log_{
 <p>For one neighbor with weight $1/2$, the update moves halfway along the connecting geodesic. With several neighbors, the vectors share a base point, so their sum is well defined. Changing the base point can change the result.</p>
 
 <figure class="fig-container diagram" id="neighbor-update" style="max-width: 708px">
-  <a href="/images/figs/neighbor-update.svg" aria-label="Enlarge Figure 9. Two tangent vectors with opposite horizontal components average to a vertical vector. The exponential map places the updated point above the origin.">
-    <img src="/images/figs/neighbor-update.svg" width="708" height="292" alt="Two tangent vectors with opposite horizontal components average to a vertical vector. The exponential map places the updated point above the origin." loading="lazy" decoding="async" />
+  <a href="/images/figs/neighbor-update.svg?v=1797230393" aria-label="Enlarge Figure 9. Two tangent vectors with opposite horizontal components average to a vertical vector. The exponential map places the updated point above the origin.">
+    <img src="/images/figs/neighbor-update.svg?v=1797230393" width="708" height="292" alt="Two tangent vectors with opposite horizontal components average to a vertical vector. The exponential map places the updated point above the origin." loading="lazy" decoding="async" />
     
   </a>
-  <figcaption class="fig-cap"><strong>Figure 9 · A graph update with two neighbors.</strong> With equal weights, the horizontal components cancel. At the origin of the unit disk, the exponential map takes the mean vector $(0,0.6)$ to the orange point $(0,\tanh 0.6)\approx(0,0.537)$. <a class="diagram-full" href="/images/figs/neighbor-update.svg">Enlarge figure</a></figcaption>
+  <figcaption class="fig-cap"><strong>Figure 9 · A graph update with two neighbors.</strong> With equal weights, the horizontal components cancel. At the origin of the unit disk, the exponential map takes the mean vector $(0,0.6)$ to the orange point $(0,\tanh 0.6)\approx(0,0.537)$. <a class="diagram-full" href="/images/figs/neighbor-update.svg?v=1797230393">Enlarge figure</a></figcaption>
 </figure>
 
 <p><strong>Curvature across layers.</strong> HGCN lets layers learn different curvature scales <span class="paper-cite">[<a id="cite-hgcn-2" href="/page/2/#ref-hgcn" title="Hyperbolic Graph Convolutional Neural Networks (2019)" aria-label="Reference 16. Hyperbolic Graph Convolutional Neural Networks">16</a>]</span>. The $\kappa$-GCN framework uses stereographic coordinates to extend graph convolution across negative, zero, and positive curvature <span class="paper-cite">[<a id="cite-kgcn" href="/page/2/#ref-kgcn" title="Constant Curvature Graph Convolutional Networks (2020)" aria-label="Reference 17. Constant Curvature Graph Convolutional Networks">17</a>]</span>. This offers a way to test which geometry suits a particular graph.</p>
